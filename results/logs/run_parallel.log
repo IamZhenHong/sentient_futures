@@ -1,0 +1,11 @@
+2026-10-29T06:00:20Z mini1 already running
+2026-10-29T06:00:20Z start mini2_repeat_skip_swap
+2026-10-29T06:00:20Z start mini3_tied_control
+2026-10-29T06:15:45Z done mini1_layer_similarity
+2026-10-29T06:23:39Z done mini3_tied_control
+2026-10-29T06:23:39Z start mini4_one_step_jacobian
+2026-10-29T06:41:10Z done mini2_repeat_skip_swap
+2026-10-29T07:12:15Z done mini4_one_step_jacobian
+2026-10-29T07:12:15Z start make_report
+2026-10-29T07:12:17Z done make_report
+2026-10-29T07:12:17Z all steps finished

@@ -1,0 +1,73 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   6%|▌         | 24/398 [00:00<00:01, 228.46it/s]Loading weights:  15%|█▍        | 59/398 [00:00<00:01, 293.60it/s]Loading weights:  23%|██▎       | 93/398 [00:00<00:00, 312.46it/s]Loading weights:  33%|███▎      | 130/398 [00:00<00:00, 333.46it/s]Loading weights:  41%|████▏     | 165/398 [00:00<00:00, 335.70it/s]Loading weights:  51%|█████     | 201/398 [00:00<00:00, 333.47it/s]Loading weights:  59%|█████▉    | 236/398 [00:00<00:00, 333.69it/s]Loading weights:  68%|██████▊   | 271/398 [00:00<00:00, 338.59it/s]Loading weights:  77%|███████▋  | 307/398 [00:00<00:00, 342.55it/s]Loading weights:  86%|████████▌ | 342/398 [00:01<00:00, 342.08it/s]Loading weights:  95%|█████████▍| 377/398 [00:01<00:00, 331.64it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 333.08it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Mini 4 on 64 WikiText prompts, 36 blocks, d=2560
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  prompt 1/64 T=128  54s
+  prompt 2/64 T=128  107s
+  prompt 3/64 T=128  161s
+  prompt 4/64 T=128  215s
+  prompt 5/64 T=128  269s
+  prompt 6/64 T=128  323s
+  prompt 7/64 T=128  377s
+  prompt 8/64 T=128  430s
+  prompt 9/64 T=128  485s
+  prompt 10/64 T=128  538s
+  prompt 11/64 T=128  592s
+  prompt 12/64 T=128  646s
+  prompt 13/64 T=128  699s
+  prompt 14/64 T=128  753s
+  prompt 15/64 T=128  806s
+  prompt 16/64 T=128  860s
+  prompt 17/64 T=128  914s
+  prompt 18/64 T=128  968s
+  prompt 19/64 T=128  1015s
+  prompt 20/64 T=128  1055s
+  prompt 21/64 T=128  1095s
+  prompt 22/64 T=128  1135s
+  prompt 23/64 T=128  1175s
+  prompt 24/64 T=128  1214s
+  prompt 25/64 T=128  1253s
+  prompt 26/64 T=128  1294s
+  prompt 27/64 T=128  1333s
+  prompt 28/64 T=128  1373s
+  prompt 29/64 T=128  1413s
+  prompt 30/64 T=128  1453s
+  prompt 31/64 T=128  1493s
+  prompt 32/64 T=128  1534s
+  prompt 33/64 T=128  1575s
+  prompt 34/64 T=128  1615s
+  prompt 35/64 T=128  1655s
+  prompt 36/64 T=128  1695s
+  prompt 37/64 T=128  1734s
+  prompt 38/64 T=128  1773s
+  prompt 39/64 T=128  1812s
+  prompt 40/64 T=128  1852s
+  prompt 41/64 T=128  1891s
+  prompt 42/64 T=128  1930s
+  prompt 43/64 T=128  1970s
+  prompt 44/64 T=128  2009s
+  prompt 45/64 T=128  2049s
+  prompt 46/64 T=128  2090s
+  prompt 47/64 T=128  2130s
+  prompt 48/64 T=128  2171s
+  prompt 49/64 T=128  2212s
+  prompt 50/64 T=128  2253s
+  prompt 51/64 T=128  2293s
+  prompt 52/64 T=128  2333s
+  prompt 53/64 T=128  2375s
+  prompt 54/64 T=128  2417s
+  prompt 55/64 T=128  2458s
+  prompt 56/64 T=128  2499s
+  prompt 57/64 T=128  2538s
+  prompt 58/64 T=128  2578s
+  prompt 59/64 T=128  2618s
+  prompt 60/64 T=128  2657s
+  prompt 61/64 T=128  2697s
+  prompt 62/64 T=128  2737s
+  prompt 63/64 T=128  2776s
+  prompt 64/64 T=128  2815s
+raw_frob               early=0.212 middle=0.353 late=0.021 adjacent=0.251 split-half r=1.00
+concept_frob           early=0.130 middle=0.206 late=0.013 adjacent=0.117 split-half r=1.00
+raw_write_overlap      early=0.081 middle=0.123 late=0.072 adjacent=0.141 split-half r=1.00
+raw_read_overlap       early=0.068 middle=0.111 late=0.063 adjacent=0.154 split-half r=1.00

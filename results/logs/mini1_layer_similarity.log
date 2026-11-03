@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   6%|▋         | 25/398 [00:00<00:01, 239.29it/s]Loading weights:  15%|█▍        | 59/398 [00:00<00:01, 289.76it/s]Loading weights:  23%|██▎       | 93/398 [00:00<00:00, 305.74it/s]Loading weights:  33%|███▎      | 130/398 [00:00<00:00, 324.27it/s]Loading weights:  42%|████▏     | 168/398 [00:00<00:00, 337.19it/s]Loading weights:  51%|█████     | 202/398 [00:00<00:00, 335.06it/s]Loading weights:  59%|█████▉    | 236/398 [00:00<00:00, 333.97it/s]Loading weights:  69%|██████▊   | 273/398 [00:00<00:00, 342.81it/s]Loading weights:  78%|███████▊  | 310/398 [00:00<00:00, 344.20it/s]Loading weights:  87%|████████▋ | 345/398 [00:01<00:00, 340.21it/s]Loading weights:  95%|█████████▌| 380/398 [00:01<00:00, 341.10it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 335.74it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Mini 1 on 1000 prompts, 36 blocks
+  collected 0/1000  1s
+  collected 100/1000  71s
+  collected 200/1000  192s
+  collected 300/1000  273s
+  collected 400/1000  341s
+  collected 500/1000  408s
+  collected 600/1000  478s
+  collected 700/1000  589s
+  collected 800/1000  799s
+  collected 900/1000  1076s
+concept            early=0.069 middle=0.070 late=0.120 adjacent=0.146
+raw                early=0.055 middle=0.113 late=0.148 adjacent=0.138
+concept_centred    early=0.069 middle=0.076 late=0.097 adjacent=0.100
+concept_shuffled   early=0.030 middle=0.017 late=0.049 adjacent=0.075
+natural_concept    early=0.166 middle=0.033 late=0.146 adjacent=0.142
+saved /workspace/results/mini1

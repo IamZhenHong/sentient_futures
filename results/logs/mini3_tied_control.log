@@ -1,0 +1,40 @@
+Loading weights:   0%|          | 0/29 [00:00<?, ?it/s]Loading weights: 100%|██████████| 29/29 [00:00<00:00, 8511.88it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie predictions.bias to predictions.decoder.bias, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] [1mAlbertForMaskedLM LOAD REPORT[0m from: albert/albert-xxlarge-v2
+Key                  | Status     |  | 
+---------------------+------------+--+-
+albert.pooler.weight | UNEXPECTED |  | 
+albert.pooler.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+ALBERT prompt set: 790 correct of 1622 candidates
+ALBERT Mini1 raw           early=1.000 middle=1.000 late=1.000 adjacent=1.000
+ALBERT Mini1 raw_centred   early=1.000 middle=1.000 late=1.000 adjacent=1.000
+ALBERT Mini1 raw_shuffled  early=0.440 middle=0.431 late=0.603 adjacent=0.472
+ALBERT Mini1 natural_raw   early=-0.200 middle=-0.224 late=-0.108 adjacent=-0.355
+  (832s)
+Mini 2 on ALBERT-xxlarge-v2 (tied): 500 prompts, 12 blocks
+  0/500  1s
+  50/500  40s
+  100/500  80s
+  150/500  120s
+  200/500  159s
+  250/500  198s
+  300/500  236s
+  350/500  275s
+  400/500  315s
+  450/500  353s
+/workspace/recurrence/mini2_repeat_skip_swap.py:113: RuntimeWarning: Mean of empty slice
+  mean = {m: np.nanmean(v, axis=2) for m, v in metrics.items()}  # [variant, l]
+repeat          middle KL=0.000 acc=1.00 first KL=-0.000 last KL=0.000
+skip            middle KL=0.173 acc=0.90 first KL=0.173 last KL=0.173
+swap            middle KL=0.000 acc=1.00 first KL=-0.000 last KL=0.000
+random_repeat   middle KL=0.000 acc=1.00 first KL=-0.000 last KL=0.000
+random_skip     middle KL=0.090 acc=0.92 first KL=0.258 last KL=0.172
+repeat4         middle KL=0.000 acc=1.00 first KL=0.000 last KL=0.000
+skip4           middle KL=1.959 acc=0.41 first KL=1.959 last KL=1.959
+random_repeat4  middle KL=0.000 acc=1.00 first KL=0.000 last KL=0.000
+random_skip4    middle KL=0.119 acc=0.90 first KL=0.815 last KL=0.298
+skip/repeat middle KL ratio = 83272027.55
+skip4/repeat4 middle KL ratio = 544786038.69

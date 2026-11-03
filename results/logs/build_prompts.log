@@ -1,0 +1,13 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   6%|▋         | 25/398 [00:00<00:01, 235.63it/s]Loading weights:  15%|█▍        | 59/398 [00:00<00:01, 287.33it/s]Loading weights:  23%|██▎       | 93/398 [00:00<00:01, 302.54it/s]Loading weights:  33%|███▎      | 130/398 [00:00<00:00, 324.71it/s]Loading weights:  41%|████▏     | 165/398 [00:00<00:00, 332.26it/s]Loading weights:  51%|█████     | 201/398 [00:00<00:00, 336.30it/s]Loading weights:  59%|█████▉    | 235/398 [00:00<00:00, 332.50it/s]Loading weights:  68%|██████▊   | 269/398 [00:00<00:00, 326.46it/s]Loading weights:  77%|███████▋  | 308/398 [00:00<00:00, 343.36it/s]Loading weights:  86%|████████▌ | 343/398 [00:01<00:00, 344.75it/s]Loading weights:  95%|█████████▍| 378/398 [00:01<00:00, 334.28it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 331.13it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+known_1000: tried 1105, kept 783
+counterfact: tried 517, kept 217
+kept 1000 correct of 1622 single-token items (62% accuracy), 32 relations
+relations: [('P178', 55), ('P27', 54), ('P176', 53), ('P103', 53), ('P30', 53), ('P17', 50), ('P37', 46), ('P140', 42), ('P108', 40), ('P36', 40), ('P407', 38), ('P159', 38), ('P495', 34), ('P127', 33), ('P449', 33), ('P20', 32), ('P101', 30), ('P1412', 29), ('P276', 26), ('P364', 26), ('P937', 25), ('P39', 25), ('P131', 22), ('P641', 22), ('P136', 21), ('P1303', 17), ('P463', 16), ('P19', 15), ('P106', 14), ('P740', 8), ('P413', 7), ('P138', 3)]
+seq_len min=32 median=51 max=87
+example:
+Complete each sentence with the correct fact.
+King David Hotel bombing is located in the city of Jerusalem.
+2005 Southeast Asian Games is in full swing in the Philippines.
+The location of 2000 Australian Open is in the heart of Melbourne.
+2005 Australian Open is located in -> Melbourne

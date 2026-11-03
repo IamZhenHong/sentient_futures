@@ -1,0 +1,99 @@
+{
+ "n_prompts": 500,
+ "base_accuracy": 1.0,
+ "variants": [
+  "repeat",
+  "skip",
+  "swap",
+  "random_repeat",
+  "random_skip",
+  "repeat4",
+  "skip4",
+  "random_repeat4",
+  "random_skip4"
+ ],
+ "repeat": {
+  "middle_kl": 2.0823596448803217e-09,
+  "middle_accuracy": 1.0,
+  "first_window_kl": -5.09497349465704e-09,
+  "last_window_kl": 1.4019894792882682e-09
+ },
+ "skip": {
+  "middle_kl": 0.17340230971902929,
+  "middle_accuracy": 0.904,
+  "first_window_kl": 0.17340256930177567,
+  "last_window_kl": 0.17340229270700366
+ },
+ "swap": {
+  "middle_kl": 2.0823596448803217e-09,
+  "middle_accuracy": 1.0,
+  "first_window_kl": -5.09497349465704e-09,
+  "last_window_kl": 1.4019894792882682e-09
+ },
+ "random_repeat": {
+  "middle_kl": 2.0823596448803217e-09,
+  "middle_accuracy": 1.0,
+  "first_window_kl": -5.09497349465704e-09,
+  "last_window_kl": 1.4019894792882682e-09
+ },
+ "random_skip": {
+  "middle_kl": 0.09049363059473216,
+  "middle_accuracy": 0.9215000000000001,
+  "first_window_kl": 0.2579081109913532,
+  "last_window_kl": 0.17179503576822752
+ },
+ "repeat4": {
+  "middle_kl": 3.5956670165759874e-09,
+  "middle_accuracy": 1.0,
+  "first_window_kl": 7.724602388847756e-10,
+  "last_window_kl": 1.4019894792882682e-09
+ },
+ "skip4": {
+  "middle_kl": 1.9588691903911533,
+  "middle_accuracy": 0.41,
+  "first_window_kl": 1.958869080927223,
+  "last_window_kl": 1.9588693296015263
+ },
+ "random_repeat4": {
+  "middle_kl": 3.5956670165759874e-09,
+  "middle_accuracy": 1.0,
+  "first_window_kl": 7.724602388847756e-10,
+  "last_window_kl": 1.4019894792882682e-09
+ },
+ "random_skip4": {
+  "middle_kl": 0.11887290972261688,
+  "middle_accuracy": 0.903,
+  "first_window_kl": 0.8149382527163253,
+  "last_window_kl": 0.2977037220391212
+ },
+ "skip_over_repeat_kl_ratio_by_layer": [
+  -34034047.37701152,
+  50684790.64852495,
+  47313825.0420782,
+  -61626761.479849346,
+  477938046.78793526,
+  38250452.39421232,
+  70605321.93926294,
+  177421346.7949181,
+  45761366.72186177,
+  -201715662.6851066,
+  123683019.92896038,
+  NaN
+ ],
+ "skip_over_repeat_kl_ratio_middle": 83272027.55074286,
+ "skip4_over_repeat4_kl_ratio_by_layer": [
+  2535883379.2601438,
+  1070829471.616597,
+  400866079.3597647,
+  253409005.70789328,
+  688119174.3878894,
+  363069755.75186497,
+  458729109.4231651,
+  1047265303.2588047,
+  1397206868.197016,
+  NaN,
+  NaN,
+  NaN
+ ],
+ "skip4_over_repeat4_kl_ratio_middle": 544786038.6851137
+}
