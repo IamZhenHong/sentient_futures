@@ -1,0 +1,18 @@
+{
+ "model": "Qwen/Qwen3-8B",
+ "middle_band": [
+  12,
+  23
+ ],
+ "d_model": 4096,
+ "tau_mean": 1.2645567655563354,
+ "tau_rel_mean": 0.46752339601516724,
+ "iso_share_mean": 0.22956418991088867,
+ "cos_full": 0.2818733751773834,
+ "cos_minus_iso": 0.08564957231283188,
+ "iso_part_of_cos": 0.21757939457893372,
+ "diag_share_mean": 0.27173641324043274,
+ "cos_offdiag": 0.036356545984745026,
+ "diag_part_of_cos": 0.2555285394191742,
+ "diag_sign_agreement": 0.98797607421875
+}

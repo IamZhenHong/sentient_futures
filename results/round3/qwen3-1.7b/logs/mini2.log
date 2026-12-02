@@ -1,0 +1,25 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   1%|          | 2/311 [00:00<00:17, 17.20it/s]Loading weights:  25%|██▌       | 78/311 [00:00<00:00, 425.61it/s]Loading weights:  48%|████▊     | 149/311 [00:00<00:00, 546.29it/s]Loading weights:  72%|███████▏  | 225/311 [00:00<00:00, 626.41it/s]Loading weights:  97%|█████████▋| 301/311 [00:00<00:00, 673.06it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 583.92it/s]
+Mini 2 on Qwen3-1.7B: 500 prompts, 28 blocks
+  0/500  1s
+  50/500  88s
+  100/500  157s
+  150/500  205s
+  200/500  256s
+  250/500  308s
+  300/500  358s
+  350/500  407s
+  400/500  457s
+  450/500  513s
+/workspace/recurrence/mini2_repeat_skip_swap.py:113: RuntimeWarning: Mean of empty slice
+  mean = {m: np.nanmean(v, axis=2) for m, v in metrics.items()}  # [variant, l]
+repeat          middle KL=0.290 acc=0.85 first KL=12.046 last KL=0.314
+skip            middle KL=0.184 acc=0.90 first KL=1.700 last KL=0.249
+swap            middle KL=0.107 acc=0.94 first KL=21.250 last KL=18.622
+random_repeat   middle KL=0.129 acc=0.92 first KL=1.836 last KL=0.715
+random_skip     middle KL=0.077 acc=0.94 first KL=0.619 last KL=0.466
+repeat4         middle KL=2.057 acc=0.42 first KL=15.244 last KL=2.167
+skip4           middle KL=0.787 acc=0.71 first KL=12.883 last KL=1.830
+random_repeat4  middle KL=0.709 acc=0.71 first KL=10.284 last KL=1.213
+random_skip4    middle KL=0.228 acc=0.86 first KL=7.852 last KL=0.649
+skip/repeat middle KL ratio = 0.63
+skip4/repeat4 middle KL ratio = 0.38

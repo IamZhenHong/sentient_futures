@@ -1,0 +1,22 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<01:18,  3.71it/s]Loading weights:   5%|▌         | 15/291 [00:00<00:05, 50.29it/s]Loading weights:  11%|█▏        | 33/291 [00:00<00:02, 86.73it/s]Loading weights:  17%|█▋        | 49/291 [00:00<00:02, 107.99it/s]Loading weights:  22%|██▏       | 63/291 [00:00<00:01, 116.65it/s]Loading weights:  26%|██▋       | 77/291 [00:00<00:01, 123.20it/s]Loading weights:  32%|███▏      | 94/291 [00:00<00:01, 132.32it/s]Loading weights:  37%|███▋      | 108/291 [00:01<00:01, 131.80it/s]Loading weights:  42%|████▏     | 123/291 [00:01<00:01, 133.14it/s]Loading weights:  48%|████▊     | 141/291 [00:01<00:01, 144.01it/s]Loading weights:  54%|█████▍    | 158/291 [00:01<00:00, 150.06it/s]Loading weights:  60%|██████    | 175/291 [00:01<00:00, 154.76it/s]Loading weights:  66%|██████▌   | 191/291 [00:01<00:00, 150.40it/s]Loading weights:  71%|███████   | 207/291 [00:01<00:00, 147.10it/s]Loading weights:  76%|███████▋  | 222/291 [00:01<00:00, 143.75it/s]Loading weights:  82%|████████▏ | 240/291 [00:01<00:00, 135.57it/s]Loading weights:  88%|████████▊ | 256/291 [00:02<00:00, 140.94it/s]Loading weights:  95%|█████████▍| 275/291 [00:02<00:00, 149.02it/s]Loading weights: 100%|██████████| 291/291 [00:02<00:00, 151.04it/s]Loading weights: 100%|██████████| 291/291 [00:02<00:00, 129.44it/s]
+llama-3.1-8b-instruct: 24 prompts, middle band 10-20
+  updates 0/24  0s
+  measures 1-2 over 11 layers in 12s
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  jacobians 1/1  15s
+{
+ "cka_near": 0.8975057196914242,
+ "proc_near": 0.7535475987152037,
+ "cka_floor_near": 0.022250187054457554,
+ "proc_floor_near": 0.07952838041673954,
+ "cka_content_near": 0.8973967227426348,
+ "proc_content_near": 0.8188428183202718,
+ "profile_distance_near": 0.028142564412489985,
+ "profile_distance_max_near": 0.07411103057423046,
+ "sanity_rotated_copy": {
+  "cka": 1.0,
+  "proc": 1.0000000000000002,
+  "profile_distance": 3.275157922644212e-14
+ }
+}

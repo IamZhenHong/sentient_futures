@@ -1,0 +1,18 @@
+{
+ "model": "meta-llama/Llama-3.3-70B-Instruct",
+ "middle_band": [
+  26,
+  52
+ ],
+ "d_model": 8192,
+ "tau_mean": 0.17031610012054443,
+ "tau_rel_mean": 0.43373799324035645,
+ "iso_share_mean": 0.2070695459842682,
+ "cos_full": 0.20840710401535034,
+ "cos_minus_iso": 0.028600497171282768,
+ "iso_part_of_cos": 0.18740016222000122,
+ "diag_share_mean": 0.20855942368507385,
+ "cos_offdiag": 0.02714279666543007,
+ "diag_part_of_cos": 0.1885441541671753,
+ "diag_sign_agreement": 0.9992495179176331
+}

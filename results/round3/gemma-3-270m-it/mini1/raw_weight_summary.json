@@ -1,0 +1,64 @@
+{
+ "OV": {
+  "early": 0.034096065908670425,
+  "middle": 0.043239280581474304,
+  "late": -0.05488080158829689,
+  "adjacent_mean": -0.01442025974392891,
+  "bands": {
+   "early": 0.08919168263673782,
+   "early_middle": 0.017696425318717957,
+   "middle": 0.043239280581474304,
+   "late": -0.05077386647462845,
+   "last": -0.1189076155424118,
+   "adjacent": -0.01442025974392891
+  }
+ },
+ "QK": {
+  "early": 0.059436481446027756,
+  "middle": 0.16963069140911102,
+  "late": 0.2937542498111725,
+  "adjacent_mean": 0.19066551327705383,
+  "bands": {
+   "early": 0.09653878211975098,
+   "early_middle": 0.08755671977996826,
+   "middle": 0.16963069140911102,
+   "late": 0.18628932535648346,
+   "last": 0.3694087564945221,
+   "adjacent": 0.19066551327705383
+  }
+ },
+ "MLP": {
+  "early": 0.015715215355157852,
+  "middle": 0.09771411120891571,
+  "late": -0.014823704957962036,
+  "adjacent_mean": 0.05273402854800224,
+  "bands": {
+   "early": 0.041601043194532394,
+   "early_middle": 0.06460346281528473,
+   "middle": 0.09771411120891571,
+   "late": -0.013893415220081806,
+   "last": -0.03954502195119858,
+   "adjacent": 0.05273402854800224
+  }
+ },
+ "layer_types": [
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention"
+ ]
+}

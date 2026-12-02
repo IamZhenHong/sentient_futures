@@ -1,0 +1,70 @@
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   6%|▌         | 53/883 [00:00<00:01, 529.58it/s]Loading weights:  12%|█▏        | 106/883 [00:00<00:01, 472.23it/s]Loading weights:  17%|█▋        | 154/883 [00:00<00:01, 443.70it/s]Loading weights:  23%|██▎       | 199/883 [00:00<00:01, 428.40it/s]Loading weights:  28%|██▊       | 248/883 [00:00<00:01, 448.48it/s]Loading weights:  33%|███▎      | 294/883 [00:00<00:01, 445.76it/s]Loading weights:  39%|███▊      | 342/883 [00:00<00:01, 445.95it/s]Loading weights:  44%|████▍     | 388/883 [00:00<00:01, 450.07it/s]Loading weights:  49%|████▉     | 434/883 [00:00<00:01, 440.52it/s]Loading weights:  79%|███████▊  | 695/883 [00:01<00:00, 1077.32it/s]Loading weights: 100%|██████████| 883/883 [00:01<00:00, 775.44it/s] 
+Mini 4 on gemma-3-4b-it: 64 WikiText prompts, 34 blocks, d=2560, dim batch 128
+  prompt 1/64 T=128  22s
+  prompt 2/64 T=128  44s
+  prompt 3/64 T=128  67s
+  prompt 4/64 T=128  89s
+  prompt 5/64 T=128  111s
+  prompt 6/64 T=128  133s
+  prompt 7/64 T=128  155s
+  prompt 8/64 T=128  177s
+  prompt 9/64 T=128  199s
+  prompt 10/64 T=128  221s
+  prompt 11/64 T=128  243s
+  prompt 12/64 T=128  260s
+  prompt 13/64 T=128  279s
+  prompt 14/64 T=128  297s
+  prompt 15/64 T=128  315s
+  prompt 16/64 T=128  334s
+  prompt 17/64 T=128  352s
+  prompt 18/64 T=128  370s
+  prompt 19/64 T=128  389s
+  prompt 20/64 T=128  406s
+  prompt 21/64 T=128  424s
+  prompt 22/64 T=128  441s
+  prompt 23/64 T=128  459s
+  prompt 24/64 T=128  476s
+  prompt 25/64 T=128  494s
+  prompt 26/64 T=128  513s
+  prompt 27/64 T=128  530s
+  prompt 28/64 T=128  548s
+  prompt 29/64 T=128  567s
+  prompt 30/64 T=125  584s
+  prompt 31/64 T=128  602s
+  prompt 32/64 T=128  620s
+  prompt 33/64 T=128  639s
+  prompt 34/64 T=128  657s
+  prompt 35/64 T=128  674s
+  prompt 36/64 T=128  692s
+  prompt 37/64 T=128  711s
+  prompt 38/64 T=128  729s
+  prompt 39/64 T=128  747s
+  prompt 40/64 T=128  766s
+  prompt 41/64 T=128  784s
+  prompt 42/64 T=128  803s
+  prompt 43/64 T=128  821s
+  prompt 44/64 T=128  839s
+  prompt 45/64 T=128  858s
+  prompt 46/64 T=128  876s
+  prompt 47/64 T=128  894s
+  prompt 48/64 T=128  913s
+  prompt 49/64 T=128  931s
+  prompt 50/64 T=128  949s
+  prompt 51/64 T=128  968s
+  prompt 52/64 T=128  986s
+  prompt 53/64 T=128  1004s
+  prompt 54/64 T=128  1022s
+  prompt 55/64 T=128  1041s
+  prompt 56/64 T=128  1055s
+  prompt 57/64 T=128  1065s
+  prompt 58/64 T=128  1076s
+  prompt 59/64 T=128  1087s
+  prompt 60/64 T=128  1097s
+  prompt 61/64 T=128  1108s
+  prompt 62/64 T=128  1119s
+  prompt 63/64 T=128  1129s
+  prompt 64/64 T=128  1140s
+raw_frob               early=0.067 early_middle=0.109 middle=0.142 late=0.022 last=0.159 adjacent=0.121 split-half r=1.00
+concept_frob           early=0.034 early_middle=0.065 middle=0.064 late=0.009 last=0.109 adjacent=0.009 split-half r=1.00
+raw_write_overlap      early=0.203 early_middle=0.099 middle=0.088 late=0.057 last=0.089 adjacent=0.133 split-half r=1.00
+raw_read_overlap       early=0.049 early_middle=0.092 middle=0.140 late=0.278 last=0.211 adjacent=0.219 split-half r=1.00

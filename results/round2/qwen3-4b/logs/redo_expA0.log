@@ -1,0 +1,10 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   6%|▌         | 22/398 [00:00<00:01, 211.02it/s]Loading weights:  15%|█▌        | 60/398 [00:00<00:01, 300.02it/s]Loading weights:  26%|██▌       | 103/398 [00:00<00:00, 353.72it/s]Loading weights:  36%|███▋      | 145/398 [00:00<00:00, 377.67it/s]Loading weights:  47%|████▋     | 187/398 [00:00<00:00, 386.18it/s]Loading weights:  62%|██████▏   | 246/398 [00:00<00:00, 450.79it/s]Loading weights:  76%|███████▌  | 302/398 [00:00<00:00, 478.57it/s]Loading weights:  89%|████████▉ | 356/398 [00:00<00:00, 494.92it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 442.45it/s]
+A0 on Qwen3-4B: 1000 prompts
+  per-prompt 0/1000  0s
+  per-prompt 200/1000  13s
+  per-prompt 400/1000  25s
+  per-prompt 600/1000  38s
+  per-prompt 800/1000  50s
+concept         mean=0.057 floor=0.017 p90/95/99=0.093/0.103/0.121 >floor99=0.34 rel>floor(BH)=31 rel!=rest(BH)=18 rel split r=0.84 prompt split r=0.41
+concept_legacy  mean=0.070 floor=0.017 p90/95/99=0.099/0.108/0.121 >floor99=0.66 rel>floor(BH)=31 rel!=rest(BH)=12 rel split r=0.82 prompt split r=0.22
+raw             mean=0.113 floor=0.043 p90/95/99=0.123/0.127/0.134 >floor99=0.99 rel>floor(BH)=31 rel!=rest(BH)=18 rel split r=0.91 prompt split r=0.66

@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/398 [00:00<00:08, 46.99it/s]Loading weights:  10%|▉         | 38/398 [00:00<00:01, 207.36it/s]Loading weights:  18%|█▊        | 71/398 [00:00<00:01, 257.86it/s]Loading weights:  27%|██▋       | 107/398 [00:00<00:00, 297.19it/s]Loading weights:  35%|███▌      | 141/398 [00:00<00:00, 310.03it/s]Loading weights:  44%|████▍     | 176/398 [00:00<00:00, 322.29it/s]Loading weights:  53%|█████▎    | 209/398 [00:00<00:00, 320.89it/s]Loading weights:  61%|██████    | 242/398 [00:00<00:00, 322.57it/s]Loading weights:  69%|██████▉   | 275/398 [00:00<00:00, 324.12it/s]Loading weights:  77%|███████▋  | 308/398 [00:01<00:00, 322.40it/s]Loading weights:  86%|████████▌ | 341/398 [00:01<00:00, 323.24it/s]Loading weights:  94%|█████████▍| 374/398 [00:01<00:00, 323.88it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 307.18it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Mini 1 on Qwen3-4B: 1000 prompts, 36 blocks
+  collected 0/1000  0s
+  collected 100/1000  71s
+  collected 200/1000  150s
+  collected 300/1000  229s
+  collected 400/1000  309s
+  collected 500/1000  389s
+  collected 600/1000  469s
+  collected 700/1000  548s
+  collected 800/1000  628s
+  collected 900/1000  706s
+concept            early=0.069 middle=0.070 late=0.120 adjacent=0.146
+raw                early=0.055 middle=0.113 late=0.148 adjacent=0.138
+concept_centred    early=0.069 middle=0.076 late=0.097 adjacent=0.100
+concept_shuffled   early=0.030 middle=0.017 late=0.049 adjacent=0.075
+natural_concept    early=0.166 middle=0.033 late=0.146 adjacent=0.142
+saved /workspace/results/round2/qwen3-4b/mini1

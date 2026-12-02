@@ -1,0 +1,11 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<00:43,  9.07it/s]Loading weights:   7%|▋         | 27/398 [00:00<00:02, 150.56it/s]Loading weights:  11%|█         | 43/398 [00:00<00:02, 153.03it/s]Loading weights:  18%|█▊        | 70/398 [00:00<00:01, 196.26it/s]Loading weights:  25%|██▍       | 99/398 [00:00<00:01, 229.36it/s]Loading weights:  31%|███▏      | 125/398 [00:00<00:01, 237.30it/s]Loading weights:  37%|███▋      | 149/398 [00:00<00:01, 195.64it/s]Loading weights:  45%|████▍     | 178/398 [00:00<00:01, 213.96it/s]Loading weights:  53%|█████▎    | 209/398 [00:00<00:00, 239.83it/s]Loading weights:  59%|█████▉    | 234/398 [00:01<00:00, 196.61it/s]Loading weights:  64%|██████▍   | 256/398 [00:01<00:01, 128.64it/s]Loading weights:  70%|███████   | 279/398 [00:01<00:00, 130.77it/s]Loading weights:  78%|███████▊  | 312/398 [00:01<00:00, 167.57it/s]Loading weights:  84%|████████▎ | 333/398 [00:01<00:00, 167.39it/s]Loading weights:  89%|████████▉ | 356/398 [00:02<00:00, 158.77it/s]Loading weights:  95%|█████████▌| 379/398 [00:02<00:00, 169.78it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 177.51it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+residual stats on 1064 prompts (1000 Mini 1 + 64 WikiText)
+  stats 0/1064  1s
+  stats 200/1064  22s
+  stats 400/1064  76s
+  stats 600/1064  97s
+  stats 800/1064  118s
+  stats 1000/1064  156s
+top coordinates: [0, 4, 24, 3, 56, 9, 2, 19] x median |h|: [42.9, 29.1, 10.9, 7.1, 6.6, 6.2, 6.2, 6.2]
+principal energy fractions: [0.314, 0.122, 0.038, 0.018, 0.017, 0.012, 0.009, 0.008]

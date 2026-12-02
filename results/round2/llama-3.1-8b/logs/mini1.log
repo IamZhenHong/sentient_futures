@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<00:43,  6.68it/s]Loading weights:   1%|          | 2/291 [00:00<00:54,  5.27it/s]Loading weights:   5%|▍         | 14/291 [00:00<00:07, 38.49it/s]Loading weights:   8%|▊         | 24/291 [00:00<00:04, 53.70it/s]Loading weights:  11%|█▏        | 33/291 [00:00<00:04, 62.76it/s]Loading weights:  14%|█▍        | 42/291 [00:00<00:03, 68.81it/s]Loading weights:  18%|█▊        | 51/291 [00:00<00:03, 71.77it/s]Loading weights:  21%|██        | 60/291 [00:01<00:03, 75.54it/s]Loading weights:  24%|██▎       | 69/291 [00:01<00:02, 78.10it/s]Loading weights:  27%|██▋       | 78/291 [00:01<00:02, 77.52it/s]Loading weights:  30%|██▉       | 87/291 [00:01<00:02, 78.98it/s]Loading weights:  33%|███▎      | 96/291 [00:01<00:02, 80.82it/s]Loading weights:  36%|███▌      | 105/291 [00:01<00:02, 80.59it/s]Loading weights:  39%|███▉      | 114/291 [00:01<00:02, 82.25it/s]Loading weights:  43%|████▎     | 124/291 [00:01<00:01, 86.80it/s]Loading weights:  46%|████▋     | 135/291 [00:01<00:01, 92.59it/s]Loading weights:  50%|████▉     | 145/291 [00:02<00:01, 90.41it/s]Loading weights:  53%|█████▎    | 155/291 [00:02<00:01, 91.50it/s]Loading weights:  57%|█████▋    | 165/291 [00:02<00:01, 89.34it/s]Loading weights:  60%|█████▉    | 174/291 [00:02<00:01, 84.15it/s]Loading weights:  63%|██████▎   | 183/291 [00:02<00:01, 82.61it/s]Loading weights:  66%|██████▌   | 192/291 [00:02<00:01, 80.98it/s]Loading weights:  69%|██████▉   | 201/291 [00:02<00:01, 80.81it/s]Loading weights:  72%|███████▏  | 210/291 [00:02<00:00, 82.13it/s]Loading weights:  75%|███████▌  | 219/291 [00:02<00:00, 82.07it/s]Loading weights:  78%|███████▊  | 228/291 [00:03<00:00, 80.18it/s]Loading weights:  81%|████████▏ | 237/291 [00:03<00:00, 79.09it/s]Loading weights:  84%|████████▍ | 245/291 [00:03<00:00, 76.55it/s]Loading weights:  87%|████████▋ | 253/291 [00:03<00:00, 74.67it/s]Loading weights:  90%|████████▉ | 261/291 [00:03<00:00, 73.20it/s]Loading weights:  92%|█████████▏| 269/291 [00:03<00:00, 73.56it/s]Loading weights:  95%|█████████▌| 277/291 [00:03<00:00, 72.14it/s]Loading weights:  98%|█████████▊| 285/291 [00:03<00:00, 71.01it/s]Loading weights: 100%|██████████| 291/291 [00:03<00:00, 75.27it/s]
+Mini 1 on Llama-3.1-8B: 936 prompts, 32 blocks
+  collected 0/936  1s
+  collected 100/936  29s
+  collected 200/936  56s
+  collected 300/936  84s
+  collected 400/936  112s
+  collected 500/936  140s
+  collected 600/936  168s
+  collected 700/936  195s
+  collected 800/936  223s
+  collected 900/936  250s
+concept            early=0.046 middle=0.124 late=0.064 adjacent=0.171
+raw                early=0.046 middle=0.088 late=0.027 adjacent=0.076
+concept_centred    early=0.056 middle=0.089 late=0.045 adjacent=0.086
+concept_shuffled   early=0.014 middle=0.071 late=0.030 adjacent=0.117
+natural_concept    early=0.115 middle=0.199 late=0.195 adjacent=0.184
+saved /workspace/results/round2/llama-3.1-8b/mini1

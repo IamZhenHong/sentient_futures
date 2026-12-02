@@ -1,0 +1,78 @@
+{
+ "jlens": {
+  "n_prompts": 600,
+  "n_relations": 29,
+  "confidence_rho_with": {
+   "qwen3-4b": 0.5487245394771804,
+   "qwen3-8b": 0.5481339190960797,
+   "qwen3-14b": 0.5521905894183039,
+   "llama-3.1-8b": 0.4336333156480989
+  },
+  "raw_settle_rho_with": {
+   "qwen3-4b": -0.11317485017192097,
+   "qwen3-8b": -0.02914948675034669,
+   "qwen3-14b": -0.06772124584533541,
+   "llama-3.1-8b": 0.039634927545705266
+  },
+  "huginn_vs_consensus": -0.02165029858366025,
+  "huginn_vs_consensus_within_relation": 0.12632344291331346,
+  "relation_means_rho": -0.47241379310344817,
+  "r2_by_relation": {
+   "huginn": 0.33431429960062686,
+   "consensus": 0.4063101574622624
+  },
+  "features_within_relation": {
+   "relation_answer_share": {
+    "huginn": -0.23893427488044974,
+    "consensus": -0.3674197985828786
+   },
+   "answer_log_freq": {
+    "huginn": -0.30963609073789905,
+    "consensus": -0.12069846545800023
+   },
+   "answer_chars": {
+    "huginn": 0.20804367979352248,
+    "consensus": -0.22021474412164535
+   },
+   "answer_in_demos": {
+    "huginn": -0.3873901970771386,
+    "consensus": -0.14241242096000514
+   },
+   "subject_chars": {
+    "huginn": -0.04151818342260683,
+    "consensus": -0.05422602299053835
+   },
+   "prompt_chars": {
+    "huginn": 0.028201303492525406,
+    "consensus": 0.00865232606852315
+   }
+  },
+  "relation_level_rho_with_answer_in_demos": {
+   "huginn": -0.5837777372164696,
+   "consensus": 0.4363516335285541
+  }
+ },
+ "logit": {
+  "n_prompts": 600,
+  "n_relations": 29,
+  "confidence_rho_with": {
+   "qwen3-4b": 0.5487245394771804,
+   "qwen3-8b": 0.5481339190960797,
+   "qwen3-14b": 0.5521905894183039,
+   "llama-3.1-8b": 0.4336333156480989
+  },
+  "raw_settle_rho_with": {
+   "qwen3-4b": -0.06198726670927998,
+   "qwen3-8b": -0.05666963115600037,
+   "qwen3-14b": -0.02787286891211493,
+   "llama-3.1-8b": 0.011094173461867621
+  },
+  "huginn_vs_consensus": -0.10707478549652695,
+  "huginn_vs_consensus_within_relation": 0.1046554226665447,
+  "relation_means_rho": -0.3783251231527093,
+  "r2_by_relation": {
+   "huginn": 0.33431429960062686,
+   "consensus": 0.3831929126704574
+  }
+ }
+}

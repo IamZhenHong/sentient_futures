@@ -1,0 +1,22 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<00:53,  7.47it/s]Loading weights:   1%|          | 2/399 [00:00<01:04,  6.20it/s]Loading weights:   5%|▌         | 20/399 [00:00<00:05, 64.53it/s]Loading weights:  10%|▉         | 39/399 [00:00<00:03, 104.27it/s]Loading weights:  15%|█▌        | 61/399 [00:00<00:02, 136.47it/s]Loading weights:  21%|██        | 83/399 [00:00<00:02, 154.33it/s]Loading weights:  26%|██▌       | 104/399 [00:00<00:01, 169.81it/s]Loading weights:  31%|███       | 124/399 [00:00<00:01, 159.34it/s]Loading weights:  37%|███▋      | 148/399 [00:01<00:01, 180.73it/s]Loading weights:  42%|████▏     | 169/399 [00:01<00:01, 183.54it/s]Loading weights:  47%|████▋     | 188/399 [00:01<00:01, 184.51it/s]Loading weights:  52%|█████▏    | 207/399 [00:01<00:01, 182.64it/s]Loading weights:  57%|█████▋    | 226/399 [00:01<00:00, 176.63it/s]Loading weights:  62%|██████▏   | 248/399 [00:01<00:00, 180.93it/s]Loading weights:  67%|██████▋   | 269/399 [00:01<00:00, 188.69it/s]Loading weights:  73%|███████▎  | 291/399 [00:01<00:00, 192.64it/s]Loading weights:  78%|███████▊  | 312/399 [00:01<00:00, 196.19it/s]Loading weights:  83%|████████▎ | 332/399 [00:02<00:00, 195.82it/s]Loading weights:  88%|████████▊ | 353/399 [00:02<00:00, 197.78it/s]Loading weights:  93%|█████████▎| 373/399 [00:02<00:00, 193.73it/s]Loading weights:  98%|█████████▊| 393/399 [00:02<00:00, 193.08it/s]Loading weights: 100%|██████████| 399/399 [00:02<00:00, 167.16it/s]
+qwen3-8b: 24 prompts, middle band 12-23
+  updates 0/24  0s
+  measures 1-2 over 12 layers in 13s
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  jacobians 1/1  18s
+{
+ "cka_near": 0.8756581877502388,
+ "proc_near": 0.840817709962112,
+ "cka_floor_near": -0.04408487060922451,
+ "proc_floor_near": -0.05550785546691643,
+ "cka_content_near": 0.8603830225561502,
+ "proc_content_near": 0.8137271220504959,
+ "profile_distance_near": 0.04801458411267823,
+ "profile_distance_max_near": 0.11216746193858046,
+ "sanity_rotated_copy": {
+  "cka": 0.9999999999999998,
+  "proc": 0.9999999999999998,
+  "profile_distance": 2.7422508708241367e-14
+ }
+}

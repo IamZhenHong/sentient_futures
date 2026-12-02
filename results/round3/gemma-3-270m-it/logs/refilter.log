@@ -1,0 +1,2 @@
+Loading weights:   0%|          | 0/236 [00:00<?, ?it/s]Loading weights: 100%|██████████| 236/236 [00:00<00:00, 4313.17it/s]
+google/gemma-3-270m-it: 545 of 1000 pool prompts answered correctly

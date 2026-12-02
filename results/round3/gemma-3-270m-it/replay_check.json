@@ -1,0 +1,33 @@
+{
+ "model": "google/gemma-3-270m-it",
+ "n_layers": 18,
+ "d_model": 640,
+ "layer_types": [
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention"
+ ],
+ "replay_max_abs_diff": 0.0,
+ "block_output_max_abs_diff": 0.0,
+ "update_cos_min": 0.9997708797454834,
+ "lens_top1_agree": 3,
+ "native_top1_is_answer": 4,
+ "n_prompts": 4,
+ "final_norm_gain_rel_err": 0.0023660322185605764,
+ "pass": true
+}

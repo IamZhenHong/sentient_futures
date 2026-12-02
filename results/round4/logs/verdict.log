@@ -1,0 +1,79 @@
+{
+ "huginn_main": true,
+ "huginn_probe_n": null,
+ "models": {
+  "Llama-3.1-8B-Instruct": {
+   "main_test": {
+    "cka": 0.890505414290502,
+    "cka_floor": 0.8920215245525701,
+    "cka_ref": 0.7056789613213874,
+    "proc": 0.887199074388401,
+    "proc_floor": 0.8922915816201907,
+    "proc_ref": 0.7176731302152815,
+    "shuffled_floors": [
+     0.00052072723977831,
+     -0.0039950300806086995
+    ],
+    "content_floors": [
+     0.8920215245525701,
+     0.8922915816201907
+    ],
+    "huginn_content_floors": [
+     0.33239111419568707,
+     0.5107477679077612
+    ],
+    "cka_halfway": true,
+    "proc_halfway": true,
+    "profile_gap": 0.031903938911652205,
+    "profile_threshold": NaN,
+    "not_ruled_out": false,
+    "pass": false,
+    "huginn_beats_its_content_floor": [
+     true,
+     true
+    ],
+    "status": "fail"
+   },
+   "two_step": null,
+   "side_loop": null
+  },
+  "Qwen3-8B": {
+   "main_test": {
+    "cka": 0.8825161449203287,
+    "cka_floor": 0.8707914427609933,
+    "cka_ref": 0.7056789613213874,
+    "proc": 0.8958075848533357,
+    "proc_floor": 0.892019311561325,
+    "proc_ref": 0.7176731302152815,
+    "shuffled_floors": [
+     -0.0005448428020253848,
+     0.0006950060101587228
+    ],
+    "content_floors": [
+     0.8707914427609933,
+     0.892019311561325
+    ],
+    "huginn_content_floors": [
+     0.33239111419568707,
+     0.5107477679077612
+    ],
+    "cka_halfway": true,
+    "proc_halfway": true,
+    "profile_gap": 0.05215276880333782,
+    "profile_threshold": NaN,
+    "not_ruled_out": false,
+    "pass": false,
+    "huginn_beats_its_content_floor": [
+     true,
+     true
+    ],
+    "status": "fail"
+   },
+   "two_step": null,
+   "side_loop": null
+  }
+ },
+ "main_test_pass_both_8b": false,
+ "two_step_pass_both_8b": null,
+ "side_loop_pass_both_8b": null
+}

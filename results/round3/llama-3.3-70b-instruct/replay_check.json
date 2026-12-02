@@ -1,0 +1,15 @@
+{
+ "model": "meta-llama/Llama-3.3-70B-Instruct",
+ "n_layers": 80,
+ "d_model": 8192,
+ "layer_types": null,
+ "replay_max_abs_diff": 0.0,
+ "block_output_max_abs_diff": 0.0,
+ "update_cos_min": 0.9883794188499451,
+ "update_cos_mean": 0.9994891196489334,
+ "lens_top1_agree": 4,
+ "native_top1_is_answer": 4,
+ "n_prompts": 4,
+ "final_norm_gain_rel_err": 0.002809540368616581,
+ "pass": true
+}

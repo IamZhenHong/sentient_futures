@@ -1,0 +1,10 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   1%|          | 2/291 [00:00<00:21, 13.22it/s]Loading weights:   8%|▊         | 23/291 [00:00<00:02, 106.43it/s]Loading weights:  14%|█▍        | 42/291 [00:00<00:01, 140.11it/s]Loading weights:  23%|██▎       | 67/291 [00:00<00:01, 178.25it/s]Loading weights:  30%|██▉       | 87/291 [00:00<00:01, 176.81it/s]Loading weights:  37%|███▋      | 109/291 [00:00<00:00, 190.28it/s]Loading weights:  45%|████▍     | 130/291 [00:00<00:00, 195.14it/s]Loading weights:  52%|█████▏    | 150/291 [00:00<00:00, 188.87it/s]Loading weights:  60%|██████    | 175/291 [00:00<00:00, 203.97it/s]Loading weights:  67%|██████▋   | 196/291 [00:01<00:00, 197.52it/s]Loading weights:  76%|███████▌  | 220/291 [00:01<00:00, 206.12it/s]Loading weights:  83%|████████▎ | 241/291 [00:01<00:00, 200.89it/s]Loading weights:  91%|█████████ | 265/291 [00:01<00:00, 208.38it/s]Loading weights:  98%|█████████▊| 286/291 [00:01<00:00, 192.49it/s]Loading weights: 100%|██████████| 291/291 [00:01<00:00, 185.32it/s]
+Mini 4 on Llama-3.1-8B-Instruct: 2 WikiText prompts, 32 blocks, d=4096, dim batch 128
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  prompt 1/2 T=128  20s
+  prompt 2/2 T=128  40s
+raw_frob               early=0.200 early_middle=0.308 middle=0.279 late=0.016 last=0.086 adjacent=0.210 split-half r=0.99
+concept_frob           early=0.190 early_middle=0.216 middle=0.190 late=0.000 last=0.096 adjacent=0.126 split-half r=0.99
+raw_write_overlap      early=0.133 early_middle=0.070 middle=0.069 late=0.047 last=0.074 adjacent=0.117 split-half r=0.99
+raw_read_overlap       early=0.086 early_middle=0.057 middle=0.063 late=0.058 last=0.098 adjacent=0.122 split-half r=1.00

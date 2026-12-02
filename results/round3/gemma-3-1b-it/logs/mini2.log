@@ -1,0 +1,25 @@
+Loading weights:   0%|          | 0/340 [00:00<?, ?it/s]Loading weights:  36%|███▌      | 121/340 [00:00<00:00, 1189.94it/s]Loading weights:  85%|████████▌ | 290/340 [00:00<00:00, 1466.91it/s]Loading weights: 100%|██████████| 340/340 [00:00<00:00, 1471.71it/s]
+Mini 2 on gemma-3-1b-it: 500 prompts, 26 blocks
+  0/500  1s
+  50/500  82s
+  100/500  153s
+  150/500  205s
+  200/500  237s
+  250/500  270s
+  300/500  302s
+  350/500  335s
+  400/500  367s
+  450/500  399s
+/workspace/recurrence/mini2_repeat_skip_swap.py:113: RuntimeWarning: Mean of empty slice
+  mean = {m: np.nanmean(v, axis=2) for m, v in metrics.items()}  # [variant, l]
+repeat          middle KL=0.901 acc=0.71 first KL=5.605 last KL=0.639
+skip            middle KL=0.485 acc=0.82 first KL=2.032 last KL=0.522
+swap            middle KL=0.377 acc=0.86 first KL=15.222 last KL=5.251
+random_repeat   middle KL=3.352 acc=0.36 first KL=7.925 last KL=6.224
+random_skip     middle KL=2.399 acc=0.48 first KL=6.534 last KL=5.651
+repeat4         middle KL=4.908 acc=0.21 first KL=19.170 last KL=1.879
+skip4           middle KL=1.707 acc=0.54 first KL=10.967 last KL=0.526
+random_repeat4  middle KL=11.876 acc=0.03 first KL=11.750 last KL=12.596
+random_skip4    middle KL=8.915 acc=0.09 first KL=8.181 last KL=5.588
+skip/repeat middle KL ratio = 0.54
+skip4/repeat4 middle KL ratio = 0.35

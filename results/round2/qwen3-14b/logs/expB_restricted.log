@@ -1,0 +1,40 @@
+Loading weights:   0%|          | 0/443 [00:00<?, ?it/s]Loading weights:   0%|          | 1/443 [00:00<01:24,  5.21it/s]Loading weights:   0%|          | 2/443 [00:00<01:28,  4.99it/s]Loading weights:   4%|▎         | 16/443 [00:00<00:10, 42.43it/s]Loading weights:   7%|▋         | 31/443 [00:00<00:05, 72.93it/s]Loading weights:  10%|█         | 45/443 [00:00<00:04, 91.97it/s]Loading weights:  13%|█▎        | 59/443 [00:00<00:03, 98.44it/s]Loading weights:  16%|█▌        | 71/443 [00:00<00:03, 97.69it/s]Loading weights:  19%|█▊        | 83/443 [00:01<00:03, 97.24it/s]Loading weights:  22%|██▏       | 97/443 [00:01<00:03, 108.58it/s]Loading weights:  25%|██▌       | 111/443 [00:01<00:02, 115.69it/s]Loading weights:  28%|██▊       | 125/443 [00:01<00:02, 121.13it/s]Loading weights:  31%|███       | 138/443 [00:01<00:02, 115.71it/s]Loading weights:  36%|███▌      | 158/443 [00:01<00:02, 133.87it/s]Loading weights:  39%|███▉      | 172/443 [00:01<00:02, 125.18it/s]Loading weights:  42%|████▏     | 186/443 [00:01<00:02, 125.41it/s]Loading weights:  45%|████▌     | 201/443 [00:02<00:01, 123.37it/s]Loading weights:  48%|████▊     | 214/443 [00:02<00:01, 117.56it/s]Loading weights:  51%|█████     | 226/443 [00:02<00:01, 111.00it/s]Loading weights:  54%|█████▍    | 241/443 [00:02<00:01, 118.86it/s]Loading weights:  57%|█████▋    | 254/443 [00:02<00:01, 119.99it/s]Loading weights:  60%|██████    | 267/443 [00:02<00:01, 116.97it/s]Loading weights:  63%|██████▎   | 280/443 [00:02<00:01, 120.08it/s]Loading weights:  66%|██████▌   | 293/443 [00:02<00:01, 122.48it/s]Loading weights:  70%|███████   | 312/443 [00:02<00:00, 135.09it/s]Loading weights:  74%|███████▎  | 326/443 [00:03<00:00, 118.46it/s]Loading weights:  77%|███████▋  | 339/443 [00:03<00:00, 120.51it/s]Loading weights:  79%|███████▉  | 352/443 [00:03<00:00, 119.42it/s]Loading weights:  82%|████████▏ | 365/443 [00:03<00:00, 118.80it/s]Loading weights:  85%|████████▌ | 378/443 [00:03<00:00, 117.62it/s]Loading weights:  88%|████████▊ | 390/443 [00:03<00:00, 117.82it/s]Loading weights:  91%|█████████ | 402/443 [00:03<00:00, 117.78it/s]Loading weights:  95%|█████████▌| 421/443 [00:03<00:00, 137.71it/s]Loading weights:  98%|█████████▊| 435/443 [00:03<00:00, 117.58it/s]Loading weights: 100%|██████████| 443/443 [00:03<00:00, 110.99it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Exp B restricted maps on Qwen3-14B: 300 prompts, 40 x 40 blocks x inputs
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  restricted 0/300  9s
+  restricted 10/300  90s
+  restricted 20/300  165s
+  restricted 30/300  241s
+  restricted 40/300  316s
+  restricted 50/300  388s
+  restricted 60/300  463s
+  restricted 70/300  538s
+  restricted 80/300  609s
+  restricted 90/300  670s
+  restricted 100/300  750s
+  restricted 110/300  821s
+  restricted 120/300  891s
+  restricted 130/300  962s
+  restricted 140/300  1032s
+  restricted 150/300  1102s
+  restricted 160/300  1173s
+  restricted 170/300  1241s
+  restricted 180/300  1311s
+  restricted 190/300  1381s
+  restricted 200/300  1451s
+  restricted 210/300  1526s
+  restricted 220/300  1599s
+  restricted 230/300  1671s
+  restricted 240/300  1748s
+  restricted 250/300  1823s
+  restricted 260/300  1896s
+  restricted 270/300  1963s
+  restricted 280/300  2035s
+  restricted 290/300  2106s
+c {'answer': 0.144, 'distractor': 0.144, 'random': 0.173}
+c_concept {'answer': 0.879, 'distractor': 0.87, 'random': 0.092}
+r {'answer': 0.096, 'distractor': 0.095, 'random': 0.173}
+gain_sign_agree {'answer': 0.972, 'distractor': 0.988, 'random': 0.995}
+JVP/VJP gain rel diff (median): 0.0007826079381629825

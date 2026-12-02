@@ -1,0 +1,40 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   9%|▉         | 36/398 [00:00<00:01, 349.62it/s]Loading weights:  20%|██        | 81/398 [00:00<00:00, 398.92it/s]Loading weights:  32%|███▏      | 126/398 [00:00<00:00, 412.60it/s]Loading weights:  44%|████▎     | 174/398 [00:00<00:00, 428.77it/s]Loading weights:  55%|█████▍    | 217/398 [00:00<00:00, 403.08it/s]Loading weights:  65%|██████▍   | 258/398 [00:00<00:00, 378.41it/s]Loading weights:  75%|███████▌  | 300/398 [00:00<00:00, 385.23it/s]Loading weights:  85%|████████▌ | 339/398 [00:00<00:00, 374.12it/s]Loading weights:  95%|█████████▍| 377/398 [00:00<00:00, 369.61it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 382.89it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Exp B restricted maps on Qwen3-4B: 300 prompts, 36 x 36 blocks x inputs
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  restricted 0/300  8s
+  restricted 10/300  79s
+  restricted 20/300  140s
+  restricted 30/300  205s
+  restricted 40/300  263s
+  restricted 50/300  327s
+  restricted 60/300  391s
+  restricted 70/300  453s
+  restricted 80/300  516s
+  restricted 90/300  585s
+  restricted 100/300  650s
+  restricted 110/300  724s
+  restricted 120/300  789s
+  restricted 130/300  849s
+  restricted 140/300  909s
+  restricted 150/300  974s
+  restricted 160/300  1036s
+  restricted 170/300  1098s
+  restricted 180/300  1158s
+  restricted 190/300  1226s
+  restricted 200/300  1288s
+  restricted 210/300  1349s
+  restricted 220/300  1407s
+  restricted 230/300  1474s
+  restricted 240/300  1540s
+  restricted 250/300  1604s
+  restricted 260/300  1672s
+  restricted 270/300  1733s
+  restricted 280/300  1802s
+  restricted 290/300  1870s
+c {'answer': 0.157, 'distractor': 0.155, 'random': 0.205}
+c_concept {'answer': 0.821, 'distractor': 0.805, 'random': 0.103}
+r {'answer': 0.107, 'distractor': 0.102, 'random': 0.205}
+gain_sign_agree {'answer': 0.961, 'distractor': 0.983, 'random': 1.0}
+JVP/VJP gain rel diff (median): 0.000718728348147124

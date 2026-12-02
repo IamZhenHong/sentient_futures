@@ -1,0 +1,17 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<00:43,  6.62it/s]Loading weights:   8%|▊         | 22/291 [00:00<00:02, 103.58it/s]Loading weights:  14%|█▍        | 41/291 [00:00<00:01, 133.03it/s]Loading weights:  21%|██        | 60/291 [00:00<00:01, 145.29it/s]Loading weights:  29%|██▉       | 85/291 [00:00<00:01, 174.01it/s]Loading weights:  36%|███▌      | 104/291 [00:00<00:01, 170.53it/s]Loading weights:  42%|████▏     | 122/291 [00:00<00:01, 167.24it/s]Loading weights:  48%|████▊     | 140/291 [00:00<00:00, 164.59it/s]Loading weights:  54%|█████▍    | 158/291 [00:01<00:00, 164.18it/s]Loading weights:  61%|██████    | 177/291 [00:01<00:00, 164.34it/s]Loading weights:  67%|██████▋   | 195/291 [00:01<00:00, 165.84it/s]Loading weights:  73%|███████▎  | 213/291 [00:01<00:00, 167.14it/s]Loading weights:  80%|████████  | 234/291 [00:01<00:00, 179.18it/s]Loading weights:  87%|████████▋ | 253/291 [00:01<00:00, 179.21it/s]Loading weights:  93%|█████████▎| 271/291 [00:01<00:00, 177.52it/s]Loading weights:  99%|█████████▉| 289/291 [00:01<00:00, 175.43it/s]Loading weights: 100%|██████████| 291/291 [00:01<00:00, 163.00it/s]
+Mini 1 on Llama-3.1-8B-Instruct: 892 prompts, 32 blocks
+  collected 0/892  0s
+  collected 100/892  19s
+  collected 200/892  40s
+  collected 300/892  61s
+  collected 400/892  81s
+  collected 500/892  102s
+  collected 600/892  123s
+  collected 700/892  145s
+  collected 800/892  165s
+concept            early=0.098 middle=0.118 late=0.054 adjacent=0.184
+raw                early=0.045 middle=0.092 late=0.026 adjacent=0.078
+concept_centred    early=0.063 middle=0.087 late=0.041 adjacent=0.083
+concept_shuffled   early=0.064 middle=0.066 late=0.023 adjacent=0.132
+natural_concept    early=0.141 middle=0.199 late=0.164 adjacent=0.194
+saved /workspace/results/round3/llama-3.1-8b-instruct/mini1

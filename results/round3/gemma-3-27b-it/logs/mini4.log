@@ -1,0 +1,38 @@
+Loading weights:   0%|          | 0/1247 [00:00<?, ?it/s]Loading weights:   0%|          | 3/1247 [00:00<00:47, 26.12it/s]Loading weights:   1%|▏         | 16/1247 [00:00<00:16, 76.42it/s]Loading weights:   2%|▏         | 29/1247 [00:00<00:17, 71.03it/s]Loading weights:   3%|▎         | 42/1247 [00:00<00:14, 80.50it/s]Loading weights:   4%|▍         | 51/1247 [00:00<00:15, 78.44it/s]Loading weights:   5%|▍         | 59/1247 [00:00<00:18, 65.89it/s]Loading weights:   6%|▌         | 69/1247 [00:00<00:17, 69.14it/s]Loading weights:   6%|▋         | 81/1247 [00:01<00:15, 74.59it/s]Loading weights:   7%|▋         | 89/1247 [00:01<00:16, 72.12it/s]Loading weights:   8%|▊         | 97/1247 [00:01<00:18, 63.00it/s]Loading weights:   9%|▊         | 108/1247 [00:01<00:16, 68.78it/s]Loading weights:  10%|▉         | 120/1247 [00:01<00:15, 74.67it/s]Loading weights:  10%|█         | 128/1247 [00:01<00:15, 72.50it/s]Loading weights:  11%|█         | 136/1247 [00:01<00:15, 71.57it/s]Loading weights:  12%|█▏        | 147/1247 [00:02<00:14, 76.57it/s]Loading weights:  13%|█▎        | 159/1247 [00:02<00:13, 80.57it/s]Loading weights:  13%|█▎        | 168/1247 [00:02<00:13, 78.77it/s]Loading weights:  14%|█▍        | 176/1247 [00:02<00:15, 68.59it/s]Loading weights:  15%|█▍        | 186/1247 [00:02<00:14, 71.00it/s]Loading weights:  16%|█▌        | 198/1247 [00:02<00:13, 75.94it/s]Loading weights:  17%|█▋        | 206/1247 [00:02<00:14, 71.55it/s]Loading weights:  17%|█▋        | 214/1247 [00:02<00:15, 67.10it/s]Loading weights:  18%|█▊        | 225/1247 [00:03<00:14, 71.42it/s]Loading weights:  19%|█▉        | 237/1247 [00:03<00:13, 76.53it/s]Loading weights:  20%|█▉        | 245/1247 [00:03<00:13, 72.21it/s]Loading weights:  20%|██        | 253/1247 [00:03<00:15, 64.18it/s]Loading weights:  21%|██        | 264/1247 [00:03<00:14, 69.52it/s]Loading weights:  22%|██▏       | 276/1247 [00:03<00:12, 76.42it/s]Loading weights:  23%|██▎       | 284/1247 [00:03<00:12, 74.81it/s]Loading weights:  23%|██▎       | 292/1247 [00:04<00:14, 65.81it/s]Loading weights:  24%|██▍       | 304/1247 [00:04<00:12, 74.00it/s]Loading weights:  25%|██▌       | 317/1247 [00:04<00:11, 80.10it/s]Loading weights:  26%|██▋       | 330/1247 [00:04<00:10, 84.01it/s]Loading weights:  27%|██▋       | 342/1247 [00:04<00:10, 87.73it/s]Loading weights:  28%|██▊       | 355/1247 [00:04<00:10, 88.14it/s]Loading weights:  29%|██▉       | 367/1247 [00:04<00:09, 89.66it/s]Loading weights:  30%|███       | 377/1247 [00:05<00:09, 90.25it/s]Loading weights:  31%|███       | 387/1247 [00:05<00:10, 82.58it/s]Loading weights:  32%|███▏      | 396/1247 [00:05<00:10, 81.30it/s]Loading weights:  33%|███▎      | 408/1247 [00:05<00:09, 87.65it/s]Loading weights:  34%|███▎      | 420/1247 [00:05<00:08, 94.24it/s]Loading weights:  35%|███▍      | 432/1247 [00:05<00:08, 100.64it/s]Loading weights:  36%|███▌      | 443/1247 [00:05<00:08, 95.53it/s] Loading weights:  36%|███▋      | 453/1247 [00:05<00:09, 81.98it/s]Loading weights:  37%|███▋      | 462/1247 [00:06<00:11, 71.28it/s]Loading weights:  38%|███▊      | 472/1247 [00:06<00:10, 72.34it/s]Loading weights:  39%|███▉      | 484/1247 [00:06<00:09, 78.94it/s]Loading weights:  40%|███▉      | 493/1247 [00:06<00:09, 77.15it/s]Loading weights:  40%|████      | 501/1247 [00:06<00:11, 64.98it/s]Loading weights:  41%|████      | 511/1247 [00:06<00:10, 67.48it/s]Loading weights:  42%|████▏     | 523/1247 [00:06<00:09, 73.69it/s]Loading weights:  43%|████▎     | 531/1247 [00:07<00:10, 71.35it/s]Loading weights:  43%|████▎     | 539/1247 [00:07<00:11, 62.64it/s]Loading weights:  44%|████▍     | 550/1247 [00:07<00:10, 68.14it/s]Loading weights:  45%|████▍     | 561/1247 [00:07<00:09, 71.36it/s]Loading weights:  46%|████▌     | 569/1247 [00:07<00:09, 69.53it/s]Loading weights:  46%|████▋     | 577/1247 [00:07<00:10, 61.17it/s]Loading weights:  47%|████▋     | 589/1247 [00:07<00:09, 69.84it/s]Loading weights:  48%|████▊     | 601/1247 [00:08<00:08, 79.54it/s]Loading weights:  49%|████▉     | 610/1247 [00:08<00:08, 78.66it/s]Loading weights:  50%|████▉     | 619/1247 [00:08<00:09, 69.68it/s]Loading weights:  50%|█████     | 628/1247 [00:08<00:09, 68.66it/s]Loading weights:  51%|█████▏    | 640/1247 [00:08<00:08, 74.06it/s]Loading weights:  52%|█████▏    | 648/1247 [00:08<00:08, 70.16it/s]Loading weights:  53%|█████▎    | 656/1247 [00:08<00:09, 63.13it/s]Loading weights:  53%|█████▎    | 667/1247 [00:08<00:08, 68.41it/s]Loading weights:  54%|█████▍    | 678/1247 [00:09<00:07, 71.32it/s]Loading weights:  55%|█████▌    | 686/1247 [00:09<00:07, 71.15it/s]Loading weights:  56%|█████▌    | 694/1247 [00:09<00:09, 59.85it/s]Loading weights:  57%|█████▋    | 706/1247 [00:09<00:07, 68.31it/s]Loading weights:  58%|█████▊    | 718/1247 [00:09<00:07, 75.02it/s]Loading weights:  58%|█████▊    | 726/1247 [00:09<00:07, 71.25it/s]Loading weights:  59%|█████▉    | 734/1247 [00:10<00:08, 62.31it/s]Loading weights:  60%|█████▉    | 745/1247 [00:10<00:07, 67.45it/s]Loading weights:  61%|██████    | 757/1247 [00:10<00:06, 73.44it/s]Loading weights:  61%|██████▏   | 765/1247 [00:10<00:06, 71.45it/s]Loading weights:  62%|██████▏   | 773/1247 [00:10<00:06, 71.70it/s]Loading weights:  63%|██████▎   | 785/1247 [00:10<00:05, 81.04it/s]Loading weights:  64%|██████▍   | 798/1247 [00:10<00:05, 86.77it/s]Loading weights:  81%|████████  | 1011/1247 [00:10<00:00, 601.85it/s]Loading weights:  98%|█████████▊| 1219/1247 [00:10<00:00, 991.15it/s]Loading weights: 100%|██████████| 1247/1247 [00:10<00:00, 113.67it/s]
+Mini 4 on gemma-3-27b-it: 32 WikiText prompts, 62 blocks, d=5376, dim batch 64
+  prompt 1/32 T=128  189s
+  prompt 2/32 T=128  377s
+  prompt 3/32 T=128  566s
+  prompt 4/32 T=128  698s
+  prompt 5/32 T=128  884s
+  prompt 6/32 T=128  1070s
+  prompt 7/32 T=128  1257s
+  prompt 8/32 T=128  1445s
+  prompt 9/32 T=128  1631s
+  prompt 10/32 T=128  1818s
+  prompt 11/32 T=128  2004s
+  prompt 12/32 T=128  2189s
+  prompt 13/32 T=128  2374s
+  prompt 14/32 T=128  2559s
+  prompt 15/32 T=128  2690s
+  prompt 16/32 T=128  2788s
+  prompt 17/32 T=128  2886s
+  prompt 18/32 T=128  2984s
+  prompt 19/32 T=128  3082s
+  prompt 20/32 T=128  3181s
+  prompt 21/32 T=128  3279s
+  prompt 22/32 T=128  3377s
+  prompt 23/32 T=128  3475s
+  prompt 24/32 T=128  3574s
+  prompt 25/32 T=128  3672s
+  prompt 26/32 T=128  3771s
+  prompt 27/32 T=128  3869s
+  prompt 28/32 T=128  3968s
+  prompt 29/32 T=128  4067s
+  prompt 30/32 T=125  4162s
+  prompt 31/32 T=128  4261s
+  prompt 32/32 T=128  4359s
+raw_frob               early=0.045 early_middle=0.064 middle=0.098 late=0.066 last=0.077 adjacent=0.134 split-half r=1.00
+concept_frob           early=0.039 early_middle=0.054 middle=0.083 late=0.005 last=0.047 adjacent=0.057 split-half r=0.99
+raw_write_overlap      early=0.116 early_middle=0.079 middle=0.073 late=0.037 last=0.051 adjacent=0.111 split-half r=1.00
+raw_read_overlap       early=0.036 early_middle=0.081 middle=0.154 late=0.413 last=0.349 adjacent=0.282 split-half r=1.00

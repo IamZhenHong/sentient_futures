@@ -1,0 +1,11 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   4%|▍         | 16/398 [00:00<00:02, 159.10it/s]Loading weights:  13%|█▎        | 53/398 [00:00<00:01, 280.56it/s]Loading weights:  22%|██▏       | 86/398 [00:00<00:01, 299.25it/s]Loading weights:  30%|███       | 121/398 [00:00<00:00, 318.29it/s]Loading weights:  39%|███▉      | 157/398 [00:00<00:00, 330.63it/s]Loading weights:  48%|████▊     | 192/398 [00:00<00:00, 329.63it/s]Loading weights:  59%|█████▉    | 236/398 [00:00<00:00, 354.05it/s]Loading weights:  70%|██████▉   | 278/398 [00:00<00:00, 369.43it/s]Loading weights:  79%|███████▉  | 315/398 [00:00<00:00, 367.85it/s]Loading weights:  89%|████████▉ | 356/398 [00:01<00:00, 377.39it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 355.11it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+A0 on Qwen3-4B: 1000 prompts
+  per-prompt 0/1000  1s
+  per-prompt 200/1000  30s
+  per-prompt 400/1000  59s
+  per-prompt 600/1000  87s
+  per-prompt 800/1000  116s
+concept         mean=0.057 floor=0.017 p90/95/99=0.093/0.103/0.121 >floor99=0.34 rel>floor(BH)=31 rel!=rest(BH)=18 rel split r=0.84 prompt split r=0.41
+concept_legacy  mean=0.070 floor=0.017 p90/95/99=0.099/0.108/0.121 >floor99=0.66 rel>floor(BH)=31 rel!=rest(BH)=12 rel split r=0.82 prompt split r=0.22
+raw             mean=0.113 floor=0.043 p90/95/99=0.123/0.127/0.134 >floor99=0.99 rel>floor(BH)=31 rel!=rest(BH)=18 rel split r=0.91 prompt split r=0.66

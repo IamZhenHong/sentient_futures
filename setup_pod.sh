@@ -14,7 +14,7 @@ TORCH_VER=$("$VENV/bin/python" -c 'import torch; print(torch.__version__.split("
 echo "torch==${TORCH_VER}" > /tmp/constraints.txt
 
 "$VENV/bin/pip" install -q -c /tmp/constraints.txt \
-  transformers accelerate nnsight transformer_lens datasets \
+  transformers==5.22.1 accelerate nnsight transformer_lens datasets \
   einops matplotlib pandas tqdm huggingface_hub \
   "git+https://github.com/anthropics/jacobian-lens"
 

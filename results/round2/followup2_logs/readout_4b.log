@@ -1,0 +1,61 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   4%|▎         | 14/398 [00:00<00:02, 137.96it/s]Loading weights:   9%|▉         | 37/398 [00:00<00:01, 186.61it/s]Loading weights:  15%|█▍        | 59/398 [00:00<00:01, 201.33it/s]Loading weights:  20%|██        | 80/398 [00:00<00:01, 204.09it/s]Loading weights:  26%|██▌       | 103/398 [00:00<00:01, 212.75it/s]Loading weights:  31%|███▏      | 125/398 [00:00<00:01, 213.19it/s]Loading weights:  37%|███▋      | 147/398 [00:00<00:01, 211.93it/s]Loading weights:  42%|████▏     | 169/398 [00:00<00:01, 211.53it/s]Loading weights:  48%|████▊     | 191/398 [00:00<00:01, 202.64it/s]Loading weights:  53%|█████▎    | 212/398 [00:01<00:00, 194.57it/s]Loading weights:  59%|█████▉    | 234/398 [00:01<00:00, 199.84it/s]Loading weights:  64%|██████▍   | 255/398 [00:01<00:00, 187.06it/s]Loading weights:  70%|██████▉   | 278/398 [00:01<00:00, 197.25it/s]Loading weights:  75%|███████▌  | 300/398 [00:01<00:00, 190.23it/s]Loading weights:  81%|████████  | 321/398 [00:01<00:00, 186.14it/s]Loading weights:  86%|████████▋ | 344/398 [00:01<00:00, 196.59it/s]Loading weights:  91%|█████████▏| 364/398 [00:01<00:00, 197.14it/s]Loading weights:  96%|█████████▋| 384/398 [00:01<00:00, 190.49it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 197.20it/s]
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  prompt 1/32 T=128  25s
+  prompt 2/32 T=128  50s
+  prompt 3/32 T=128  74s
+  prompt 4/32 T=128  99s
+  prompt 5/32 T=128  124s
+  prompt 6/32 T=128  148s
+  prompt 7/32 T=128  173s
+  prompt 8/32 T=128  198s
+  prompt 9/32 T=128  223s
+  prompt 10/32 T=128  247s
+  prompt 11/32 T=128  272s
+  prompt 12/32 T=128  297s
+  prompt 13/32 T=128  322s
+  prompt 14/32 T=128  346s
+  prompt 15/32 T=128  371s
+  prompt 16/32 T=128  396s
+  prompt 17/32 T=128  421s
+  prompt 18/32 T=128  446s
+  prompt 19/32 T=128  470s
+  prompt 20/32 T=128  495s
+  prompt 21/32 T=128  520s
+  prompt 22/32 T=128  545s
+  prompt 23/32 T=128  569s
+  prompt 24/32 T=128  594s
+  prompt 25/32 T=128  619s
+  prompt 26/32 T=128  643s
+  prompt 27/32 T=128  668s
+  prompt 28/32 T=128  693s
+  prompt 29/32 T=128  708s
+  prompt 30/32 T=128  719s
+  prompt 31/32 T=128  731s
+  prompt 32/32 T=128  742s
+Jacobians ready (32 prompts) 746s
+k=  1  748s
+k=  2  748s
+k=  4  749s
+k=  8  749s
+k= 16  749s
+k= 32  749s
+k= 64  749s
+k=128  749s
+k=256  749s
+
+Qwen/Qwen3-4B: early-middle band (layers 6-22)
+readout top-k share of tr M: {1: 0.141, 8: 0.376, 32: 0.571, 256: 0.894}  effective rank 37.9
+readout top-k subspace overlap across depth: {8: 0.39, 32: 0.447, 256: 0.527} chance {8: 0.003125, 32: 0.0125, 256: 0.1}
+U: share of concept energy in top-k {1: 0.232, 8: 0.494, 32: 0.652, 256: 0.899}; raw share {1: 0.0005, 8: 0.0027, 32: 0.0084, 256: 0.0617} (chance k/d)
+R: share of concept energy in top-k {1: 0.2, 8: 0.453, 32: 0.642, 256: 0.917}; raw share {1: 0.0007, 8: 0.0039, 32: 0.0138, 256: 0.0943} (chance k/d)
+concept similarity: none U 0.238 R 0.252  (raw U 0.382 R 0.116)
+  k=  1: top removed U 0.234 R 0.274 | random removed U 0.238 R 0.252 | top only U 0.246 R 0.158
+  k=  2: top removed U 0.224 R 0.289 | random removed U 0.239 R 0.252 | top only U 0.256 R 0.159
+  k=  4: top removed U 0.224 R 0.292 | random removed U 0.239 R 0.252 | top only U 0.249 R 0.184
+  k=  8: top removed U 0.227 R 0.292 | random removed U 0.239 R 0.251 | top only U 0.242 R 0.207
+  k= 16: top removed U 0.232 R 0.291 | random removed U 0.240 R 0.251 | top only U 0.235 R 0.223
+  k= 32: top removed U 0.240 R 0.277 | random removed U 0.241 R 0.250 | top only U 0.230 R 0.240
+  k= 64: top removed U 0.254 R 0.244 | random removed U 0.244 R 0.249 | top only U 0.227 R 0.254
+  k=128: top removed U 0.278 R 0.193 | random removed U 0.248 R 0.246 | top only U 0.226 R 0.260
+  k=256: top removed U 0.316 R 0.134 | random removed U 0.258 R 0.239 | top only U 0.228 R 0.258

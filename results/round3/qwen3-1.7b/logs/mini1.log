@@ -1,0 +1,16 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   5%|▍         | 15/311 [00:00<00:02, 140.74it/s]Loading weights:  32%|███▏      | 101/311 [00:00<00:00, 552.51it/s]Loading weights:  58%|█████▊    | 180/311 [00:00<00:00, 652.98it/s]Loading weights:  82%|████████▏ | 256/311 [00:00<00:00, 693.61it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 649.91it/s]
+Mini 1 on Qwen3-1.7B: 760 prompts, 28 blocks
+  collected 0/760  0s
+  collected 100/760  15s
+  collected 200/760  32s
+  collected 300/760  49s
+  collected 400/760  66s
+  collected 500/760  84s
+  collected 600/760  100s
+  collected 700/760  118s
+concept            early=0.067 middle=0.109 late=0.148 adjacent=0.148
+raw                early=0.078 middle=0.102 late=0.167 adjacent=0.153
+concept_centred    early=0.053 middle=0.066 late=0.107 adjacent=0.097
+concept_shuffled   early=0.029 middle=0.065 late=0.077 adjacent=0.081
+natural_concept    early=0.080 middle=0.155 late=0.171 adjacent=0.175
+saved /workspace/results/round3/qwen3-1.7b/mini1

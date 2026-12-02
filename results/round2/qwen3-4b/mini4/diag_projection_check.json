@@ -1,0 +1,86 @@
+{
+ "strict_diagonal": {
+  "none": {
+   "raw_frob": 0.44083887338638306,
+   "concept_frob": 0.3085092417868514
+  },
+  "coordinate_k8": {
+   "raw_frob": 0.44523632526397705,
+   "concept_frob": 0.31135521574105995
+  },
+  "coordinate_k32": {
+   "raw_frob": 0.44799041748046875,
+   "concept_frob": 0.319806646838947
+  },
+  "principal_k8": {
+   "raw_frob": 0.4450371265411377,
+   "concept_frob": 0.31001137042285104
+  },
+  "principal_k32": {
+   "raw_frob": 0.4473915100097656,
+   "concept_frob": 0.3152744894357088
+  },
+  "mean_k1": {
+   "raw_frob": 0.4435104429721832,
+   "concept_frob": 0.3078211220076837
+  },
+  "random_k32_d0": {
+   "raw_frob": 0.44333162903785706,
+   "concept_frob": 0.3107411217772151
+  },
+  "random_k32_d1": {
+   "raw_frob": 0.4433269202709198,
+   "concept_frob": 0.31081348867436537
+  },
+  "random_k32_d2": {
+   "raw_frob": 0.44331517815589905,
+   "concept_frob": 0.3108562359694738
+  },
+  "whiten": {
+   "raw_frob": 0.40504059195518494,
+   "concept_frob": 0.27566394106266306
+  }
+ },
+ "estimator": {
+  "none": {
+   "raw_frob": 0.37187084555625916,
+   "concept_frob": 0.22591042903613623
+  },
+  "coordinate_k8": {
+   "raw_frob": 0.376166969537735,
+   "concept_frob": 0.22987960089437542
+  },
+  "coordinate_k32": {
+   "raw_frob": 0.37914836406707764,
+   "concept_frob": 0.24144524497874892
+  },
+  "principal_k8": {
+   "raw_frob": 0.3757789731025696,
+   "concept_frob": 0.22768071516094743
+  },
+  "principal_k32": {
+   "raw_frob": 0.3780565857887268,
+   "concept_frob": 0.23285863778804916
+  },
+  "mean_k1": {
+   "raw_frob": 0.37427231669425964,
+   "concept_frob": 0.2253169288366421
+  },
+  "random_k32_d0": {
+   "raw_frob": 0.37413591146469116,
+   "concept_frob": 0.22829041166781103
+  },
+  "random_k32_d1": {
+   "raw_frob": 0.3741379976272583,
+   "concept_frob": 0.22822529875185052
+  },
+  "random_k32_d2": {
+   "raw_frob": 0.37411707639694214,
+   "concept_frob": 0.22800391551462104
+  },
+  "whiten": {
+   "raw_frob": 0.35455647110939026,
+   "concept_frob": 0.20532894093750084
+  }
+ }
+}

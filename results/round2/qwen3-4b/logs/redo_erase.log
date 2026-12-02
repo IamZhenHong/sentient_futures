@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 8491.92it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+U          {'raw_frob': 0.389, 'concept_frob': 0.244}
+(I+U)U     {'raw_frob': 0.406, 'concept_frob': 0.226}
+energy ratio (I+U)U / U, layers 6-22: 0.573
+k=16: erase overlap 6-22 0.048 (random 0.006); own-erase energy 0.025; shared-erase share of <U_l,U_l'> 0.015 (random 0.006)
+k=64: erase overlap 6-22 0.062 (random 0.025); own-erase energy 0.088; shared-erase share of <U_l,U_l'> 0.061 (random 0.025)
+k=256: erase overlap 6-22 0.142 (random 0.100); own-erase energy 0.276; shared-erase share of <U_l,U_l'> 0.230 (random 0.100)
+smallest singular values of I+U, layers 6-22 (min): 0.0

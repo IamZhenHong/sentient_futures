@@ -1,0 +1,57 @@
+trajectory on Qwen3-4B: 1000 correct-set + 500 wrong-set prompts
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   4%|▎         | 14/398 [00:00<00:02, 134.22it/s]Loading weights:  10%|▉         | 38/398 [00:00<00:01, 187.92it/s]Loading weights:  15%|█▌        | 60/398 [00:00<00:01, 200.89it/s]Loading weights:  20%|██        | 81/398 [00:00<00:01, 201.30it/s]Loading weights:  26%|██▋       | 105/398 [00:00<00:01, 212.96it/s]Loading weights:  32%|███▏      | 129/398 [00:00<00:01, 219.15it/s]Loading weights:  39%|███▊      | 154/398 [00:00<00:01, 225.90it/s]Loading weights:  44%|████▍     | 177/398 [00:00<00:00, 225.54it/s]Loading weights:  50%|█████     | 200/398 [00:00<00:00, 224.97it/s]Loading weights:  56%|█████▌    | 223/398 [00:01<00:00, 218.50it/s]Loading weights:  62%|██████▏   | 245/398 [00:01<00:00, 212.32it/s]Loading weights:  67%|██████▋   | 268/398 [00:01<00:00, 216.13it/s]Loading weights:  73%|███████▎  | 291/398 [00:01<00:00, 212.43it/s]Loading weights:  79%|███████▊  | 313/398 [00:01<00:00, 212.80it/s]Loading weights:  84%|████████▍ | 335/398 [00:01<00:00, 212.40it/s]Loading weights:  90%|████████▉ | 357/398 [00:01<00:00, 212.09it/s]Loading weights:  95%|█████████▌| 379/398 [00:01<00:00, 213.67it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 215.54it/s]
+  0/1500  0s
+  200/1500  5s
+  400/1500  18s
+  600/1500  32s
+  800/1500  47s
+  1000/1500  62s
+  1200/1500  77s
+  1400/1500  92s
+Loading weights:   0%|          | 0/29 [00:00<?, ?it/s]Loading weights: 100%|██████████| 29/29 [00:00<00:00, 5273.11it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie predictions.bias to predictions.decoder.bias, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] [1mAlbertForMaskedLM LOAD REPORT[0m from: albert/albert-xxlarge-v2
+Key                  | Status     |  | 
+---------------------+------------+--+-
+albert.pooler.weight | UNEXPECTED |  | 
+albert.pooler.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+easy    n= 334  settle(top-1, J-lens) 26.2/36  settle(KL<0.5) 27.3  logit-lens settle 28.0
+medium  n= 333  settle(top-1, J-lens) 26.8/36  settle(KL<0.5) 33.5  logit-lens settle 28.9
+hard    n= 333  settle(top-1, J-lens) 28.9/36  settle(KL<0.5) 35.6  logit-lens settle 31.6
+wrong   n= 500  settle(top-1, J-lens) 34.0/36  settle(KL<0.5) 35.4  logit-lens settle 33.6
+tests: {
+ "jlens_settle_hard_vs_easy": {
+  "U": 76204.0,
+  "p": 1.272561608065297e-16,
+  "p_a_greater": 0.6851522180863499
+ },
+ "jlens_settle_vs_confidence": {
+  "rho": -0.27190871590871596,
+  "p": 4.40819495121977e-19
+ },
+ "jlens_settle_wrong_vs_correct": {
+  "U": 449405.0,
+  "p": 2.7738212740124837e-140,
+  "p_a_greater": 0.89881
+ },
+ "logit_settle_hard_vs_easy": {
+  "U": 85596.0,
+  "p": 1.92386190951948e-33,
+  "p_a_greater": 0.7695959432486379
+ },
+ "logit_settle_vs_confidence": {
+  "rho": -0.41156853956853956,
+  "p": 3.553907241081476e-46
+ },
+ "logit_settle_wrong_vs_correct": {
+  "U": 396072.0,
+  "p": 3.557545387005194e-76,
+  "p_a_greater": 0.792144
+ }
+}
+ALBERT easy    settle(top-1) 8.7/12
+ALBERT medium  settle(top-1) 9.8/12
+ALBERT hard    settle(top-1) 10.5/12

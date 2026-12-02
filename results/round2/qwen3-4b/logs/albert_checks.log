@@ -1,0 +1,64 @@
+Loading weights:   0%|          | 0/29 [00:00<?, ?it/s]Loading weights: 100%|██████████| 29/29 [00:00<00:00, 11721.58it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie predictions.bias to predictions.decoder.bias, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] [1mAlbertForMaskedLM LOAD REPORT[0m from: albert/albert-xxlarge-v2
+Key                  | Status     |  | 
+---------------------+------------+--+-
+albert.pooler.bias   | UNEXPECTED |  | 
+albert.pooler.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Mini 2 on ALBERT-xxlarge-v2 (tied): 100 prompts, 12 blocks
+  0/100  4s
+  50/100  218s
+/workspace/recurrence/mini2_repeat_skip_swap.py:113: RuntimeWarning: Mean of empty slice
+  mean = {m: np.nanmean(v, axis=2) for m, v in metrics.items()}  # [variant, l]
+repeat          middle KL=0.000 acc=1.00 first KL=-0.000 last KL=-0.000
+skip            middle KL=0.144 acc=0.91 first KL=0.144 last KL=0.144
+swap            middle KL=0.000 acc=1.00 first KL=-0.000 last KL=-0.000
+random_repeat   middle KL=0.000 acc=1.00 first KL=-0.000 last KL=-0.000
+random_skip     middle KL=0.079 acc=0.92 first KL=0.359 last KL=0.165
+repeat4         middle KL=-0.000 acc=1.00 first KL=0.000 last KL=-0.000
+skip4           middle KL=1.953 acc=0.38 first KL=1.953 last KL=1.953
+random_repeat4  middle KL=-0.000 acc=1.00 first KL=0.000 last KL=-0.000
+random_skip4    middle KL=0.117 acc=0.89 first KL=1.040 last KL=0.285
+skip/repeat middle KL ratio = 26864834.76
+skip4/repeat4 middle KL ratio = -490688371.77
+{
+ "mini1_projected": true,
+ "restricted": true,
+ "mini2_repeat_swap_zero": true
+}
+{
+ "answer_gradient": {
+  "cos_c": {
+   "min": 1.0,
+   "mean": 1.0
+  },
+  "cos_r": {
+   "min": 1.0,
+   "mean": 1.0
+  },
+  "gain_sign_agree": {
+   "min": 1.0,
+   "mean": 1.0
+  },
+  "gain_abs_log_ratio_max": 0.0
+ },
+ "random": {
+  "cos_c": {
+   "min": 1.0,
+   "mean": 1.0
+  },
+  "cos_r": {
+   "min": 1.0,
+   "mean": 1.0
+  },
+  "gain_sign_agree": {
+   "min": 1.0,
+   "mean": 1.0
+  },
+  "gain_abs_log_ratio_max": 0.0
+ },
+ "jvp_vjp_gain_rel_diff_median": 3.094121581170839e-08
+}

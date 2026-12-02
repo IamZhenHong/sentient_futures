@@ -1,0 +1,8 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 8279.72it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+-2 {'early': 0.039, 'early_middle': 0.149, 'middle': 0.108, 'late': -0.008, 'last': 0.069, 'adjacent': 0.021}
+-1 {'early': 0.031, 'early_middle': 0.068, 'middle': 0.023, 'late': -0.014, 'last': 0.062, 'adjacent': 0.016}
+0 {'early': 0.106, 'early_middle': 0.244, 'middle': 0.206, 'late': 0.013, 'last': 0.067, 'adjacent': 0.117}
+1 {'early': 0.116, 'early_middle': 0.243, 'middle': 0.208, 'late': 0.018, 'last': 0.078, 'adjacent': 0.179}
+2 {'early': 0.124, 'early_middle': 0.254, 'middle': 0.221, 'late': 0.022, 'last': 0.078, 'adjacent': 0.184}
+unembed_only {'early': 0.169, 'early_middle': 0.398, 'middle': 0.36, 'late': 0.039, 'last': 0.078, 'adjacent': 0.252}

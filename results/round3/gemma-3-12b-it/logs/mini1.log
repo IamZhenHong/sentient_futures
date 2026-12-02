@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/1065 [00:00<?, ?it/s]Loading weights:   3%|▎         | 30/1065 [00:00<00:03, 275.47it/s]Loading weights:   5%|▌         | 58/1065 [00:00<00:04, 219.35it/s]Loading weights:   8%|▊         | 82/1065 [00:00<00:04, 220.60it/s]Loading weights:  10%|█         | 107/1065 [00:00<00:04, 222.46it/s]Loading weights:  12%|█▏        | 130/1065 [00:00<00:04, 218.62it/s]Loading weights:  15%|█▍        | 159/1065 [00:00<00:03, 236.22it/s]Loading weights:  18%|█▊        | 187/1065 [00:00<00:03, 241.07it/s]Loading weights:  20%|██        | 218/1065 [00:00<00:03, 256.50it/s]Loading weights:  24%|██▎       | 251/1065 [00:01<00:03, 271.14it/s]Loading weights:  27%|██▋       | 286/1065 [00:01<00:02, 293.16it/s]Loading weights:  30%|██▉       | 316/1065 [00:01<00:02, 263.08it/s]Loading weights:  32%|███▏      | 343/1065 [00:01<00:02, 250.22it/s]Loading weights:  35%|███▍      | 369/1065 [00:01<00:02, 251.47it/s]Loading weights:  37%|███▋      | 395/1065 [00:01<00:02, 244.11it/s]Loading weights:  39%|███▉      | 420/1065 [00:01<00:02, 244.94it/s]Loading weights:  42%|████▏     | 445/1065 [00:01<00:02, 238.97it/s]Loading weights:  44%|████▍     | 471/1065 [00:01<00:02, 237.10it/s]Loading weights:  46%|████▋     | 495/1065 [00:02<00:02, 233.39it/s]Loading weights:  49%|████▊     | 519/1065 [00:02<00:02, 224.66it/s]Loading weights:  51%|█████     | 542/1065 [00:02<00:02, 210.18it/s]Loading weights:  53%|█████▎    | 564/1065 [00:02<00:02, 205.02it/s]Loading weights:  55%|█████▌    | 589/1065 [00:02<00:02, 211.87it/s]Loading weights:  58%|█████▊    | 614/1065 [00:02<00:02, 217.17it/s]Loading weights:  73%|███████▎  | 773/1065 [00:02<00:00, 596.26it/s]Loading weights: 100%|██████████| 1065/1065 [00:02<00:00, 379.90it/s]
+Mini 1 on gemma-3-12b-it: 902 prompts, 48 blocks
+  collected 0/902  0s
+  collected 100/902  50s
+  collected 200/902  102s
+  collected 300/902  154s
+  collected 400/902  206s
+  collected 500/902  259s
+  collected 600/902  311s
+  collected 700/902  364s
+  collected 800/902  414s
+  collected 900/902  464s
+concept            early=0.074 middle=0.056 late=0.034 adjacent=0.085
+raw                early=0.248 middle=0.412 late=0.335 adjacent=0.429
+concept_centred    early=0.043 middle=0.057 late=0.026 adjacent=0.067
+concept_shuffled   early=0.055 middle=0.019 late=0.014 adjacent=0.045
+natural_concept    early=0.082 middle=0.054 late=0.041 adjacent=0.092
+saved /workspace/results/round3/gemma-3-12b-it/mini1

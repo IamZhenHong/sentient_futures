@@ -1,0 +1,61 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<02:27,  2.70it/s]Loading weights:   2%|▏         | 7/399 [00:00<00:21, 18.04it/s]Loading weights:   7%|▋         | 28/399 [00:00<00:05, 67.02it/s]Loading weights:  12%|█▏        | 46/399 [00:00<00:03, 91.29it/s]Loading weights:  16%|█▌        | 63/399 [00:00<00:03, 111.96it/s]Loading weights:  19%|█▉        | 77/399 [00:00<00:02, 114.66it/s]Loading weights:  23%|██▎       | 90/399 [00:01<00:02, 113.97it/s]Loading weights:  26%|██▌       | 103/399 [00:01<00:02, 109.34it/s]Loading weights:  29%|██▉       | 115/399 [00:01<00:02, 103.72it/s]Loading weights:  32%|███▏      | 126/399 [00:01<00:02, 104.27it/s]Loading weights:  34%|███▍      | 137/399 [00:01<00:02, 105.48it/s]Loading weights:  37%|███▋      | 148/399 [00:01<00:02, 106.10it/s]Loading weights:  40%|███▉      | 159/399 [00:01<00:02, 106.04it/s]Loading weights:  43%|████▎     | 170/399 [00:01<00:02, 105.91it/s]Loading weights:  45%|████▌     | 181/399 [00:01<00:02, 105.22it/s]Loading weights:  48%|████▊     | 192/399 [00:02<00:01, 105.51it/s]Loading weights:  51%|█████     | 203/399 [00:02<00:01, 105.68it/s]Loading weights:  54%|█████▎    | 214/399 [00:02<00:01, 105.82it/s]Loading weights:  56%|█████▋    | 225/399 [00:02<00:01, 105.75it/s]Loading weights:  59%|█████▉    | 236/399 [00:02<00:01, 105.71it/s]Loading weights:  62%|██████▏   | 247/399 [00:02<00:01, 105.63it/s]Loading weights:  65%|██████▍   | 258/399 [00:02<00:01, 105.89it/s]Loading weights:  67%|██████▋   | 269/399 [00:02<00:01, 105.90it/s]Loading weights:  70%|███████   | 280/399 [00:02<00:01, 105.97it/s]Loading weights:  73%|███████▎  | 292/399 [00:03<00:01, 97.61it/s] Loading weights:  78%|███████▊  | 312/399 [00:03<00:00, 120.91it/s]Loading weights:  82%|████████▏ | 326/399 [00:03<00:00, 125.63it/s]Loading weights:  85%|████████▌ | 340/399 [00:03<00:00, 129.56it/s]Loading weights:  89%|████████▉ | 355/399 [00:03<00:00, 125.75it/s]Loading weights:  93%|█████████▎| 372/399 [00:03<00:00, 134.57it/s]Loading weights:  97%|█████████▋| 389/399 [00:03<00:00, 140.13it/s]Loading weights: 100%|██████████| 399/399 [00:03<00:00, 106.04it/s]
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  prompt 1/32 T=128  25s
+  prompt 2/32 T=128  50s
+  prompt 3/32 T=128  75s
+  prompt 4/32 T=128  100s
+  prompt 5/32 T=128  125s
+  prompt 6/32 T=128  150s
+  prompt 7/32 T=128  175s
+  prompt 8/32 T=128  200s
+  prompt 9/32 T=128  225s
+  prompt 10/32 T=128  250s
+  prompt 11/32 T=128  275s
+  prompt 12/32 T=128  300s
+  prompt 13/32 T=128  325s
+  prompt 14/32 T=128  350s
+  prompt 15/32 T=128  375s
+  prompt 16/32 T=128  400s
+  prompt 17/32 T=128  424s
+  prompt 18/32 T=128  449s
+  prompt 19/32 T=128  474s
+  prompt 20/32 T=128  499s
+  prompt 21/32 T=128  524s
+  prompt 22/32 T=128  549s
+  prompt 23/32 T=128  573s
+  prompt 24/32 T=128  598s
+  prompt 25/32 T=128  623s
+  prompt 26/32 T=128  648s
+  prompt 27/32 T=128  672s
+  prompt 28/32 T=128  697s
+  prompt 29/32 T=128  722s
+  prompt 30/32 T=128  747s
+  prompt 31/32 T=128  772s
+  prompt 32/32 T=128  797s
+Jacobians ready (32 prompts) 803s
+k=  1  810s
+k=  2  811s
+k=  4  811s
+k=  8  812s
+k= 16  812s
+k= 32  812s
+k= 64  813s
+k=128  813s
+k=256  814s
+
+Qwen/Qwen3-8B: early-middle band (layers 6-22)
+readout top-k share of tr M: {1: 0.178, 8: 0.441, 32: 0.601, 256: 0.856}  effective rank 29.1
+readout top-k subspace overlap across depth: {8: 0.374, 32: 0.43, 256: 0.504} chance {8: 0.001953125, 32: 0.0078125, 256: 0.0625}
+U: share of concept energy in top-k {1: 0.255, 8: 0.551, 32: 0.688, 256: 0.879}; raw share {1: 0.0003, 8: 0.002, 32: 0.0065, 256: 0.0434} (chance k/d)
+R: share of concept energy in top-k {1: 0.235, 8: 0.522, 32: 0.677, 256: 0.891}; raw share {1: 0.0004, 8: 0.0026, 32: 0.009, 256: 0.0607} (chance k/d)
+concept similarity: none U 0.195 R 0.176  (raw U 0.315 R 0.091)
+  k=  1: top removed U 0.192 R 0.193 | random removed U 0.195 R 0.176 | top only U 0.198 R 0.120
+  k=  2: top removed U 0.184 R 0.210 | random removed U 0.195 R 0.176 | top only U 0.203 R 0.120
+  k=  4: top removed U 0.184 R 0.214 | random removed U 0.195 R 0.176 | top only U 0.199 R 0.133
+  k=  8: top removed U 0.186 R 0.217 | random removed U 0.195 R 0.176 | top only U 0.195 R 0.144
+  k= 16: top removed U 0.189 R 0.218 | random removed U 0.196 R 0.176 | top only U 0.191 R 0.153
+  k= 32: top removed U 0.194 R 0.209 | random removed U 0.196 R 0.175 | top only U 0.189 R 0.164
+  k= 64: top removed U 0.202 R 0.188 | random removed U 0.197 R 0.175 | top only U 0.187 R 0.174
+  k=128: top removed U 0.216 R 0.154 | random removed U 0.199 R 0.173 | top only U 0.185 R 0.180
+  k=256: top removed U 0.240 R 0.119 | random removed U 0.204 R 0.171 | top only U 0.186 R 0.181

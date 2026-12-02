@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/443 [00:00<?, ?it/s]Loading weights:   0%|          | 1/443 [00:00<01:25,  5.15it/s]Loading weights:   0%|          | 2/443 [00:00<01:32,  4.78it/s]Loading weights:   3%|▎         | 12/443 [00:00<00:13, 31.93it/s]Loading weights:   5%|▌         | 24/443 [00:00<00:07, 57.34it/s]Loading weights:   8%|▊         | 37/443 [00:00<00:05, 73.50it/s]Loading weights:  11%|█         | 48/443 [00:00<00:04, 83.14it/s]Loading weights:  13%|█▎        | 59/443 [00:00<00:04, 87.06it/s]Loading weights:  16%|█▌        | 70/443 [00:01<00:04, 89.01it/s]Loading weights:  18%|█▊        | 81/443 [00:01<00:03, 92.98it/s]Loading weights:  21%|██        | 92/443 [00:01<00:03, 95.69it/s]Loading weights:  23%|██▎       | 104/443 [00:01<00:03, 95.84it/s]Loading weights:  26%|██▌       | 116/443 [00:01<00:03, 96.53it/s]Loading weights:  29%|██▉       | 130/443 [00:01<00:02, 107.92it/s]Loading weights:  32%|███▏      | 142/443 [00:01<00:02, 111.04it/s]Loading weights:  36%|███▌      | 158/443 [00:01<00:02, 117.13it/s]Loading weights:  38%|███▊      | 170/443 [00:01<00:02, 112.15it/s]Loading weights:  41%|████      | 182/443 [00:02<00:02, 106.60it/s]Loading weights:  44%|████▎     | 193/443 [00:02<00:02, 105.21it/s]Loading weights:  46%|████▌     | 204/443 [00:02<00:02, 103.62it/s]Loading weights:  49%|████▊     | 215/443 [00:02<00:02, 102.88it/s]Loading weights:  51%|█████     | 226/443 [00:02<00:02, 102.81it/s]Loading weights:  53%|█████▎    | 237/443 [00:02<00:01, 103.76it/s]Loading weights:  56%|█████▌    | 248/443 [00:02<00:01, 103.67it/s]Loading weights:  58%|█████▊    | 259/443 [00:02<00:01, 104.46it/s]Loading weights:  62%|██████▏   | 274/443 [00:02<00:01, 116.56it/s]Loading weights:  65%|██████▍   | 286/443 [00:03<00:01, 117.19it/s]Loading weights:  68%|██████▊   | 301/443 [00:03<00:01, 118.92it/s]Loading weights:  71%|███████   | 313/443 [00:03<00:01, 113.55it/s]Loading weights:  73%|███████▎  | 325/443 [00:03<00:01, 106.11it/s]Loading weights:  76%|███████▌  | 336/443 [00:03<00:01, 106.63it/s]Loading weights:  78%|███████▊  | 347/443 [00:03<00:00, 106.95it/s]Loading weights:  81%|████████  | 358/443 [00:03<00:00, 107.71it/s]Loading weights:  83%|████████▎ | 369/443 [00:03<00:00, 108.34it/s]Loading weights:  87%|████████▋ | 384/443 [00:03<00:00, 119.12it/s]Loading weights:  90%|████████▉ | 398/443 [00:04<00:00, 124.91it/s]Loading weights:  93%|█████████▎| 411/443 [00:04<00:00, 119.68it/s]Loading weights:  96%|█████████▌| 424/443 [00:04<00:00, 108.79it/s]Loading weights:  98%|█████████▊| 436/443 [00:04<00:00, 110.03it/s]Loading weights: 100%|██████████| 443/443 [00:04<00:00, 99.91it/s] 
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Mini 1 on Qwen3-14B: 901 prompts, 40 blocks
+  collected 0/901  1s
+  collected 100/901  55s
+  collected 200/901  108s
+  collected 300/901  162s
+  collected 400/901  215s
+  collected 500/901  269s
+  collected 600/901  322s
+  collected 700/901  376s
+  collected 800/901  428s
+  collected 900/901  481s
+concept            early=0.141 middle=0.104 late=0.126 adjacent=0.210
+raw                early=0.104 middle=0.102 late=0.158 adjacent=0.168
+concept_centred    early=0.114 middle=0.079 late=0.101 adjacent=0.136
+concept_shuffled   early=0.075 middle=0.047 late=0.055 adjacent=0.116
+natural_concept    early=0.226 middle=0.067 late=0.166 adjacent=0.209
+saved /workspace/results/round2/qwen3-14b/mini1

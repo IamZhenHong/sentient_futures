@@ -1,0 +1,43 @@
+Loading weights:   0%|          | 0/340 [00:00<?, ?it/s]Loading weights:  39%|███▉      | 132/340 [00:00<00:00, 1291.50it/s]Loading weights:  95%|█████████▍| 322/340 [00:00<00:00, 1644.15it/s]Loading weights: 100%|██████████| 340/340 [00:00<00:00, 1616.23it/s]
+{
+ "model": "google/gemma-3-1b-it",
+ "n_layers": 26,
+ "d_model": 1152,
+ "layer_types": [
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention"
+ ],
+ "replay_max_abs_diff": 0.0,
+ "block_output_max_abs_diff": 0.0,
+ "update_cos_min": 0.9996554255485535,
+ "update_cos_mean": 0.9998807276670749,
+ "lens_top1_agree": 3,
+ "native_top1_is_answer": 4,
+ "n_prompts": 4,
+ "final_norm_gain_rel_err": 0.0022991630248725414,
+ "pass": true
+}

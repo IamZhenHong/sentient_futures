@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/236 [00:00<?, ?it/s]Loading weights: 100%|██████████| 236/236 [00:00<00:00, 4890.57it/s]
+Mini 1 on gemma-3-270m-it: 545 prompts, 18 blocks
+  collected 0/545  0s
+  collected 100/545  4s
+  collected 200/545  7s
+  collected 300/545  10s
+  collected 400/545  14s
+  collected 500/545  17s
+concept            early=-0.008 middle=0.007 late=0.045 adjacent=-0.005
+raw                early=0.127 middle=0.433 late=0.191 adjacent=0.294
+concept_centred    early=0.012 middle=0.012 late=0.059 adjacent=0.034
+concept_shuffled   early=-0.011 middle=0.001 late=0.013 adjacent=-0.025
+natural_concept    early=0.082 middle=0.026 late=0.094 adjacent=0.046
+saved /workspace/results/round3/gemma-3-270m-it/mini1

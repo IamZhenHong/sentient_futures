@@ -1,0 +1,41 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  5.75it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  4.69it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  4.41it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  5.54it/s]
+Huginn-0125, 64 steps: 826 pool + 430 wrong-pool prompts with single-token answers
+  0/1256  1s
+  200/1256  94s
+  400/1256  191s
+  600/1256  288s
+  800/1256  385s
+  1000/1256  483s
+  1200/1256  580s
+  0/200  0s
+easy    n= 260  settle(top-1) 2.8/64  settle(KL<0.5) 3.7
+medium  n= 259  settle(top-1) 4.5/64  settle(KL<0.5) 5.2
+hard    n= 259  settle(top-1) 7.4/64  settle(KL<0.5) 5.1
+wrong   n= 478  settle(top-1) 10.9/64  settle(KL<0.5) 5.6
+accuracy on the pool: 0.8087167070217918  KL-monotone step fraction: 0.6268784832802548
+tests: {
+ "exit_settle_hard_vs_easy": {
+  "U": 51506.0,
+  "p": 1.607881037135339e-25,
+  "p_a_greater": 0.7648648648648648
+ },
+ "exit_settle_vs_confidence": {
+  "rho": -0.39080188146455297,
+  "p": 2.829875366204621e-32
+ },
+ "exit_settle_wrong_vs_correct": {
+  "U": 269560.0,
+  "p": 6.265795433536316e-41,
+  "p_a_greater": 0.7248496843101613
+ }
+}
+seed check: {
+ "n": 163,
+ "same_final_top1": 1.0,
+ "settle_spearman": {
+  "rho": 0.8842031467349438,
+  "p": 1.7658822454089184e-127
+ },
+ "settle_mean_abs_diff": 0.6748466257668712
+}

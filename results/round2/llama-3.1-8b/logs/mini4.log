@@ -1,0 +1,72 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<00:30,  9.43it/s]Loading weights:   1%|          | 2/291 [00:00<00:37,  7.65it/s]Loading weights:   5%|▍         | 14/291 [00:00<00:05, 50.02it/s]Loading weights:  10%|▉         | 28/291 [00:00<00:03, 79.74it/s]Loading weights:  13%|█▎        | 38/291 [00:00<00:02, 86.28it/s]Loading weights:  17%|█▋        | 49/291 [00:00<00:02, 87.30it/s]Loading weights:  20%|██        | 59/291 [00:00<00:02, 87.57it/s]Loading weights:  24%|██▎       | 69/291 [00:00<00:02, 84.87it/s]Loading weights:  28%|██▊       | 82/291 [00:01<00:02, 96.21it/s]Loading weights:  32%|███▏      | 92/291 [00:01<00:02, 97.16it/s]Loading weights:  35%|███▌      | 102/291 [00:01<00:02, 94.32it/s]Loading weights:  38%|███▊      | 112/291 [00:01<00:02, 85.80it/s]Loading weights:  42%|████▏     | 122/291 [00:01<00:01, 84.57it/s]Loading weights:  45%|████▌     | 132/291 [00:01<00:01, 86.05it/s]Loading weights:  49%|████▉     | 144/291 [00:01<00:01, 93.09it/s]Loading weights:  53%|█████▎    | 155/291 [00:01<00:01, 97.56it/s]Loading weights:  57%|█████▋    | 166/291 [00:01<00:01, 97.96it/s]Loading weights:  62%|██████▏   | 180/291 [00:02<00:01, 108.80it/s]Loading weights:  66%|██████▋   | 193/291 [00:02<00:00, 111.85it/s]Loading weights:  70%|███████   | 205/291 [00:02<00:00, 111.37it/s]Loading weights:  75%|███████▍  | 217/291 [00:02<00:00, 113.50it/s]Loading weights:  79%|███████▊  | 229/291 [00:02<00:00, 109.39it/s]Loading weights:  83%|████████▎ | 241/291 [00:02<00:00, 100.91it/s]Loading weights:  88%|████████▊ | 256/291 [00:02<00:00, 112.41it/s]Loading weights:  92%|█████████▏| 268/291 [00:02<00:00, 109.92it/s]Loading weights:  97%|█████████▋| 283/291 [00:02<00:00, 118.82it/s]Loading weights: 100%|██████████| 291/291 [00:03<00:00, 96.32it/s] 
+Mini 4 on Llama-3.1-8B: 64 WikiText prompts, 32 blocks, d=4096, dim batch 128
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  prompt 1/64 T=128  29s
+  prompt 2/64 T=128  63s
+  prompt 3/64 T=128  105s
+  prompt 4/64 T=128  146s
+  prompt 5/64 T=128  187s
+  prompt 6/64 T=128  228s
+  prompt 7/64 T=128  269s
+  prompt 8/64 T=128  311s
+  prompt 9/64 T=128  351s
+  prompt 10/64 T=128  389s
+  prompt 11/64 T=128  423s
+  prompt 12/64 T=128  458s
+  prompt 13/64 T=128  495s
+  prompt 14/64 T=128  534s
+  prompt 15/64 T=128  581s
+  prompt 16/64 T=128  630s
+  prompt 17/64 T=128  668s
+  prompt 18/64 T=128  708s
+  prompt 19/64 T=128  741s
+  prompt 20/64 T=128  773s
+  prompt 21/64 T=128  806s
+  prompt 22/64 T=128  838s
+  prompt 23/64 T=128  870s
+  prompt 24/64 T=128  903s
+  prompt 25/64 T=128  935s
+  prompt 26/64 T=128  967s
+  prompt 27/64 T=128  999s
+  prompt 28/64 T=128  1032s
+  prompt 29/64 T=128  1064s
+  prompt 30/64 T=124  1096s
+  prompt 31/64 T=128  1129s
+  prompt 32/64 T=128  1161s
+  prompt 33/64 T=128  1194s
+  prompt 34/64 T=128  1227s
+  prompt 35/64 T=128  1250s
+  prompt 36/64 T=128  1279s
+  prompt 37/64 T=128  1309s
+  prompt 38/64 T=128  1339s
+  prompt 39/64 T=128  1369s
+  prompt 40/64 T=128  1399s
+  prompt 41/64 T=128  1429s
+  prompt 42/64 T=128  1460s
+  prompt 43/64 T=128  1490s
+  prompt 44/64 T=128  1520s
+  prompt 45/64 T=128  1550s
+  prompt 46/64 T=128  1580s
+  prompt 47/64 T=128  1610s
+  prompt 48/64 T=128  1640s
+  prompt 49/64 T=128  1670s
+  prompt 50/64 T=128  1700s
+  prompt 51/64 T=128  1731s
+  prompt 52/64 T=128  1761s
+  prompt 53/64 T=128  1791s
+  prompt 54/64 T=128  1821s
+  prompt 55/64 T=128  1851s
+  prompt 56/64 T=128  1874s
+  prompt 57/64 T=128  1917s
+  prompt 58/64 T=128  1963s
+  prompt 59/64 T=128  2010s
+  prompt 60/64 T=128  2056s
+  prompt 61/64 T=128  2102s
+  prompt 62/64 T=128  2148s
+  prompt 63/64 T=128  2194s
+  prompt 64/64 T=128  2240s
+raw_frob               early=0.236 early_middle=0.349 middle=0.319 late=0.017 last=0.104 adjacent=0.234 split-half r=1.00
+concept_frob           early=0.204 early_middle=0.254 middle=0.227 late=-0.008 last=0.117 adjacent=0.137 split-half r=1.00
+raw_write_overlap      early=0.174 early_middle=0.086 middle=0.082 late=0.058 last=0.077 adjacent=0.141 split-half r=1.00
+raw_read_overlap       early=0.102 early_middle=0.061 middle=0.066 late=0.067 last=0.100 adjacent=0.134 split-half r=1.00

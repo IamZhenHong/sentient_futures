@@ -10,9 +10,16 @@ items the model gets wrong is saved separately.
 
 Correctness is read from the native logits: jlens's ``forward`` returns the
 decoder output after the final norm, so ``unembed`` on it would norm twice.
+
+``build_prompts.py refilter`` (Experiment C and other model families): keep
+the items of the 29 Oct Qwen3-4B set (results/prompts.json) that the current
+model (RECUR_MODEL) also answers correctly top-1, same text and format. The
+answer is re-tokenized with this model's tokenizer (Qwen3 sizes share one;
+other families do not) and must be a single token.
 """
 import json
 import random
+import sys
 import urllib.request
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -20,7 +27,7 @@ from pathlib import Path
 import torch
 from datasets import load_dataset
 
-from common import RESULTS, load
+from common import MODEL, POOL_PROMPTS, RESULTS, SLUG, load
 
 N_TARGET = 1000
 PER_RELATION_CAP = 60
@@ -103,5 +110,40 @@ def main():
     (RESULTS / "prompts_wrong.json").write_text(json.dumps(wrong[:2000], indent=1))
 
 
+def refilter():
+    hf_model, model, _ = load(lens_file=None)
+    tok = model.tokenizer
+    pool = json.loads(POOL_PROMPTS.read_text())
+    kept, wrong = [], []
+    per_rel_pool, per_rel_kept = Counter(), Counter()
+    n_multi = 0
+    for item in pool:
+        answer_ids = tok.encode(item["answer"], add_special_tokens=False)
+        per_rel_pool[item["relation_id"]] += 1
+        if len(answer_ids) != 1:
+            n_multi += 1
+            continue
+        item = dict(item, answer_id=answer_ids[0])
+        ids = model.encode(item["text"])
+        with torch.no_grad():
+            top1 = int(hf_model(input_ids=ids).logits[0, -1].argmax())
+        if top1 == item["answer_id"]:
+            kept.append(item)
+            per_rel_kept[item["relation_id"]] += 1
+        else:
+            wrong.append(dict(item, model_top1=tok.decode(top1)))
+    summary = {"model": MODEL, "pool": len(pool), "kept": len(kept), "answer_not_single_token": n_multi,
+               "per_relation_kept_of_pool": {r: [per_rel_kept[r], c] for r, c in per_rel_pool.most_common()}}
+    print(f"{MODEL}: {len(kept)} of {len(pool)} pool prompts answered correctly")
+    RESULTS.mkdir(parents=True, exist_ok=True)
+    (RESULTS / "refilter_summary.json").write_text(json.dumps(summary, indent=1))
+    if SLUG == "qwen3-4b":
+        # The pool *is* this model's set; keep it unchanged so the regression
+        # check runs on identical prompts (this run only confirms ~1000/1000).
+        return
+    (RESULTS / "prompts.json").write_text(json.dumps(kept, indent=1))
+    (RESULTS / "prompts_wrong.json").write_text(json.dumps(wrong, indent=1))
+
+
 if __name__ == "__main__":
-    main()
+    refilter() if sys.argv[1:] == ["refilter"] else main()

@@ -1,0 +1,25 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<00:51,  7.73it/s]Loading weights:   1%|          | 2/399 [00:00<01:01,  6.50it/s]Loading weights:   4%|▍         | 16/399 [00:00<00:07, 51.56it/s]Loading weights:   7%|▋         | 28/399 [00:00<00:05, 73.08it/s]Loading weights:  11%|█         | 43/399 [00:00<00:03, 95.79it/s]Loading weights:  15%|█▍        | 59/399 [00:00<00:02, 114.64it/s]Loading weights:  18%|█▊        | 72/399 [00:00<00:02, 109.81it/s]Loading weights:  22%|██▏       | 87/399 [00:00<00:02, 120.97it/s]Loading weights:  25%|██▌       | 101/399 [00:01<00:02, 126.02it/s]Loading weights:  29%|██▊       | 114/399 [00:01<00:02, 122.43it/s]Loading weights:  32%|███▏      | 127/399 [00:01<00:02, 112.73it/s]Loading weights:  37%|███▋      | 147/399 [00:01<00:01, 128.29it/s]Loading weights:  40%|████      | 161/399 [00:01<00:01, 119.26it/s]Loading weights:  44%|████▍     | 177/399 [00:01<00:01, 127.51it/s]Loading weights:  48%|████▊     | 191/399 [00:01<00:01, 124.94it/s]Loading weights:  51%|█████     | 204/399 [00:01<00:01, 119.35it/s]Loading weights:  55%|█████▍    | 219/399 [00:02<00:01, 126.17it/s]Loading weights:  59%|█████▉    | 235/399 [00:02<00:01, 129.62it/s]Loading weights:  62%|██████▏   | 249/399 [00:02<00:01, 119.57it/s]Loading weights:  66%|██████▌   | 263/399 [00:02<00:01, 124.83it/s]Loading weights:  70%|██████▉   | 279/399 [00:02<00:00, 129.36it/s]Loading weights:  73%|███████▎  | 293/399 [00:02<00:00, 121.82it/s]Loading weights:  77%|███████▋  | 309/399 [00:02<00:00, 129.26it/s]Loading weights:  81%|████████  | 323/399 [00:02<00:00, 126.33it/s]Loading weights:  84%|████████▍ | 336/399 [00:02<00:00, 115.83it/s]Loading weights:  88%|████████▊ | 353/399 [00:03<00:00, 129.09it/s]Loading weights:  92%|█████████▏| 367/399 [00:03<00:00, 126.77it/s]Loading weights:  95%|█████████▌| 380/399 [00:03<00:00, 114.14it/s]Loading weights:  99%|█████████▉| 396/399 [00:03<00:00, 125.44it/s]Loading weights: 100%|██████████| 399/399 [00:03<00:00, 115.85it/s]
+Mini 2 on Qwen3-8B: 500 prompts, 36 blocks
+  0/500  1s
+  50/500  181s
+  100/500  349s
+  150/500  508s
+  200/500  660s
+  250/500  779s
+  300/500  898s
+  350/500  1018s
+  400/500  1136s
+  450/500  1256s
+/workspace/recurrence/mini2_repeat_skip_swap.py:113: RuntimeWarning: Mean of empty slice
+  mean = {m: np.nanmean(v, axis=2) for m, v in metrics.items()}  # [variant, l]
+repeat          middle KL=0.099 acc=0.95 first KL=1.021 last KL=0.209
+skip            middle KL=0.052 acc=0.96 first KL=0.485 last KL=0.162
+swap            middle KL=0.029 acc=0.97 first KL=13.015 last KL=12.223
+random_repeat   middle KL=0.037 acc=0.97 first KL=0.168 last KL=0.404
+random_skip     middle KL=0.020 acc=0.98 first KL=0.060 last KL=0.145
+repeat4         middle KL=1.654 acc=0.60 first KL=2.126 last KL=2.286
+skip4           middle KL=0.173 acc=0.92 first KL=1.463 last KL=1.143
+random_repeat4  middle KL=0.950 acc=0.76 first KL=1.991 last KL=0.632
+random_skip4    middle KL=0.058 acc=0.96 first KL=0.343 last KL=0.288
+skip/repeat middle KL ratio = 0.53
+skip4/repeat4 middle KL ratio = 0.10

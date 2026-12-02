@@ -1,0 +1,39 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<00:42,  6.76it/s]Loading weights:   1%|          | 2/291 [00:00<00:45,  6.30it/s]Loading weights:   5%|▍         | 14/291 [00:00<00:06, 44.72it/s]Loading weights:   8%|▊         | 24/291 [00:00<00:04, 62.07it/s]Loading weights:  13%|█▎        | 37/291 [00:00<00:03, 82.08it/s]Loading weights:  16%|█▌        | 47/291 [00:00<00:02, 87.38it/s]Loading weights:  20%|█▉        | 58/291 [00:00<00:02, 86.77it/s]Loading weights:  24%|██▎       | 69/291 [00:00<00:02, 88.57it/s]Loading weights:  28%|██▊       | 82/291 [00:01<00:02, 99.77it/s]Loading weights:  32%|███▏      | 93/291 [00:01<00:01, 101.52it/s]Loading weights:  36%|███▌      | 104/291 [00:01<00:02, 93.19it/s]Loading weights:  39%|███▉      | 114/291 [00:01<00:01, 91.44it/s]Loading weights:  43%|████▎     | 126/291 [00:01<00:01, 92.69it/s]Loading weights:  48%|████▊     | 141/291 [00:01<00:01, 102.86it/s]Loading weights:  54%|█████▍    | 157/291 [00:01<00:01, 112.60it/s]Loading weights:  58%|█████▊    | 169/291 [00:01<00:01, 103.35it/s]Loading weights:  62%|██████▏   | 180/291 [00:02<00:01, 101.17it/s]Loading weights:  66%|██████▌   | 191/291 [00:02<00:00, 101.80it/s]Loading weights:  69%|██████▉   | 202/291 [00:02<00:00, 98.30it/s] Loading weights:  73%|███████▎  | 212/291 [00:02<00:00, 93.44it/s]Loading weights:  76%|███████▋  | 222/291 [00:02<00:00, 94.64it/s]Loading weights:  81%|████████  | 235/291 [00:02<00:00, 102.00it/s]Loading weights:  85%|████████▍ | 247/291 [00:02<00:00, 102.55it/s]Loading weights:  89%|████████▊ | 258/291 [00:02<00:00, 88.65it/s] Loading weights:  92%|█████████▏| 269/291 [00:02<00:00, 93.67it/s]Loading weights:  96%|█████████▌| 279/291 [00:03<00:00, 94.51it/s]Loading weights:  99%|█████████▉| 289/291 [00:03<00:00, 93.80it/s]Loading weights: 100%|██████████| 291/291 [00:03<00:00, 90.55it/s]
+Exp B restricted maps on Llama-3.1-8B: 300 prompts, 32 x 32 blocks x inputs
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  restricted 0/300  2s
+  restricted 10/300  22s
+  restricted 20/300  40s
+  restricted 30/300  57s
+  restricted 40/300  73s
+  restricted 50/300  92s
+  restricted 60/300  110s
+  restricted 70/300  128s
+  restricted 80/300  146s
+  restricted 90/300  164s
+  restricted 100/300  185s
+  restricted 110/300  203s
+  restricted 120/300  221s
+  restricted 130/300  238s
+  restricted 140/300  257s
+  restricted 150/300  274s
+  restricted 160/300  292s
+  restricted 170/300  309s
+  restricted 180/300  328s
+  restricted 190/300  346s
+  restricted 200/300  363s
+  restricted 210/300  375s
+  restricted 220/300  394s
+  restricted 230/300  413s
+  restricted 240/300  433s
+  restricted 250/300  449s
+  restricted 260/300  469s
+  restricted 270/300  487s
+  restricted 280/300  506s
+  restricted 290/300  525s
+c {'answer': 0.136, 'distractor': 0.143, 'random': 0.227}
+c_concept {'answer': 0.572, 'distractor': 0.582, 'random': 0.146}
+r {'answer': 0.136, 'distractor': 0.128, 'random': 0.227}
+gain_sign_agree {'answer': 0.829, 'distractor': 0.931, 'random': 1.0}
+JVP/VJP gain rel diff (median): 0.00039376725908368826

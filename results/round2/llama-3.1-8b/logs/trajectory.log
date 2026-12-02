@@ -1,0 +1,41 @@
+trajectory on Llama-3.1-8B: 936 correct-set + 64 wrong-set prompts
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<00:41,  6.97it/s]Loading weights:   1%|          | 2/291 [00:00<00:47,  6.12it/s]Loading weights:   5%|▍         | 14/291 [00:00<00:06, 43.03it/s]Loading weights:   8%|▊         | 23/291 [00:00<00:04, 57.35it/s]Loading weights:  11%|█         | 32/291 [00:00<00:04, 64.65it/s]Loading weights:  14%|█▍        | 41/291 [00:00<00:03, 70.74it/s]Loading weights:  17%|█▋        | 50/291 [00:00<00:03, 72.87it/s]Loading weights:  20%|██        | 59/291 [00:00<00:03, 74.99it/s]Loading weights:  23%|██▎       | 68/291 [00:01<00:03, 73.89it/s]Loading weights:  26%|██▋       | 77/291 [00:01<00:02, 75.90it/s]Loading weights:  30%|██▉       | 86/291 [00:01<00:02, 77.39it/s]Loading weights:  33%|███▎      | 95/291 [00:01<00:02, 78.39it/s]Loading weights:  36%|███▌      | 104/291 [00:01<00:02, 79.43it/s]Loading weights:  39%|███▉      | 113/291 [00:01<00:02, 80.54it/s]Loading weights:  42%|████▏     | 123/291 [00:01<00:02, 79.59it/s]Loading weights:  45%|████▌     | 132/291 [00:01<00:01, 81.18it/s]Loading weights:  48%|████▊     | 141/291 [00:02<00:01, 82.07it/s]Loading weights:  52%|█████▏    | 150/291 [00:02<00:01, 82.79it/s]Loading weights:  55%|█████▍    | 159/291 [00:02<00:01, 81.37it/s]Loading weights:  58%|█████▊    | 168/291 [00:02<00:01, 79.98it/s]Loading weights:  61%|██████    | 177/291 [00:02<00:01, 79.14it/s]Loading weights:  64%|██████▍   | 186/291 [00:02<00:01, 78.71it/s]Loading weights:  67%|██████▋   | 195/291 [00:02<00:01, 79.28it/s]Loading weights:  70%|███████   | 204/291 [00:02<00:01, 78.50it/s]Loading weights:  73%|███████▎  | 213/291 [00:02<00:01, 77.50it/s]Loading weights:  76%|███████▋  | 222/291 [00:03<00:00, 77.50it/s]Loading weights:  79%|███████▉  | 231/291 [00:03<00:00, 77.78it/s]Loading weights:  82%|████████▏ | 240/291 [00:03<00:00, 77.48it/s]Loading weights:  86%|████████▌ | 249/291 [00:03<00:00, 76.61it/s]Loading weights:  89%|████████▊ | 258/291 [00:03<00:00, 77.52it/s]Loading weights:  92%|█████████▏| 267/291 [00:03<00:00, 77.75it/s]Loading weights:  95%|█████████▍| 276/291 [00:03<00:00, 78.06it/s]Loading weights:  98%|█████████▊| 285/291 [00:03<00:00, 78.95it/s]Loading weights: 100%|██████████| 291/291 [00:03<00:00, 75.17it/s]
+  0/1000  0s
+  200/1000  12s
+  400/1000  24s
+  600/1000  35s
+  800/1000  47s
+easy    n= 312  settle(top-1, J-lens) 17.3/32  settle(KL<0.5) 29.0  logit-lens settle 22.5
+medium  n= 312  settle(top-1, J-lens) 18.0/32  settle(KL<0.5) 31.0  logit-lens settle 24.0
+hard    n= 312  settle(top-1, J-lens) 21.3/32  settle(KL<0.5) 31.5  logit-lens settle 27.9
+wrong   n=  64  settle(top-1, J-lens) 29.9/32  settle(KL<0.5) 31.5  logit-lens settle 30.8
+tests: {
+ "jlens_settle_hard_vs_easy": {
+  "U": 68937.0,
+  "p": 2.2571261232582114e-19,
+  "p_a_greater": 0.7081792406311637
+ },
+ "jlens_settle_vs_confidence": {
+  "rho": -0.35026051647308476,
+  "p": 3.0154421377426665e-30
+ },
+ "jlens_settle_wrong_vs_correct": {
+  "U": 55944.0,
+  "p": 2.9880986216800787e-31,
+  "p_a_greater": 0.9338942307692307
+ },
+ "logit_settle_hard_vs_easy": {
+  "U": 74579.0,
+  "p": 1.2347959822356147e-30,
+  "p_a_greater": 0.7661386423405654
+ },
+ "logit_settle_vs_confidence": {
+  "rho": -0.3750116520849147,
+  "p": 4.1363759781328925e-35
+ },
+ "logit_settle_wrong_vs_correct": {
+  "U": 42663.0,
+  "p": 1.2986480984426807e-08,
+  "p_a_greater": 0.7121895032051282
+ }
+}

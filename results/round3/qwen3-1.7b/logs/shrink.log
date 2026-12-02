@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 8985.21it/s]
+estimator: tau (layers 5-17) [-0.224, -0.226, -0.238, -0.178, -0.176, -0.13]... isotropic energy share 0.10
+   raw_frob: U 0.149 -> remainder 0.079   (isotropic part of raw cosine 0.078)
+   concept_frob: U 0.069 -> remainder 0.119   (isotropic part of raw cosine 0.078)

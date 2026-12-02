@@ -1,0 +1,17 @@
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   6%|▋         | 57/883 [00:00<00:01, 563.63it/s]Loading weights:  13%|█▎        | 114/883 [00:00<00:01, 516.75it/s]Loading weights:  19%|█▉        | 166/883 [00:00<00:01, 470.40it/s]Loading weights:  24%|██▍       | 214/883 [00:00<00:01, 444.32it/s]Loading weights:  30%|██▉       | 264/883 [00:00<00:01, 453.78it/s]Loading weights:  36%|███▌      | 315/883 [00:00<00:01, 467.09it/s]Loading weights:  41%|████      | 362/883 [00:00<00:01, 456.09it/s]Loading weights:  46%|████▌     | 408/883 [00:00<00:01, 441.54it/s]Loading weights:  61%|██████▏   | 543/883 [00:00<00:00, 706.86it/s]Loading weights:  93%|█████████▎| 820/883 [00:01<00:00, 1313.12it/s]Loading weights: 100%|██████████| 883/883 [00:01<00:00, 793.32it/s] 
+Mini 1 on gemma-3-4b-it: 882 prompts, 34 blocks
+  collected 0/882  0s
+  collected 100/882  26s
+  collected 200/882  52s
+  collected 300/882  79s
+  collected 400/882  105s
+  collected 500/882  132s
+  collected 600/882  158s
+  collected 700/882  185s
+  collected 800/882  211s
+concept            early=0.056 middle=0.090 late=0.051 adjacent=0.063
+raw                early=0.553 middle=0.638 late=0.276 adjacent=0.525
+concept_centred    early=0.026 middle=0.066 late=0.045 adjacent=0.062
+concept_shuffled   early=0.041 middle=0.051 late=0.017 adjacent=0.022
+natural_concept    early=0.077 middle=0.115 late=0.067 adjacent=0.098
+saved /workspace/results/round3/gemma-3-4b-it/mini1

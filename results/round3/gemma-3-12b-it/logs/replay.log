@@ -1,0 +1,65 @@
+Loading weights:   0%|          | 0/1065 [00:00<?, ?it/s]Loading weights:   3%|▎         | 31/1065 [00:00<00:03, 266.77it/s]Loading weights:   5%|▌         | 58/1065 [00:00<00:04, 235.46it/s]Loading weights:   8%|▊         | 82/1065 [00:00<00:04, 234.72it/s]Loading weights:  10%|█         | 107/1065 [00:00<00:04, 233.43it/s]Loading weights:  12%|█▏        | 131/1065 [00:00<00:04, 226.75it/s]Loading weights:  14%|█▍        | 154/1065 [00:00<00:04, 220.28it/s]Loading weights:  17%|█▋        | 177/1065 [00:00<00:04, 213.22it/s]Loading weights:  19%|█▊        | 199/1065 [00:00<00:04, 211.60it/s]Loading weights:  21%|██        | 221/1065 [00:00<00:03, 213.53it/s]Loading weights:  23%|██▎       | 243/1065 [00:01<00:03, 211.54it/s]Loading weights:  25%|██▍       | 265/1065 [00:01<00:03, 204.82it/s]Loading weights:  27%|██▋       | 291/1065 [00:01<00:03, 212.72it/s]Loading weights:  30%|██▉       | 317/1065 [00:01<00:03, 215.56it/s]Loading weights:  32%|███▏      | 342/1065 [00:01<00:03, 222.37it/s]Loading weights:  34%|███▍      | 367/1065 [00:01<00:03, 222.99it/s]Loading weights:  37%|███▋      | 391/1065 [00:01<00:02, 227.56it/s]Loading weights:  39%|███▉      | 414/1065 [00:01<00:03, 214.88it/s]Loading weights:  42%|████▏     | 444/1065 [00:01<00:02, 234.36it/s]Loading weights:  44%|████▍     | 472/1065 [00:02<00:02, 245.06it/s]Loading weights:  47%|████▋     | 503/1065 [00:02<00:02, 261.76it/s]Loading weights:  50%|█████     | 536/1065 [00:02<00:01, 280.10it/s]Loading weights:  54%|█████▍    | 575/1065 [00:02<00:01, 306.17it/s]Loading weights:  57%|█████▋    | 606/1065 [00:02<00:01, 307.01it/s]Loading weights:  83%|████████▎ | 888/1065 [00:02<00:00, 1040.88it/s]Loading weights: 100%|██████████| 1065/1065 [00:02<00:00, 402.57it/s]
+{
+ "model": "google/gemma-3-12b-it",
+ "n_layers": 48,
+ "d_model": 3840,
+ "layer_types": [
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention"
+ ],
+ "replay_max_abs_diff": 0.0,
+ "block_output_max_abs_diff": 0.0,
+ "update_cos_min": 0.9948492646217346,
+ "update_cos_mean": 0.9993807741751274,
+ "lens_top1_agree": 4,
+ "native_top1_is_answer": 4,
+ "n_prompts": 4,
+ "final_norm_gain_rel_err": 0.002320247469469905,
+ "pass": true
+}

@@ -28,9 +28,11 @@ import matplotlib.pyplot as plt
 import numpy as np
 import torch
 
-from common import RESULTS, capture, concept_readout, load, run_block_update
+from common import (BIG, DEV, MODEL, RESULTS, band_means, capture, concept_readout, layer_types, lens_for_state, load,
+                    prompts_file, release, run_block_update, unit)
 
 N_PROMPTS = 1000
+MODEL_NAME = MODEL.split("/")[-1]
 
 
 def collect(model, prompts):
@@ -52,26 +54,40 @@ def collect(model, prompts):
     return D, rel
 
 
-def concept_maps(model, lens):
-    """P[m] = K^{1/2} J_m, so ||P[m] x|| is the centred logit-change norm of x
-    read at depth m. J for the last block's output is the identity."""
+def d_cache_path(n_prompts):
+    return BIG / f"mini1_D_{n_prompts}.pt"
+
+
+def collect_cached(model, prompts):
+    """``collect``, saved to the network volume (Experiment A reprojects these
+    updates many times without rerunning the model)."""
+    path = d_cache_path(len(prompts))
+    if path.exists():
+        print("loading cached updates", path, flush=True)
+        return torch.load(path)
+    D, rel = collect(model, prompts)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    torch.save((D, rel), path)
+    return D, rel
+
+
+def concept_maps(model, lens, convention="legacy", device=DEV):
+    """P[m] = K^{1/2} J, so ||P[m] x|| is the centred logit-change norm of x
+    read at the depth of states[m] (see ``common.lens_for_state`` for which J;
+    "legacy" is the 29 Oct choice, one block too deep)."""
     W_U, gamma = concept_readout(model)
-    A = W_U * gamma
+    A = W_U.to(device) * gamma.to(device)
     s = A.sum(0)
     K = (A.T @ A).double() - torch.outer(s, s).double() / A.shape[0]
     evals, evecs = torch.linalg.eigh(K)
     K_half = (evecs * evals.clamp(min=0).sqrt()) @ evecs.T
     eye = torch.eye(model.d_model, dtype=torch.float64, device=K.device)
-    maps = [
-        (K_half @ (lens.jacobians[m].to(K.device).double() if m in lens.jacobians else eye)).float()
-        for m in range(model.n_layers)
-    ]
+    maps = []
+    for m in range(model.n_layers):
+        J = lens_for_state(lens, m, model.n_layers, convention)
+        maps.append((K_half @ (J.to(K.device).double() if J is not None else eye)).float())
     del A, K
     return torch.stack(maps)  # [m, d, d]
-
-
-def unit(x):
-    return x / x.norm(dim=-1, keepdim=True).clamp_min(1e-12)
 
 
 @torch.no_grad()
@@ -115,6 +131,46 @@ def analyse(D, P, chunk=8):
     return S, nat
 
 
+@torch.no_grad()
+def analyse_variant(D, raw_map=None, concept=None, chunk=16, tf32=True):
+    """Experiment A fast path: ``analyse`` for the raw and concept cosines and
+    their shuffled-prompt floors only, after a linear map of every update.
+
+    raw_map: callable applied to updates ``[..., d]`` before the raw cosine
+        (None = identity), e.g. x - (x Q) Q^T or x / std.
+    concept: ``[m, e, d]`` readouts per input depth, already composed with the
+        projection (P_m (I - QQ^T)); None skips concept space.
+
+    Each prompt is transformed once; its shuffle partner (the next prompt, as
+    in ``analyse``) reuses the next row. With no map and the same P this
+    reproduces ``analyse`` (checked in expA_housekeeping.py). Returns the paired
+    heatmaps H (``pair_on_natural_inputs``) and the raw S tensors.
+    """
+    N, n, _, d = D.shape
+    dev = concept.device if concept is not None else DEV
+    prev = torch.backends.cuda.matmul.allow_tf32
+    torch.backends.cuda.matmul.allow_tf32 = tf32
+    spaces = ["raw"] + (["concept"] if concept is not None else [])
+    S = {k: torch.zeros(n, n, n, device=dev) for s in spaces for k in (s, s + "_shuffled")}
+    try:
+        for a in range(0, N, chunk):
+            b = min(a + chunk, N)
+            X = D[torch.arange(a, b + 1) % N].to(dev).float()  # [b-a+1, m, l, d]; last row = partner only
+            for name in spaces:
+                if name == "raw":
+                    T = X if raw_map is None else raw_map(X)
+                else:
+                    T = torch.einsum("bmld,med->bmle", X, concept)
+                U = unit(T)
+                S[name] += (U[:-1] @ U[:-1].transpose(-1, -2)).sum(0)
+                S[name + "_shuffled"] += (U[:-1] @ U[1:].transpose(-1, -2)).sum(0)
+                del T, U
+    finally:
+        torch.backends.cuda.matmul.allow_tf32 = prev
+    S = {k: (v / N).cpu().numpy() for k, v in S.items()}
+    return {k: pair_on_natural_inputs(v) for k, v in S.items()}, S
+
+
 def pair_on_natural_inputs(S_m):
     n = S_m.shape[0]
     H = np.empty((n, n))
@@ -145,17 +201,22 @@ def heatmap(ax, H, title, vmin=-0.2, vmax=1.0):
 
 def main():
     hf_model, model, lens = load()
-    prompts = json.loads((RESULTS / "prompts.json").read_text())[: int(sys.argv[1]) if len(sys.argv) > 1 else N_PROMPTS]
-    print(f"Mini 1 on {len(prompts)} prompts, {model.n_layers} blocks")
-    D, rel = collect(model, prompts)
-    P = concept_maps(model, lens)
+    prompts = json.loads(prompts_file().read_text())[: int(sys.argv[1]) if len(sys.argv) > 1 else N_PROMPTS]
+    print(f"Mini 1 on {MODEL_NAME}: {len(prompts)} prompts, {model.n_layers} blocks")
+    D, rel = collect_cached(model, prompts)
+    # The 29 Oct analysis, unchanged (legacy lens convention): the regression
+    # check. Corrected-lens and projected variants: expA_housekeeping.py.
+    P = concept_maps(model, lens, "legacy")
+    release(hf_model)  # the analysis needs no model; big models need the GPU room
     S, nat = analyse(D, P)
 
     H = {k: pair_on_natural_inputs(v) for k, v in S.items()}
     H["natural_raw"], H["natural_concept"] = nat["raw"], nat["concept"]
     rel_mean = rel.mean(0).numpy()  # [m, l]
     summary = {k: band_stats(v) for k, v in H.items()}
+    summary["bands"] = {k: band_means(v) for k, v in H.items()}
     summary["n_prompts"] = len(prompts)
+    summary["layer_types"] = layer_types(model)
     summary["rel_update_norm_natural"] = [float(rel_mean[l, l]) for l in range(model.n_layers)]
     for k in ("concept", "raw", "concept_centred", "concept_shuffled", "natural_concept"):
         s = summary[k]
@@ -168,7 +229,7 @@ def main():
 
     # Headline figure: one question, one plot.
     fig, ax = plt.subplots(figsize=(6.2, 5.2))
-    im = heatmap(ax, H["concept"], "Mini 1: same-input update cosine, J-lens concept space\nQwen3-4B, pairs tested on both natural inputs")
+    im = heatmap(ax, H["concept"], f"Mini 1: same-input update cosine, J-lens concept space\n{MODEL_NAME}, pairs tested on both natural inputs")
     fig.colorbar(im, ax=ax, fraction=0.046)
     fig.tight_layout()
     fig.savefig(out / "mini1_heatmap.png", dpi=150)

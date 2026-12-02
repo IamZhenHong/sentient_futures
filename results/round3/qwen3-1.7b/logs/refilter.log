@@ -1,0 +1,2 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   8%|▊         | 25/311 [00:00<00:01, 238.30it/s]Loading weights:  35%|███▌      | 109/311 [00:00<00:00, 583.43it/s]Loading weights:  61%|██████▏   | 191/311 [00:00<00:00, 681.81it/s]Loading weights:  84%|████████▎ | 260/311 [00:00<00:00, 662.36it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 628.28it/s]
+Qwen/Qwen3-1.7B: 760 of 1000 pool prompts answered correctly

@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   2%|▏         | 5/311 [00:00<00:06, 49.59it/s]Loading weights:  29%|██▉       | 91/311 [00:00<00:00, 524.67it/s]Loading weights:  54%|█████▍    | 168/311 [00:00<00:00, 636.43it/s]Loading weights:  77%|███████▋  | 241/311 [00:00<00:00, 672.87it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 633.30it/s]
+OV        early=0.052 middle=0.061 late=0.011 adjacent_mean=0.051
+QK        early=0.093 middle=0.214 late=0.400 adjacent_mean=0.358
+MLP       early=0.269 middle=0.068 late=0.054 adjacent_mean=0.158

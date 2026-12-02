@@ -1,0 +1,18 @@
+{
+ "model": "google/gemma-3-1b-it",
+ "middle_band": [
+  8,
+  16
+ ],
+ "d_model": 1152,
+ "tau_mean": 24.50065040588379,
+ "tau_rel_mean": 0.30283981561660767,
+ "iso_share_mean": 0.09670204669237137,
+ "cos_full": 0.19430716335773468,
+ "cos_minus_iso": 0.11425278335809708,
+ "iso_part_of_cos": 0.091088205575943,
+ "diag_share_mean": 0.11820296198129654,
+ "cos_offdiag": 0.09490831941366196,
+ "diag_part_of_cos": 0.11046282202005386,
+ "diag_sign_agreement": 0.986882746219635
+}

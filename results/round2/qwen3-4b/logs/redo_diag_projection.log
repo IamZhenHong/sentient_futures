@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 8578.41it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+strict_diagonal {'none': (0.309, 0.441), 'coordinate_k8': (0.311, 0.445), 'coordinate_k32': (0.32, 0.448), 'principal_k8': (0.31, 0.445), 'principal_k32': (0.315, 0.447), 'mean_k1': (0.308, 0.444), 'random_k32_d0': (0.311, 0.443), 'random_k32_d1': (0.311, 0.443), 'random_k32_d2': (0.311, 0.443), 'whiten': (0.276, 0.405)}
+estimator {'none': (0.226, 0.372), 'coordinate_k8': (0.23, 0.376), 'coordinate_k32': (0.241, 0.379), 'principal_k8': (0.228, 0.376), 'principal_k32': (0.233, 0.378), 'mean_k1': (0.225, 0.374), 'random_k32_d0': (0.228, 0.374), 'random_k32_d1': (0.228, 0.374), 'random_k32_d2': (0.228, 0.374), 'whiten': (0.205, 0.355)}

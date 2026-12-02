@@ -25,7 +25,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import torch
 
-from common import RESULTS, QwenBackend
+from common import DEV, RESULTS, QwenBackend, prompts_file
 
 N_PROMPTS = 500
 VARIANTS_K2 = ["repeat", "skip", "swap", "random_repeat", "random_skip"]
@@ -74,7 +74,7 @@ def finish(backend, trace, start, hidden, pos):
 
 def main():
     backend = QwenBackend()
-    prompts = json.loads((RESULTS / "prompts.json").read_text())[: int(sys.argv[1]) if len(sys.argv) > 1 else N_PROMPTS]
+    prompts = json.loads(prompts_file().read_text())[: int(sys.argv[1]) if len(sys.argv) > 1 else N_PROMPTS]
     run(backend, prompts, RESULTS / "mini2")
 
 
@@ -84,7 +84,7 @@ def run(backend, prompts, out):
     variants = VARIANTS_K2 + VARIANTS_K4
     metrics = {m: np.full((len(variants), n, len(prompts)), np.nan) for m in ("kl", "correct", "cos_window", "answer_logprob_drop")}
     base_correct = np.zeros(len(prompts))
-    gen = torch.Generator(device="cuda").manual_seed(0)
+    gen = torch.Generator(device=DEV).manual_seed(0)
     t0 = time.time()
 
     for p, item in enumerate(prompts):

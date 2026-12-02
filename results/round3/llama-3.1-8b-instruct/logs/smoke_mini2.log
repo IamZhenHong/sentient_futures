@@ -1,0 +1,16 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   1%|          | 2/291 [00:00<00:22, 12.64it/s]Loading weights:   8%|▊         | 23/291 [00:00<00:02, 100.91it/s]Loading weights:  15%|█▌        | 44/291 [00:00<00:01, 143.13it/s]Loading weights:  23%|██▎       | 67/291 [00:00<00:01, 173.94it/s]Loading weights:  30%|██▉       | 87/291 [00:00<00:01, 178.01it/s]Loading weights:  38%|███▊      | 112/291 [00:00<00:00, 198.32it/s]Loading weights:  46%|████▌     | 133/291 [00:00<00:00, 189.29it/s]Loading weights:  53%|█████▎    | 155/291 [00:00<00:00, 198.11it/s]Loading weights:  60%|██████    | 176/291 [00:01<00:00, 194.03it/s]Loading weights:  69%|██████▊   | 200/291 [00:01<00:00, 207.23it/s]Loading weights:  76%|███████▋  | 222/291 [00:01<00:00, 197.91it/s]Loading weights:  85%|████████▌ | 248/291 [00:01<00:00, 212.14it/s]Loading weights:  93%|█████████▎| 270/291 [00:01<00:00, 211.94it/s]Loading weights: 100%|██████████| 291/291 [00:01<00:00, 186.98it/s]
+Mini 2 on Llama-3.1-8B-Instruct: 2 prompts, 32 blocks
+  0/2  1s
+/workspace/recurrence/mini2_repeat_skip_swap.py:113: RuntimeWarning: Mean of empty slice
+  mean = {m: np.nanmean(v, axis=2) for m, v in metrics.items()}  # [variant, l]
+repeat          middle KL=0.236 acc=1.00 first KL=7.060 last KL=1.958
+skip            middle KL=0.096 acc=1.00 first KL=11.173 last KL=1.391
+swap            middle KL=0.072 acc=0.95 first KL=11.078 last KL=0.332
+random_repeat   middle KL=0.066 acc=0.95 first KL=8.411 last KL=0.835
+random_skip     middle KL=0.035 acc=1.00 first KL=7.272 last KL=1.420
+repeat4         middle KL=2.252 acc=0.50 first KL=7.728 last KL=2.162
+skip4           middle KL=0.367 acc=0.80 first KL=7.364 last KL=1.071
+random_repeat4  middle KL=1.025 acc=0.65 first KL=5.128 last KL=1.152
+random_skip4    middle KL=0.090 acc=1.00 first KL=7.824 last KL=1.734
+skip/repeat middle KL ratio = 0.41
+skip4/repeat4 middle KL ratio = 0.16

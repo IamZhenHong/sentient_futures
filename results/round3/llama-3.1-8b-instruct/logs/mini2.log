@@ -1,0 +1,25 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   1%|          | 2/291 [00:00<00:22, 12.85it/s]Loading weights:   8%|▊         | 23/291 [00:00<00:02, 106.31it/s]Loading weights:  16%|█▌        | 47/291 [00:00<00:01, 160.28it/s]Loading weights:  23%|██▎       | 68/291 [00:00<00:01, 175.94it/s]Loading weights:  30%|██▉       | 87/291 [00:00<00:01, 166.81it/s]Loading weights:  36%|███▌      | 105/291 [00:00<00:01, 156.12it/s]Loading weights:  42%|████▏     | 122/291 [00:00<00:01, 155.00it/s]Loading weights:  48%|████▊     | 139/291 [00:00<00:01, 151.84it/s]Loading weights:  53%|█████▎    | 155/291 [00:01<00:00, 150.43it/s]Loading weights:  59%|█████▉    | 171/291 [00:01<00:00, 142.10it/s]Loading weights:  64%|██████▍   | 186/291 [00:01<00:00, 136.05it/s]Loading weights:  70%|██████▉   | 203/291 [00:01<00:00, 139.74it/s]Loading weights:  76%|███████▌  | 220/291 [00:01<00:00, 144.71it/s]Loading weights:  81%|████████  | 235/291 [00:01<00:00, 142.04it/s]Loading weights:  86%|████████▌ | 250/291 [00:01<00:00, 139.23it/s]Loading weights:  91%|█████████▏| 266/291 [00:01<00:00, 144.11it/s]Loading weights:  97%|█████████▋| 283/291 [00:01<00:00, 148.64it/s]Loading weights: 100%|██████████| 291/291 [00:02<00:00, 145.35it/s]
+Mini 2 on Llama-3.1-8B-Instruct: 500 prompts, 32 blocks
+  0/500  2s
+  50/500  96s
+  100/500  195s
+  150/500  293s
+  200/500  386s
+  250/500  480s
+  300/500  575s
+  350/500  669s
+  400/500  762s
+  450/500  856s
+/workspace/recurrence/mini2_repeat_skip_swap.py:113: RuntimeWarning: Mean of empty slice
+  mean = {m: np.nanmean(v, axis=2) for m, v in metrics.items()}  # [variant, l]
+repeat          middle KL=0.206 acc=0.90 first KL=5.104 last KL=1.509
+skip            middle KL=0.113 acc=0.96 first KL=5.897 last KL=1.124
+swap            middle KL=0.081 acc=0.98 first KL=10.536 last KL=0.556
+random_repeat   middle KL=0.064 acc=0.97 first KL=7.452 last KL=1.123
+random_skip     middle KL=0.032 acc=0.98 first KL=7.528 last KL=1.015
+repeat4         middle KL=1.956 acc=0.49 first KL=4.910 last KL=7.577
+skip4           middle KL=0.279 acc=0.91 first KL=5.971 last KL=1.550
+random_repeat4  middle KL=0.977 acc=0.76 first KL=5.941 last KL=1.940
+random_skip4    middle KL=0.075 acc=0.97 first KL=5.246 last KL=1.286
+skip/repeat middle KL ratio = 0.55
+skip4/repeat4 middle KL ratio = 0.14

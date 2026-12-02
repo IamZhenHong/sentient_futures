@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   5%|▍         | 15/311 [00:00<00:01, 148.15it/s]Loading weights:  34%|███▍      | 105/311 [00:00<00:00, 583.46it/s]Loading weights:  62%|██████▏   | 193/311 [00:00<00:00, 715.23it/s]Loading weights:  90%|█████████ | 280/311 [00:00<00:00, 775.48it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 711.75it/s]
+Mini 1 on Qwen3-1.7B: 8 prompts, 28 blocks
+  collected 0/8  0s
+concept            early=0.071 middle=0.115 late=0.158 adjacent=0.151
+raw                early=0.076 middle=0.103 late=0.193 adjacent=0.169
+concept_centred    early=0.051 middle=0.057 late=0.090 adjacent=0.090
+concept_shuffled   early=0.043 middle=0.077 late=0.107 adjacent=0.102
+natural_concept    early=0.086 middle=0.160 late=0.195 adjacent=0.169
+saved /workspace/smoke3/qwen3-1.7b/results/mini1

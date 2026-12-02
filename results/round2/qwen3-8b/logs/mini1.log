@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<00:50,  7.91it/s]Loading weights:   1%|          | 2/399 [00:00<01:00,  6.55it/s]Loading weights:   4%|▍         | 16/399 [00:00<00:07, 52.69it/s]Loading weights:   7%|▋         | 28/399 [00:00<00:05, 74.15it/s]Loading weights:  11%|█▏        | 45/399 [00:00<00:03, 102.99it/s]Loading weights:  15%|█▍        | 59/399 [00:00<00:03, 110.59it/s]Loading weights:  18%|█▊        | 71/399 [00:00<00:02, 111.38it/s]Loading weights:  21%|██        | 83/399 [00:00<00:02, 110.14it/s]Loading weights:  25%|██▌       | 100/399 [00:01<00:02, 126.20it/s]Loading weights:  29%|██▊       | 114/399 [00:01<00:02, 124.21it/s]Loading weights:  32%|███▏      | 127/399 [00:01<00:02, 113.49it/s]Loading weights:  36%|███▌      | 144/399 [00:01<00:02, 127.30it/s]Loading weights:  40%|███▉      | 158/399 [00:01<00:01, 125.43it/s]Loading weights:  43%|████▎     | 171/399 [00:01<00:01, 115.06it/s]Loading weights:  47%|████▋     | 186/399 [00:01<00:01, 124.06it/s]Loading weights:  51%|█████     | 202/399 [00:01<00:01, 128.87it/s]Loading weights:  54%|█████▍    | 216/399 [00:02<00:01, 122.19it/s]Loading weights:  58%|█████▊    | 232/399 [00:02<00:01, 129.64it/s]Loading weights:  62%|██████▏   | 246/399 [00:02<00:01, 126.96it/s]Loading weights:  65%|██████▍   | 259/399 [00:02<00:01, 116.43it/s]Loading weights:  69%|██████▉   | 276/399 [00:02<00:00, 128.94it/s]Loading weights:  73%|███████▎  | 290/399 [00:02<00:00, 128.40it/s]Loading weights:  76%|███████▌  | 304/399 [00:02<00:00, 120.70it/s]Loading weights:  81%|████████  | 323/399 [00:02<00:00, 131.33it/s]Loading weights:  84%|████████▍ | 337/399 [00:02<00:00, 121.30it/s]Loading weights:  88%|████████▊ | 351/399 [00:03<00:00, 125.97it/s]Loading weights:  91%|█████████▏| 365/399 [00:03<00:00, 129.20it/s]Loading weights:  95%|█████████▍| 379/399 [00:03<00:00, 113.38it/s]Loading weights:  99%|█████████▉| 395/399 [00:03<00:00, 122.52it/s]Loading weights: 100%|██████████| 399/399 [00:03<00:00, 115.95it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Mini 1 on Qwen3-8B: 903 prompts, 36 blocks
+  collected 0/903  1s
+  collected 100/903  27s
+  collected 200/903  59s
+  collected 300/903  92s
+  collected 400/903  125s
+  collected 500/903  159s
+  collected 600/903  192s
+  collected 700/903  225s
+  collected 800/903  256s
+  collected 900/903  287s
+concept            early=0.102 middle=0.098 late=0.135 adjacent=0.188
+raw                early=0.076 middle=0.104 late=0.164 adjacent=0.165
+concept_centred    early=0.076 middle=0.077 late=0.104 adjacent=0.121
+concept_shuffled   early=0.055 middle=0.045 late=0.060 adjacent=0.106
+natural_concept    early=0.167 middle=0.058 late=0.156 adjacent=0.184
+saved /workspace/results/round2/qwen3-8b/mini1

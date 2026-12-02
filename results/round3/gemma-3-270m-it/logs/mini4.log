@@ -1,0 +1,70 @@
+Loading weights:   0%|          | 0/236 [00:00<?, ?it/s]Loading weights: 100%|██████████| 236/236 [00:00<00:00, 5564.39it/s]
+Mini 4 on gemma-3-270m-it: 64 WikiText prompts, 18 blocks, d=640, dim batch 64
+  prompt 1/64 T=128  1s
+  prompt 2/64 T=128  1s
+  prompt 3/64 T=128  2s
+  prompt 4/64 T=128  2s
+  prompt 5/64 T=128  3s
+  prompt 6/64 T=128  3s
+  prompt 7/64 T=128  4s
+  prompt 8/64 T=128  4s
+  prompt 9/64 T=128  5s
+  prompt 10/64 T=128  5s
+  prompt 11/64 T=128  6s
+  prompt 12/64 T=128  6s
+  prompt 13/64 T=128  6s
+  prompt 14/64 T=128  7s
+  prompt 15/64 T=128  7s
+  prompt 16/64 T=128  8s
+  prompt 17/64 T=128  8s
+  prompt 18/64 T=128  9s
+  prompt 19/64 T=128  9s
+  prompt 20/64 T=128  10s
+  prompt 21/64 T=128  10s
+  prompt 22/64 T=128  11s
+  prompt 23/64 T=128  11s
+  prompt 24/64 T=128  12s
+  prompt 25/64 T=128  12s
+  prompt 26/64 T=128  13s
+  prompt 27/64 T=128  13s
+  prompt 28/64 T=128  14s
+  prompt 29/64 T=128  14s
+  prompt 30/64 T=125  15s
+  prompt 31/64 T=128  15s
+  prompt 32/64 T=128  16s
+  prompt 33/64 T=128  16s
+  prompt 34/64 T=128  16s
+  prompt 35/64 T=128  17s
+  prompt 36/64 T=128  17s
+  prompt 37/64 T=128  18s
+  prompt 38/64 T=128  19s
+  prompt 39/64 T=128  19s
+  prompt 40/64 T=128  20s
+  prompt 41/64 T=128  20s
+  prompt 42/64 T=128  21s
+  prompt 43/64 T=128  21s
+  prompt 44/64 T=128  22s
+  prompt 45/64 T=128  22s
+  prompt 46/64 T=128  23s
+  prompt 47/64 T=128  23s
+  prompt 48/64 T=128  24s
+  prompt 49/64 T=128  24s
+  prompt 50/64 T=128  25s
+  prompt 51/64 T=128  25s
+  prompt 52/64 T=128  26s
+  prompt 53/64 T=128  26s
+  prompt 54/64 T=128  26s
+  prompt 55/64 T=128  27s
+  prompt 56/64 T=128  27s
+  prompt 57/64 T=128  28s
+  prompt 58/64 T=128  28s
+  prompt 59/64 T=128  29s
+  prompt 60/64 T=128  29s
+  prompt 61/64 T=128  29s
+  prompt 62/64 T=128  30s
+  prompt 63/64 T=128  30s
+  prompt 64/64 T=128  31s
+raw_frob               early=0.056 early_middle=0.027 middle=0.040 late=-0.021 last=0.074 adjacent=-0.005 split-half r=1.00
+concept_frob           early=0.058 early_middle=-0.008 middle=-0.025 late=0.066 last=0.131 adjacent=0.008 split-half r=1.00
+raw_write_overlap      early=0.671 early_middle=0.203 middle=0.239 late=0.265 last=0.203 adjacent=0.373 split-half r=1.00
+raw_read_overlap       early=0.161 early_middle=0.259 middle=0.352 late=0.656 last=0.733 adjacent=0.467 split-half r=1.00

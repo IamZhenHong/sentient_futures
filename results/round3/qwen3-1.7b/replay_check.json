@@ -1,0 +1,15 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "n_layers": 28,
+ "d_model": 2048,
+ "layer_types": null,
+ "replay_max_abs_diff": 0.0,
+ "block_output_max_abs_diff": 0.0,
+ "update_cos_min": 0.9978735446929932,
+ "update_cos_mean": 0.999775302197252,
+ "lens_top1_agree": 4,
+ "native_top1_is_answer": 4,
+ "n_prompts": 4,
+ "final_norm_gain_rel_err": 0.0028861660975962877,
+ "pass": true
+}

@@ -1,0 +1,70 @@
+Loading weights:   0%|          | 0/1065 [00:00<?, ?it/s]Loading weights:   3%|▎         | 30/1065 [00:00<00:03, 286.13it/s]Loading weights:   6%|▌         | 59/1065 [00:00<00:04, 232.79it/s]Loading weights:   8%|▊         | 83/1065 [00:00<00:04, 222.74it/s]Loading weights:  10%|█         | 108/1065 [00:00<00:04, 226.11it/s]Loading weights:  13%|█▎        | 134/1065 [00:00<00:04, 230.92it/s]Loading weights:  15%|█▌        | 161/1065 [00:00<00:03, 242.12it/s]Loading weights:  18%|█▊        | 195/1065 [00:00<00:03, 270.30it/s]Loading weights:  21%|██        | 223/1065 [00:00<00:03, 268.84it/s]Loading weights:  24%|██▎       | 251/1065 [00:00<00:03, 262.86it/s]Loading weights:  26%|██▌       | 278/1065 [00:01<00:02, 264.43it/s]Loading weights:  29%|██▉       | 313/1065 [00:01<00:02, 287.83it/s]Loading weights:  32%|███▏      | 342/1065 [00:01<00:02, 260.85it/s]Loading weights:  35%|███▍      | 369/1065 [00:01<00:02, 257.77it/s]Loading weights:  37%|███▋      | 396/1065 [00:01<00:02, 255.77it/s]Loading weights:  40%|███▉      | 422/1065 [00:01<00:02, 242.63it/s]Loading weights:  42%|████▏     | 447/1065 [00:01<00:02, 229.24it/s]Loading weights:  44%|████▍     | 471/1065 [00:01<00:02, 230.33it/s]Loading weights:  46%|████▋     | 495/1065 [00:02<00:02, 229.44it/s]Loading weights:  49%|████▊     | 519/1065 [00:02<00:02, 221.00it/s]Loading weights:  51%|█████     | 542/1065 [00:02<00:02, 217.07it/s]Loading weights:  53%|█████▎    | 564/1065 [00:02<00:02, 208.21it/s]Loading weights:  55%|█████▌    | 588/1065 [00:02<00:02, 216.42it/s]Loading weights:  57%|█████▋    | 610/1065 [00:02<00:02, 211.77it/s]Loading weights:  69%|██████▉   | 733/1065 [00:02<00:00, 496.29it/s]Loading weights:  96%|█████████▌| 1020/1065 [00:02<00:00, 1169.19it/s]Loading weights: 100%|██████████| 1065/1065 [00:02<00:00, 383.25it/s] 
+Mini 4 on gemma-3-12b-it: 64 WikiText prompts, 48 blocks, d=3840, dim batch 128
+  prompt 1/64 T=128  72s
+  prompt 2/64 T=128  143s
+  prompt 3/64 T=128  215s
+  prompt 4/64 T=128  286s
+  prompt 5/64 T=128  358s
+  prompt 6/64 T=128  428s
+  prompt 7/64 T=128  487s
+  prompt 8/64 T=128  546s
+  prompt 9/64 T=128  616s
+  prompt 10/64 T=128  687s
+  prompt 11/64 T=128  758s
+  prompt 12/64 T=128  828s
+  prompt 13/64 T=128  899s
+  prompt 14/64 T=128  970s
+  prompt 15/64 T=128  1041s
+  prompt 16/64 T=128  1112s
+  prompt 17/64 T=128  1183s
+  prompt 18/64 T=128  1254s
+  prompt 19/64 T=128  1324s
+  prompt 20/64 T=128  1395s
+  prompt 21/64 T=128  1466s
+  prompt 22/64 T=128  1536s
+  prompt 23/64 T=128  1608s
+  prompt 24/64 T=128  1678s
+  prompt 25/64 T=128  1749s
+  prompt 26/64 T=128  1820s
+  prompt 27/64 T=128  1891s
+  prompt 28/64 T=128  1961s
+  prompt 29/64 T=128  2032s
+  prompt 30/64 T=125  2102s
+  prompt 31/64 T=128  2173s
+  prompt 32/64 T=128  2244s
+  prompt 33/64 T=128  2314s
+  prompt 34/64 T=128  2385s
+  prompt 35/64 T=128  2456s
+  prompt 36/64 T=128  2527s
+  prompt 37/64 T=128  2598s
+  prompt 38/64 T=128  2668s
+  prompt 39/64 T=128  2739s
+  prompt 40/64 T=128  2810s
+  prompt 41/64 T=128  2868s
+  prompt 42/64 T=128  2908s
+  prompt 43/64 T=128  2949s
+  prompt 44/64 T=128  2989s
+  prompt 45/64 T=128  3029s
+  prompt 46/64 T=128  3070s
+  prompt 47/64 T=128  3110s
+  prompt 48/64 T=128  3150s
+  prompt 49/64 T=128  3191s
+  prompt 50/64 T=128  3231s
+  prompt 51/64 T=128  3271s
+  prompt 52/64 T=128  3311s
+  prompt 53/64 T=128  3352s
+  prompt 54/64 T=128  3392s
+  prompt 55/64 T=128  3432s
+  prompt 56/64 T=128  3473s
+  prompt 57/64 T=128  3513s
+  prompt 58/64 T=128  3553s
+  prompt 59/64 T=128  3594s
+  prompt 60/64 T=128  3634s
+  prompt 61/64 T=128  3675s
+  prompt 62/64 T=128  3716s
+  prompt 63/64 T=128  3756s
+  prompt 64/64 T=128  3796s
+raw_frob               early=0.065 early_middle=0.080 middle=0.110 late=0.068 last=0.072 adjacent=0.152 split-half r=1.00
+concept_frob           early=0.047 early_middle=0.076 middle=0.083 late=0.005 last=0.028 adjacent=0.033 split-half r=1.00
+raw_write_overlap      early=0.169 early_middle=0.087 middle=0.076 late=0.042 last=0.049 adjacent=0.124 split-half r=1.00
+raw_read_overlap       early=0.034 early_middle=0.085 middle=0.147 late=0.410 last=0.475 adjacent=0.288 split-half r=1.00

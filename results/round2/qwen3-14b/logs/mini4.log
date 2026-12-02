@@ -1,0 +1,73 @@
+Loading weights:   0%|          | 0/443 [00:00<?, ?it/s]Loading weights:   0%|          | 1/443 [00:00<01:25,  5.16it/s]Loading weights:   0%|          | 2/443 [00:00<01:33,  4.73it/s]Loading weights:   3%|▎         | 15/443 [00:00<00:11, 38.05it/s]Loading weights:   6%|▌         | 27/443 [00:00<00:07, 56.97it/s]Loading weights:   9%|▉         | 39/443 [00:00<00:05, 68.87it/s]Loading weights:  11%|█▏        | 50/443 [00:00<00:04, 78.88it/s]Loading weights:  14%|█▍        | 61/443 [00:01<00:04, 85.38it/s]Loading weights:  16%|█▋        | 72/443 [00:01<00:04, 90.27it/s]Loading weights:  19%|█▊        | 83/443 [00:01<00:03, 93.95it/s]Loading weights:  21%|██        | 94/443 [00:01<00:03, 96.25it/s]Loading weights:  24%|██▎       | 105/443 [00:01<00:03, 99.28it/s]Loading weights:  26%|██▌       | 116/443 [00:01<00:03, 102.15it/s]Loading weights:  30%|██▉       | 131/443 [00:01<00:02, 113.66it/s]Loading weights:  32%|███▏      | 143/443 [00:01<00:02, 114.50it/s]Loading weights:  35%|███▌      | 156/443 [00:01<00:02, 118.60it/s]Loading weights:  38%|███▊      | 169/443 [00:01<00:02, 112.73it/s]Loading weights:  41%|████      | 181/443 [00:02<00:02, 105.84it/s]Loading weights:  43%|████▎     | 192/443 [00:02<00:02, 104.66it/s]Loading weights:  46%|████▌     | 203/443 [00:02<00:02, 103.76it/s]Loading weights:  48%|████▊     | 214/443 [00:02<00:02, 103.15it/s]Loading weights:  51%|█████     | 225/443 [00:02<00:02, 102.73it/s]Loading weights:  53%|█████▎    | 236/443 [00:02<00:02, 102.37it/s]Loading weights:  56%|█████▌    | 247/443 [00:02<00:01, 102.20it/s]Loading weights:  58%|█████▊    | 258/443 [00:02<00:01, 102.38it/s]Loading weights:  61%|██████    | 269/443 [00:02<00:01, 104.31it/s]Loading weights:  63%|██████▎   | 281/443 [00:03<00:01, 103.04it/s]Loading weights:  67%|██████▋   | 297/443 [00:03<00:01, 116.71it/s]Loading weights:  70%|██████▉   | 310/443 [00:03<00:01, 120.28it/s]Loading weights:  73%|███████▎  | 323/443 [00:03<00:01, 111.73it/s]Loading weights:  76%|███████▌  | 335/443 [00:03<00:01, 103.49it/s]Loading weights:  78%|███████▊  | 346/443 [00:03<00:00, 103.59it/s]Loading weights:  81%|████████  | 357/443 [00:03<00:00, 103.72it/s]Loading weights:  83%|████████▎ | 368/443 [00:03<00:00, 103.96it/s]Loading weights:  86%|████████▌ | 380/443 [00:03<00:00, 101.01it/s]Loading weights:  89%|████████▉ | 394/443 [00:04<00:00, 111.20it/s]Loading weights:  92%|█████████▏| 406/443 [00:04<00:00, 111.78it/s]Loading weights:  95%|█████████▍| 419/443 [00:04<00:00, 115.43it/s]Loading weights:  97%|█████████▋| 431/443 [00:04<00:00, 116.72it/s]Loading weights: 100%|██████████| 443/443 [00:04<00:00, 116.01it/s]Loading weights: 100%|██████████| 443/443 [00:04<00:00, 98.10it/s] 
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Mini 4 on Qwen3-14B: 64 WikiText prompts, 40 blocks, d=5120, dim batch 128
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  prompt 1/64 T=128  78s
+  prompt 2/64 T=128  177s
+  prompt 3/64 T=128  275s
+  prompt 4/64 T=128  373s
+  prompt 5/64 T=128  471s
+  prompt 6/64 T=128  569s
+  prompt 7/64 T=128  662s
+  prompt 8/64 T=128  742s
+  prompt 9/64 T=128  832s
+  prompt 10/64 T=128  942s
+  prompt 11/64 T=128  1030s
+  prompt 12/64 T=128  1111s
+  prompt 13/64 T=128  1189s
+  prompt 14/64 T=128  1263s
+  prompt 15/64 T=128  1337s
+  prompt 16/64 T=128  1410s
+  prompt 17/64 T=128  1484s
+  prompt 18/64 T=128  1557s
+  prompt 19/64 T=128  1631s
+  prompt 20/64 T=128  1704s
+  prompt 21/64 T=128  1777s
+  prompt 22/64 T=128  1851s
+  prompt 23/64 T=128  1924s
+  prompt 24/64 T=128  1998s
+  prompt 25/64 T=128  2055s
+  prompt 26/64 T=128  2109s
+  prompt 27/64 T=128  2162s
+  prompt 28/64 T=128  2215s
+  prompt 29/64 T=128  2268s
+  prompt 30/64 T=128  2320s
+  prompt 31/64 T=128  2374s
+  prompt 32/64 T=128  2426s
+  prompt 33/64 T=128  2480s
+  prompt 34/64 T=128  2532s
+  prompt 35/64 T=128  2586s
+  prompt 36/64 T=128  2639s
+  prompt 37/64 T=128  2693s
+  prompt 38/64 T=128  2746s
+  prompt 39/64 T=128  2800s
+  prompt 40/64 T=128  2852s
+  prompt 41/64 T=128  2906s
+  prompt 42/64 T=128  2959s
+  prompt 43/64 T=128  3012s
+  prompt 44/64 T=128  3066s
+  prompt 45/64 T=128  3119s
+  prompt 46/64 T=128  3172s
+  prompt 47/64 T=128  3225s
+  prompt 48/64 T=128  3279s
+  prompt 49/64 T=128  3332s
+  prompt 50/64 T=128  3386s
+  prompt 51/64 T=128  3439s
+  prompt 52/64 T=128  3491s
+  prompt 53/64 T=128  3545s
+  prompt 54/64 T=128  3598s
+  prompt 55/64 T=128  3651s
+  prompt 56/64 T=128  3706s
+  prompt 57/64 T=128  3758s
+  prompt 58/64 T=128  3812s
+  prompt 59/64 T=128  3866s
+  prompt 60/64 T=128  3920s
+  prompt 61/64 T=128  3974s
+  prompt 62/64 T=128  4027s
+  prompt 63/64 T=128  4080s
+  prompt 64/64 T=128  4134s
+raw_frob               early=0.147 early_middle=0.342 middle=0.358 late=0.041 last=0.069 adjacent=0.233 split-half r=1.00
+concept_frob           early=0.131 early_middle=0.213 middle=0.212 late=0.023 last=0.099 adjacent=0.126 split-half r=1.00
+raw_write_overlap      early=0.109 early_middle=0.088 middle=0.116 late=0.059 last=0.103 adjacent=0.148 split-half r=1.00
+raw_read_overlap       early=0.120 early_middle=0.070 middle=0.097 late=0.054 last=0.122 adjacent=0.170 split-half r=1.00

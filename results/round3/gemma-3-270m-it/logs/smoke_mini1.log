@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/236 [00:00<?, ?it/s]Loading weights: 100%|██████████| 236/236 [00:00<00:00, 4716.99it/s]
+Mini 1 on gemma-3-270m-it: 8 prompts, 18 blocks
+  collected 0/8  0s
+concept            early=0.006 middle=-0.004 late=0.060 adjacent=0.001
+raw                early=0.098 middle=0.399 late=0.240 adjacent=0.289
+concept_centred    early=0.011 middle=-0.009 late=0.057 adjacent=0.030
+concept_shuffled   early=0.005 middle=0.001 late=0.041 adjacent=-0.003
+natural_concept    early=0.113 middle=-0.002 late=0.106 adjacent=0.052
+saved /workspace/smoke3/gemma-3-270m-it/results/mini1

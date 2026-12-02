@@ -1,0 +1,2 @@
+torch 2.8.0+cu128 transformers 5.22.1
+NVIDIA A100-SXM4-80GB, 81920 MiB

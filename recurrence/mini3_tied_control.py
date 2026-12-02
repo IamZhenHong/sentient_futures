@@ -35,9 +35,9 @@ MODEL = "albert/albert-xxlarge-v2"
 class AlbertBackend:
     name = "ALBERT-xxlarge-v2 (tied)"
 
-    def __init__(self, model_name: str = MODEL):
+    def __init__(self, model_name: str = MODEL, **model_kwargs):
         self.tokenizer = AutoTokenizer.from_pretrained(model_name)
-        self.hf_model = AutoModelForMaskedLM.from_pretrained(model_name, dtype=torch.float32).cuda().eval()
+        self.hf_model = AutoModelForMaskedLM.from_pretrained(model_name, dtype=torch.float32, **model_kwargs).cuda().eval()
         cfg = self.hf_model.config
         assert cfg.num_hidden_groups == 1 and cfg.inner_group_num == 1, "expected one shared layer"
         self.group = self.hf_model.albert.encoder.albert_layer_groups[0]

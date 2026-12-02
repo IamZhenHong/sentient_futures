@@ -1,0 +1,2 @@
+torch 2.8.0+cu128 transformers 5.22.1
+NVIDIA B200, 183359 MiB

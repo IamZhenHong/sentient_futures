@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<00:41,  6.97it/s]Loading weights:   1%|          | 2/291 [00:00<00:46,  6.18it/s]Loading weights:   5%|▍         | 14/291 [00:00<00:06, 42.42it/s]Loading weights:   8%|▊         | 24/291 [00:00<00:04, 56.85it/s]Loading weights:  11%|█▏        | 33/291 [00:00<00:03, 66.04it/s]Loading weights:  14%|█▍        | 42/291 [00:00<00:03, 71.80it/s]Loading weights:  18%|█▊        | 51/291 [00:00<00:03, 76.15it/s]Loading weights:  21%|██        | 60/291 [00:00<00:02, 78.99it/s]Loading weights:  24%|██▎       | 69/291 [00:01<00:02, 78.81it/s]Loading weights:  27%|██▋       | 78/291 [00:01<00:02, 79.01it/s]Loading weights:  30%|██▉       | 87/291 [00:01<00:02, 78.82it/s]Loading weights:  33%|███▎      | 96/291 [00:01<00:02, 79.82it/s]Loading weights:  37%|███▋      | 109/291 [00:01<00:01, 92.82it/s]Loading weights:  42%|████▏     | 121/291 [00:01<00:01, 95.77it/s]Loading weights:  45%|████▌     | 131/291 [00:01<00:01, 95.94it/s]Loading weights:  48%|████▊     | 141/291 [00:01<00:01, 92.13it/s]Loading weights:  53%|█████▎    | 154/291 [00:01<00:01, 102.05it/s]Loading weights:  57%|█████▋    | 165/291 [00:02<00:01, 103.49it/s]Loading weights:  60%|██████    | 176/291 [00:02<00:01, 92.87it/s] Loading weights:  64%|██████▍   | 186/291 [00:02<00:01, 84.98it/s]Loading weights:  67%|██████▋   | 195/291 [00:02<00:01, 82.99it/s]Loading weights:  70%|███████   | 204/291 [00:02<00:01, 81.34it/s]Loading weights:  73%|███████▎  | 213/291 [00:02<00:00, 80.43it/s]Loading weights:  76%|███████▋  | 222/291 [00:02<00:00, 79.50it/s]Loading weights:  79%|███████▉  | 231/291 [00:02<00:00, 80.74it/s]Loading weights:  82%|████████▏ | 240/291 [00:03<00:00, 80.48it/s]Loading weights:  86%|████████▌ | 249/291 [00:03<00:00, 82.12it/s]Loading weights:  89%|████████▊ | 258/291 [00:03<00:00, 83.23it/s]Loading weights:  92%|█████████▏| 267/291 [00:03<00:00, 82.12it/s]Loading weights:  95%|█████████▍| 276/291 [00:03<00:00, 82.60it/s]Loading weights:  98%|█████████▊| 285/291 [00:03<00:00, 82.57it/s]Loading weights: 100%|██████████| 291/291 [00:03<00:00, 80.40it/s]
+Exp B Step 4 on Llama-3.1-8B: 100 prompts, 22 directions per depth
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  workspace 0/100  8s
+  workspace 10/100  79s
+  workspace 20/100  140s
+  workspace 30/100  203s
+  workspace 40/100  261s
+  workspace 50/100  330s
+  workspace 60/100  388s
+  workspace 70/100  448s
+  workspace 80/100  509s
+  workspace 90/100  570s
+c                middle: W=0.142 NW=0.160 answer=0.136 random=0.228 W-NW=-0.018 p=0.0001
+r                middle: W=0.131 NW=0.134 answer=0.135 random=0.228 W-NW=-0.003 p=0.0001
+gain_sign_agree  middle: W=0.875 NW=0.989 answer=0.818 random=1.000 W-NW=-0.114 p=0.0001
+causal pass fraction (middle): {'workspace': 1.0, 'non_workspace': 1.0}

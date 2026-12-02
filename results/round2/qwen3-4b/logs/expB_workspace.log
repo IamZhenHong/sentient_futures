@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   1%|          | 4/398 [00:00<00:10, 38.22it/s]Loading weights:   9%|▉         | 37/398 [00:00<00:01, 206.43it/s]Loading weights:  18%|█▊        | 70/398 [00:00<00:01, 260.68it/s]Loading weights:  26%|██▌       | 103/398 [00:00<00:01, 284.44it/s]Loading weights:  34%|███▍      | 137/398 [00:00<00:00, 295.37it/s]Loading weights:  43%|████▎     | 170/398 [00:00<00:00, 302.13it/s]Loading weights:  51%|█████     | 203/398 [00:00<00:00, 309.55it/s]Loading weights:  59%|█████▉    | 236/398 [00:00<00:00, 314.36it/s]Loading weights:  68%|██████▊   | 269/398 [00:00<00:00, 317.71it/s]Loading weights:  76%|███████▌  | 302/398 [00:01<00:00, 317.49it/s]Loading weights:  84%|████████▍ | 335/398 [00:01<00:00, 320.17it/s]Loading weights:  92%|█████████▏| 368/398 [00:01<00:00, 321.71it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 305.81it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Exp B Step 4 on Qwen3-4B: 100 prompts, 22 directions per depth
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  workspace 0/100  49s
+  workspace 10/100  521s
+  workspace 20/100  908s
+  workspace 30/100  1318s
+  workspace 40/100  1647s
+  workspace 50/100  2048s
+  workspace 60/100  2453s
+  workspace 70/100  2851s
+  workspace 80/100  3257s
+  workspace 90/100  3685s
+c                middle: W=0.159 NW=0.168 answer=0.156 random=0.204 W-NW=-0.010 p=0.0001
+r                middle: W=0.109 NW=0.115 answer=0.105 random=0.204 W-NW=-0.006 p=0.0001
+gain_sign_agree  middle: W=0.963 NW=0.991 answer=0.960 random=1.000 W-NW=-0.027 p=0.0001
+causal pass fraction (middle): {'workspace': 1.0, 'non_workspace': 1.0}

@@ -1,0 +1,16 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  4.12it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.89it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  2.58it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.43it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.22it/s]
+  passes 0/24  1s
+  jacobians 1/1  5s
+/workspace/recurrence/dirblind.py:213: RuntimeWarning: Mean of empty slice
+  return float(np.nanmean(vals))
+{
+ "cka_near": 0.6621658933223633,
+ "proc_near": 0.6189491982818279,
+ "cka_floor_near": 0.010970309232741213,
+ "proc_floor_near": -0.013051961105280792,
+ "cka_content_near": 0.4654428006960253,
+ "proc_content_near": 0.15975264371647419,
+ "profile_distance_near": NaN,
+ "profile_distance_max_near": NaN
+}

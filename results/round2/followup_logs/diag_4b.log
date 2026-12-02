@@ -1,0 +1,38 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   3%|▎         | 13/398 [00:00<00:02, 128.87it/s]Loading weights:   9%|▉         | 37/398 [00:00<00:01, 186.61it/s]Loading weights:  15%|█▌        | 60/398 [00:00<00:01, 196.60it/s]Loading weights:  21%|██        | 82/398 [00:00<00:01, 202.33it/s]Loading weights:  26%|██▌       | 104/398 [00:00<00:01, 205.50it/s]Loading weights:  32%|███▏      | 126/398 [00:00<00:01, 207.04it/s]Loading weights:  37%|███▋      | 148/398 [00:00<00:01, 209.17it/s]Loading weights:  43%|████▎     | 170/398 [00:00<00:01, 210.86it/s]Loading weights:  48%|████▊     | 192/398 [00:00<00:00, 211.28it/s]Loading weights:  54%|█████▍    | 214/398 [00:01<00:00, 211.57it/s]Loading weights:  59%|█████▉    | 236/398 [00:01<00:00, 211.83it/s]Loading weights:  65%|██████▍   | 258/398 [00:01<00:00, 212.38it/s]Loading weights:  70%|███████   | 280/398 [00:01<00:00, 211.58it/s]Loading weights:  76%|███████▌  | 302/398 [00:01<00:00, 210.62it/s]Loading weights:  81%|████████▏ | 324/398 [00:01<00:00, 210.33it/s]Loading weights:  87%|████████▋ | 346/398 [00:01<00:00, 209.43it/s]Loading weights:  92%|█████████▏| 368/398 [00:01<00:00, 211.58it/s]Loading weights:  98%|█████████▊| 390/398 [00:01<00:00, 212.76it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 210.32it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  diag check prompt done  196s
+  diag check prompt done  391s
+  diag check prompt done  587s
+  diag check prompt done  748s
+  diag check prompt done  943s
+  diag check prompt done  1062s
+  diag check prompt done  1147s
+  diag check prompt done  1232s
+  diag check prompt done  1316s
+  diag check prompt done  1400s
+  diag check prompt done  1485s
+  diag check prompt done  1569s
+  diag check prompt done  1653s
+  diag check prompt done  1737s
+  diag check prompt done  1822s
+  diag check prompt done  1905s
+  prompt 1/16 T=128  11s
+  prompt 2/16 T=128  22s
+  prompt 3/16 T=128  33s
+  prompt 4/16 T=128  45s
+  prompt 5/16 T=128  56s
+  prompt 6/16 T=128  67s
+  prompt 7/16 T=128  78s
+  prompt 8/16 T=128  89s
+  prompt 9/16 T=128  100s
+  prompt 10/16 T=128  111s
+  prompt 11/16 T=128  122s
+  prompt 12/16 T=128  134s
+  prompt 13/16 T=128  145s
+  prompt 14/16 T=128  156s
+  prompt 15/16 T=128  168s
+  prompt 16/16 T=128  179s
+strict_diagonal {'raw_frob': 0.478, 'concept_frob_output_lens': 0.338, 'concept_frob_input_lens': 0.215}
+estimator {'raw_frob': 0.378, 'concept_frob_output_lens': 0.23, 'concept_frob_input_lens': 0.051}

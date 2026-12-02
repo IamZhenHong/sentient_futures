@@ -1,0 +1,51 @@
+{
+ "tolerance": 0.01,
+ "pass": true,
+ "checks": [
+  {
+   "array": "H_concept",
+   "band": "middle",
+   "old": 0.0696,
+   "new": 0.0696,
+   "diff": 0.0,
+   "max_elementwise_diff": 0.0016,
+   "pass": true
+  },
+  {
+   "array": "H_raw",
+   "band": "middle",
+   "old": 0.1127,
+   "new": 0.1127,
+   "diff": -0.0,
+   "max_elementwise_diff": 0.0009,
+   "pass": true
+  },
+  {
+   "array": "H_concept_shuffled",
+   "band": "middle",
+   "old": 0.0171,
+   "new": 0.0172,
+   "diff": 0.0001,
+   "max_elementwise_diff": 0.0026,
+   "pass": true
+  },
+  {
+   "array": "all_concept_frob",
+   "band": "early_middle",
+   "old": 0.2442,
+   "new": 0.2442,
+   "diff": 0.0,
+   "max_elementwise_diff": 0.0002,
+   "pass": true
+  },
+  {
+   "array": "all_raw_frob",
+   "band": "early_middle",
+   "old": 0.3893,
+   "new": 0.3893,
+   "diff": 0.0,
+   "max_elementwise_diff": 0.0002,
+   "pass": true
+  }
+ ]
+}

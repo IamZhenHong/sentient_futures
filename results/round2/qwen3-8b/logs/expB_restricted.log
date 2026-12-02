@@ -1,0 +1,40 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<01:07,  5.92it/s]Loading weights:   1%|          | 2/399 [00:00<01:15,  5.25it/s]Loading weights:   4%|▍         | 16/399 [00:00<00:08, 43.76it/s]Loading weights:   7%|▋         | 28/399 [00:00<00:05, 63.41it/s]Loading weights:  10%|▉         | 39/399 [00:00<00:04, 76.16it/s]Loading weights:  13%|█▎        | 50/399 [00:00<00:04, 84.50it/s]Loading weights:  15%|█▌        | 61/399 [00:00<00:03, 90.60it/s]Loading weights:  18%|█▊        | 72/399 [00:01<00:03, 94.80it/s]Loading weights:  21%|██        | 83/399 [00:01<00:03, 97.99it/s]Loading weights:  24%|██▎       | 94/399 [00:01<00:03, 99.81it/s]Loading weights:  26%|██▋       | 105/399 [00:01<00:02, 101.57it/s]Loading weights:  29%|██▉       | 116/399 [00:01<00:02, 103.01it/s]Loading weights:  32%|███▏      | 127/399 [00:01<00:02, 103.51it/s]Loading weights:  35%|███▍      | 138/399 [00:01<00:02, 103.56it/s]Loading weights:  37%|███▋      | 149/399 [00:01<00:02, 104.11it/s]Loading weights:  40%|████      | 160/399 [00:01<00:02, 104.05it/s]Loading weights:  43%|████▎     | 171/399 [00:01<00:02, 104.50it/s]Loading weights:  46%|████▌     | 182/399 [00:02<00:02, 104.80it/s]Loading weights:  48%|████▊     | 193/399 [00:02<00:01, 104.97it/s]Loading weights:  51%|█████▏    | 205/399 [00:02<00:01, 109.30it/s]Loading weights:  54%|█████▍    | 216/399 [00:02<00:01, 108.54it/s]Loading weights:  57%|█████▋    | 227/399 [00:02<00:01, 108.02it/s]Loading weights:  60%|█████▉    | 238/399 [00:02<00:01, 107.98it/s]Loading weights:  62%|██████▏   | 249/399 [00:02<00:01, 106.99it/s]Loading weights:  65%|██████▌   | 260/399 [00:02<00:01, 106.42it/s]Loading weights:  68%|██████▊   | 271/399 [00:02<00:01, 106.24it/s]Loading weights:  71%|███████   | 282/399 [00:03<00:01, 105.98it/s]Loading weights:  73%|███████▎  | 293/399 [00:03<00:01, 105.66it/s]Loading weights:  76%|███████▌  | 304/399 [00:03<00:00, 104.71it/s]Loading weights:  79%|███████▉  | 315/399 [00:03<00:00, 105.15it/s]Loading weights:  82%|████████▏ | 326/399 [00:03<00:00, 105.27it/s]Loading weights:  84%|████████▍ | 337/399 [00:03<00:00, 105.24it/s]Loading weights:  87%|████████▋ | 348/399 [00:03<00:00, 105.69it/s]Loading weights:  90%|████████▉ | 359/399 [00:03<00:00, 104.90it/s]Loading weights:  93%|█████████▎| 370/399 [00:03<00:00, 104.18it/s]Loading weights:  95%|█████████▌| 381/399 [00:03<00:00, 105.15it/s]Loading weights:  98%|█████████▊| 392/399 [00:04<00:00, 105.34it/s]Loading weights: 100%|██████████| 399/399 [00:04<00:00, 97.87it/s] 
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Exp B restricted maps on Qwen3-8B: 300 prompts, 36 x 36 blocks x inputs
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  restricted 0/300  3s
+  restricted 10/300  27s
+  restricted 20/300  50s
+  restricted 30/300  72s
+  restricted 40/300  92s
+  restricted 50/300  116s
+  restricted 60/300  138s
+  restricted 70/300  160s
+  restricted 80/300  184s
+  restricted 90/300  208s
+  restricted 100/300  232s
+  restricted 110/300  255s
+  restricted 120/300  276s
+  restricted 130/300  299s
+  restricted 140/300  322s
+  restricted 150/300  344s
+  restricted 160/300  367s
+  restricted 170/300  389s
+  restricted 180/300  412s
+  restricted 190/300  433s
+  restricted 200/300  455s
+  restricted 210/300  479s
+  restricted 220/300  503s
+  restricted 230/300  527s
+  restricted 240/300  548s
+  restricted 250/300  572s
+  restricted 260/300  596s
+  restricted 270/300  619s
+  restricted 280/300  640s
+  restricted 290/300  658s
+c {'answer': 0.126, 'distractor': 0.127, 'random': 0.166}
+c_concept {'answer': 0.804, 'distractor': 0.784, 'random': 0.084}
+r {'answer': 0.088, 'distractor': 0.083, 'random': 0.166}
+gain_sign_agree {'answer': 0.943, 'distractor': 0.972, 'random': 1.0}
+JVP/VJP gain rel diff (median): 0.0007079382194206119

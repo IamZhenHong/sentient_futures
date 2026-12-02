@@ -1,0 +1,89 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<01:45,  3.77it/s]Loading weights:   6%|▋         | 25/399 [00:00<00:04, 83.54it/s]Loading weights:  12%|█▏        | 49/399 [00:00<00:02, 132.09it/s]Loading weights:  18%|█▊        | 72/399 [00:00<00:02, 157.03it/s]Loading weights:  24%|██▎       | 94/399 [00:00<00:01, 172.92it/s]Loading weights:  29%|██▉       | 115/399 [00:00<00:01, 174.09it/s]Loading weights:  35%|███▌      | 141/399 [00:00<00:01, 198.51it/s]Loading weights:  41%|████      | 163/399 [00:01<00:01, 199.86it/s]Loading weights:  46%|████▌     | 184/399 [00:01<00:01, 199.87it/s]Loading weights:  51%|█████▏    | 205/399 [00:01<00:01, 188.57it/s]Loading weights:  57%|█████▋    | 226/399 [00:01<00:00, 193.50it/s]Loading weights:  62%|██████▏   | 248/399 [00:01<00:00, 199.34it/s]Loading weights:  68%|██████▊   | 270/399 [00:01<00:00, 200.42it/s]Loading weights:  74%|███████▍  | 296/399 [00:01<00:00, 216.51it/s]Loading weights:  80%|███████▉  | 318/399 [00:01<00:00, 217.49it/s]Loading weights:  85%|████████▌ | 340/399 [00:01<00:00, 215.13it/s]Loading weights:  91%|█████████ | 364/399 [00:01<00:00, 220.48it/s]Loading weights:  97%|█████████▋| 387/399 [00:02<00:00, 222.31it/s]Loading weights: 100%|██████████| 399/399 [00:02<00:00, 186.62it/s]
+qwen3-8b: 903 prompts, middle band 12-23
+  updates 0/903  0s
+  updates 200/903  11s
+  updates 400/903  21s
+  updates 600/903  31s
+  updates 800/903  41s
+  measures 1-2 over 12 layers in 43s
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  jacobians 1/64  18s
+  jacobians 2/64  35s
+  jacobians 3/64  53s
+  jacobians 4/64  70s
+  jacobians 5/64  88s
+  jacobians 6/64  105s
+  jacobians 7/64  123s
+  jacobians 8/64  141s
+  jacobians 9/64  158s
+  jacobians 10/64  176s
+  jacobians 11/64  193s
+  jacobians 12/64  211s
+  jacobians 13/64  228s
+  jacobians 14/64  246s
+  jacobians 15/64  263s
+  jacobians 16/64  280s
+  jacobians 17/64  297s
+  jacobians 18/64  315s
+  jacobians 19/64  332s
+  jacobians 20/64  350s
+  jacobians 21/64  367s
+  jacobians 22/64  384s
+  jacobians 23/64  402s
+  jacobians 24/64  419s
+  jacobians 25/64  436s
+  jacobians 26/64  454s
+  jacobians 27/64  471s
+  jacobians 28/64  489s
+  jacobians 29/64  506s
+  jacobians 30/64  524s
+  jacobians 31/64  541s
+  jacobians 32/64  558s
+  jacobians 33/64  576s
+  jacobians 34/64  593s
+  jacobians 35/64  610s
+  jacobians 36/64  628s
+  jacobians 37/64  645s
+  jacobians 38/64  663s
+  jacobians 39/64  680s
+  jacobians 40/64  697s
+  jacobians 41/64  715s
+  jacobians 42/64  732s
+  jacobians 43/64  750s
+  jacobians 44/64  767s
+  jacobians 45/64  785s
+  jacobians 46/64  802s
+  jacobians 47/64  819s
+  jacobians 48/64  837s
+  jacobians 49/64  854s
+  jacobians 50/64  872s
+  jacobians 51/64  889s
+  jacobians 52/64  907s
+  jacobians 53/64  924s
+  jacobians 54/64  941s
+  jacobians 55/64  959s
+  jacobians 56/64  976s
+  jacobians 57/64  993s
+  jacobians 58/64  1010s
+  jacobians 59/64  1027s
+  jacobians 60/64  1045s
+  jacobians 61/64  1062s
+  jacobians 62/64  1079s
+  jacobians 63/64  1096s
+  jacobians 64/64  1114s
+{
+ "cka_near": 0.8825161449203287,
+ "proc_near": 0.8958075848533357,
+ "cka_floor_near": -0.0005448428020253848,
+ "proc_floor_near": 0.0006950060101587228,
+ "cka_content_near": 0.8707914427609933,
+ "proc_content_near": 0.892019311561325,
+ "profile_distance_near": 0.05215276880333782,
+ "profile_distance_max_near": 0.11766508611353432,
+ "sanity_rotated_copy": {
+  "cka": 1.0,
+  "proc": 1.0,
+  "profile_distance": 1.5085155347094314e-14
+ }
+}

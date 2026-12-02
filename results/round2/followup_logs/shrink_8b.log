@@ -1,0 +1,5 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:  28%|██▊       | 110/399 [00:00<00:00, 1096.00it/s]Loading weights:  55%|█████▌    | 220/399 [00:00<00:00, 841.44it/s] Loading weights: 100%|██████████| 399/399 [00:00<00:00, 1158.49it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+estimator: tau (layers 6-22) [-0.176, -0.171, -0.223, -0.307, -0.359, -0.317]... isotropic energy share 0.26
+   raw_frob: U 0.315 -> remainder 0.091   (isotropic part of raw cosine 0.249)
+   concept_frob: U 0.195 -> remainder 0.176   (isotropic part of raw cosine 0.249)

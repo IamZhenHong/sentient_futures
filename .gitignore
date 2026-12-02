@@ -3,3 +3,9 @@ __pycache__/
 .DS_Store
 *.pt
 .venv/
+pods.conf
+.env
+.env.*
+
+# Raw per-prompt restricted-map dumps (17-27 MB each); summaries are kept
+results/round2/*/expB/restricted_arrays.npz

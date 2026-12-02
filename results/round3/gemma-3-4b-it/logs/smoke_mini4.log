@@ -1,0 +1,8 @@
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   6%|▋         | 57/883 [00:00<00:01, 532.71it/s]Loading weights:  13%|█▎        | 111/883 [00:00<00:01, 515.97it/s]Loading weights:  18%|█▊        | 163/883 [00:00<00:01, 517.41it/s]Loading weights:  24%|██▍       | 215/883 [00:00<00:01, 500.81it/s]Loading weights:  30%|███       | 266/883 [00:00<00:01, 493.21it/s]Loading weights:  36%|███▌      | 316/883 [00:00<00:01, 494.98it/s]Loading weights:  42%|████▏     | 367/883 [00:00<00:01, 495.16it/s]Loading weights:  47%|████▋     | 417/883 [00:00<00:00, 492.59it/s]Loading weights:  64%|██████▍   | 565/883 [00:00<00:00, 793.10it/s]Loading weights:  97%|█████████▋| 855/883 [00:01<00:00, 1431.11it/s]Loading weights: 100%|██████████| 883/883 [00:01<00:00, 845.10it/s] 
+Mini 4 on gemma-3-4b-it: 2 WikiText prompts, 34 blocks, d=2560, dim batch 128
+  prompt 1/2 T=128  11s
+  prompt 2/2 T=128  21s
+raw_frob               early=0.081 early_middle=0.109 middle=0.137 late=0.018 last=0.121 adjacent=0.123 split-half r=0.98
+concept_frob           early=0.038 early_middle=0.068 middle=0.066 late=0.009 last=0.092 adjacent=0.020 split-half r=0.97
+raw_write_overlap      early=0.201 early_middle=0.091 middle=0.083 late=0.054 last=0.078 adjacent=0.125 split-half r=1.00
+raw_read_overlap       early=0.048 early_middle=0.093 middle=0.141 late=0.267 last=0.208 adjacent=0.214 split-half r=1.00

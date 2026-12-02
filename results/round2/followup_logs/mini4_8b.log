@@ -1,0 +1,41 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<00:58,  6.80it/s]Loading weights:   1%|          | 2/399 [00:00<01:08,  5.77it/s]Loading weights:   4%|▍         | 16/399 [00:00<00:08, 47.39it/s]Loading weights:   7%|▋         | 28/399 [00:00<00:05, 69.19it/s]Loading weights:  10%|█         | 41/399 [00:00<00:04, 87.54it/s]Loading weights:  13%|█▎        | 51/399 [00:00<00:03, 91.16it/s]Loading weights:  16%|█▌        | 64/399 [00:00<00:03, 102.73it/s]Loading weights:  19%|█▉        | 75/399 [00:00<00:03, 104.37it/s]Loading weights:  22%|██▏       | 86/399 [00:01<00:02, 105.71it/s]Loading weights:  24%|██▍       | 97/399 [00:01<00:02, 106.71it/s]Loading weights:  27%|██▋       | 108/399 [00:01<00:02, 104.56it/s]Loading weights:  30%|███       | 120/399 [00:01<00:02, 108.61it/s]Loading weights:  33%|███▎      | 131/399 [00:01<00:02, 108.87it/s]Loading weights:  36%|███▌      | 142/399 [00:01<00:02, 107.75it/s]Loading weights:  39%|███▉      | 155/399 [00:01<00:02, 111.72it/s]Loading weights:  42%|████▏     | 167/399 [00:01<00:02, 112.07it/s]Loading weights:  45%|████▍     | 179/399 [00:01<00:02, 106.21it/s]Loading weights:  48%|████▊     | 191/399 [00:02<00:01, 109.40it/s]Loading weights:  51%|█████     | 203/399 [00:02<00:01, 104.58it/s]Loading weights:  54%|█████▎    | 214/399 [00:02<00:01, 105.92it/s]Loading weights:  56%|█████▋    | 225/399 [00:02<00:01, 105.71it/s]Loading weights:  59%|█████▉    | 236/399 [00:02<00:01, 106.50it/s]Loading weights:  62%|██████▏   | 247/399 [00:02<00:01, 107.15it/s]Loading weights:  65%|██████▍   | 258/399 [00:02<00:01, 107.58it/s]Loading weights:  67%|██████▋   | 269/399 [00:02<00:01, 107.95it/s]Loading weights:  70%|███████   | 280/399 [00:02<00:01, 108.43it/s]Loading weights:  73%|███████▎  | 291/399 [00:02<00:00, 108.70it/s]Loading weights:  76%|███████▌  | 302/399 [00:03<00:00, 108.96it/s]Loading weights:  78%|███████▊  | 313/399 [00:03<00:00, 108.96it/s]Loading weights:  81%|████████  | 324/399 [00:03<00:00, 109.02it/s]Loading weights:  84%|████████▍ | 335/399 [00:03<00:00, 108.29it/s]Loading weights:  87%|████████▋ | 346/399 [00:03<00:00, 108.44it/s]Loading weights:  89%|████████▉ | 357/399 [00:03<00:00, 108.53it/s]Loading weights:  92%|█████████▏| 368/399 [00:03<00:00, 108.67it/s]Loading weights:  95%|█████████▍| 379/399 [00:03<00:00, 109.01it/s]Loading weights:  98%|█████████▊| 390/399 [00:03<00:00, 109.03it/s]Loading weights: 100%|██████████| 399/399 [00:03<00:00, 101.89it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Mini 4 on Qwen3-8B: 32 WikiText prompts, 36 blocks, d=4096, dim batch 128
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  prompt 1/32 T=128  65s
+  prompt 2/32 T=128  130s
+  prompt 3/32 T=128  194s
+  prompt 4/32 T=128  259s
+  prompt 5/32 T=128  312s
+  prompt 6/32 T=128  365s
+  prompt 7/32 T=128  418s
+  prompt 8/32 T=128  471s
+  prompt 9/32 T=128  524s
+  prompt 10/32 T=128  577s
+  prompt 11/32 T=128  630s
+  prompt 12/32 T=128  683s
+  prompt 13/32 T=128  736s
+  prompt 14/32 T=128  789s
+  prompt 15/32 T=128  841s
+  prompt 16/32 T=128  895s
+  prompt 17/32 T=128  945s
+  prompt 18/32 T=128  985s
+  prompt 19/32 T=128  1034s
+  prompt 20/32 T=128  1084s
+  prompt 21/32 T=128  1133s
+  prompt 22/32 T=128  1183s
+  prompt 23/32 T=128  1233s
+  prompt 24/32 T=128  1282s
+  prompt 25/32 T=128  1332s
+  prompt 26/32 T=128  1381s
+  prompt 27/32 T=128  1431s
+  prompt 28/32 T=128  1481s
+  prompt 29/32 T=128  1530s
+  prompt 30/32 T=128  1579s
+  prompt 31/32 T=128  1629s
+  prompt 32/32 T=128  1678s
+raw_frob               early=0.139 early_middle=0.315 middle=0.283 late=0.031 last=0.042 adjacent=0.207 split-half r=1.00
+concept_frob           early=0.100 early_middle=0.195 middle=0.155 late=0.023 last=0.077 adjacent=0.104 split-half r=1.00
+raw_write_overlap      early=0.107 early_middle=0.087 middle=0.118 late=0.061 last=0.092 adjacent=0.124 split-half r=1.00
+raw_read_overlap       early=0.105 early_middle=0.071 middle=0.099 late=0.054 last=0.123 adjacent=0.143 split-half r=1.00

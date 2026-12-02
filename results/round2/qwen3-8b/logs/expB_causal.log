@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<02:27,  2.70it/s]Loading weights:   4%|▍         | 16/399 [00:00<00:09, 41.60it/s]Loading weights:   7%|▋         | 28/399 [00:00<00:06, 61.02it/s]Loading weights:  10%|▉         | 39/399 [00:00<00:04, 74.42it/s]Loading weights:  13%|█▎        | 50/399 [00:00<00:04, 83.47it/s]Loading weights:  15%|█▌        | 61/399 [00:00<00:03, 89.98it/s]Loading weights:  18%|█▊        | 72/399 [00:01<00:03, 94.34it/s]Loading weights:  21%|██        | 83/399 [00:01<00:03, 97.72it/s]Loading weights:  24%|██▎       | 94/399 [00:01<00:03, 100.09it/s]Loading weights:  26%|██▋       | 105/399 [00:01<00:02, 102.00it/s]Loading weights:  29%|██▉       | 116/399 [00:01<00:02, 103.33it/s]Loading weights:  32%|███▏      | 127/399 [00:01<00:02, 103.98it/s]Loading weights:  35%|███▍      | 138/399 [00:01<00:02, 104.04it/s]Loading weights:  37%|███▋      | 149/399 [00:01<00:02, 105.03it/s]Loading weights:  40%|████      | 160/399 [00:01<00:02, 105.21it/s]Loading weights:  43%|████▎     | 171/399 [00:01<00:02, 105.33it/s]Loading weights:  46%|████▌     | 182/399 [00:02<00:02, 105.77it/s]Loading weights:  48%|████▊     | 193/399 [00:02<00:01, 105.85it/s]Loading weights:  51%|█████     | 204/399 [00:02<00:01, 105.78it/s]Loading weights:  54%|█████▍    | 215/399 [00:02<00:01, 105.76it/s]Loading weights:  57%|█████▋    | 226/399 [00:02<00:01, 105.74it/s]Loading weights:  59%|█████▉    | 237/399 [00:02<00:01, 105.78it/s]Loading weights:  62%|██████▏   | 248/399 [00:02<00:01, 105.60it/s]Loading weights:  65%|██████▍   | 259/399 [00:02<00:01, 105.80it/s]Loading weights:  68%|██████▊   | 270/399 [00:02<00:01, 105.69it/s]Loading weights:  70%|███████   | 281/399 [00:02<00:01, 105.75it/s]Loading weights:  73%|███████▎  | 292/399 [00:03<00:01, 105.43it/s]Loading weights:  76%|███████▌  | 303/399 [00:03<00:00, 105.14it/s]Loading weights:  79%|███████▊  | 314/399 [00:03<00:00, 105.30it/s]Loading weights:  81%|████████▏ | 325/399 [00:03<00:00, 105.21it/s]Loading weights:  84%|████████▍ | 336/399 [00:03<00:00, 105.29it/s]Loading weights:  87%|████████▋ | 347/399 [00:03<00:00, 105.36it/s]Loading weights:  90%|████████▉ | 358/399 [00:03<00:00, 105.54it/s]Loading weights:  92%|█████████▏| 369/399 [00:03<00:00, 105.91it/s]Loading weights:  95%|█████████▌| 380/399 [00:03<00:00, 105.58it/s]Loading weights:  98%|█████████▊| 391/399 [00:04<00:00, 105.73it/s]Loading weights: 100%|██████████| 399/399 [00:04<00:00, 98.37it/s] 
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Exp B causal on Qwen3-8B: 300 prompts; distractors {'counterfact': 27, 'same_relation': 273}
+  causal 0/300  3s
+  causal 25/300  65s
+  causal 50/300  126s
+  causal 75/300  187s
+  causal 100/300  249s
+  causal 125/300  311s
+  causal 150/300  373s
+  causal 175/300  435s
+  causal 200/300  495s
+  causal 225/300  556s
+  causal 250/300  618s
+  causal 275/300  680s
+/workspace/recurrence/expB_answer_direction.py:247: RuntimeWarning: Mean of empty slice
+  ratio = np.nanmean(res["restore_ablated"], axis=2) / res["restore_clean"].mean(1)[None]  # [l, depth]
+passing layers: [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]
+band pass fraction: {'early': 0.0, 'early_middle': 0.5882352941176471, 'middle': 0.9166666666666666, 'late': 1.0, 'last': 1.0}

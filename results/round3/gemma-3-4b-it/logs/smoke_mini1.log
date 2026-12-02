@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   6%|▋         | 56/883 [00:00<00:01, 531.64it/s]Loading weights:  12%|█▏        | 110/883 [00:00<00:01, 496.43it/s]Loading weights:  18%|█▊        | 161/883 [00:00<00:01, 494.58it/s]Loading weights:  24%|██▍       | 212/883 [00:00<00:01, 496.36it/s]Loading weights:  30%|██▉       | 264/883 [00:00<00:01, 483.39it/s]Loading weights:  36%|███▌      | 317/883 [00:00<00:01, 490.86it/s]Loading weights:  42%|████▏     | 369/883 [00:00<00:01, 497.27it/s]Loading weights:  48%|████▊     | 421/883 [00:00<00:00, 496.31it/s]Loading weights:  73%|███████▎  | 648/883 [00:00<00:00, 1027.76it/s]Loading weights: 100%|██████████| 883/883 [00:01<00:00, 870.56it/s] 
+Mini 1 on gemma-3-4b-it: 8 prompts, 34 blocks
+  collected 0/8  0s
+concept            early=0.053 middle=0.072 late=0.064 adjacent=0.076
+raw                early=0.586 middle=0.546 late=0.334 adjacent=0.540
+concept_centred    early=0.006 middle=0.055 late=0.058 adjacent=0.069
+concept_shuffled   early=0.043 middle=0.034 late=0.025 adjacent=0.038
+natural_concept    early=0.064 middle=0.123 late=0.083 adjacent=0.086
+saved /workspace/smoke3/gemma-3-4b-it/results/mini1

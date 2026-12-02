@@ -1,0 +1,120 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/398 [00:00<00:08, 47.75it/s]Loading weights:  10%|▉         | 38/398 [00:00<00:01, 208.47it/s]Loading weights:  18%|█▊        | 70/398 [00:00<00:01, 258.14it/s]Loading weights:  26%|██▌       | 103/398 [00:00<00:01, 280.86it/s]Loading weights:  34%|███▍      | 136/398 [00:00<00:00, 295.32it/s]Loading weights:  42%|████▏     | 169/398 [00:00<00:00, 304.75it/s]Loading weights:  51%|█████     | 202/398 [00:00<00:00, 308.10it/s]Loading weights:  59%|█████▉    | 235/398 [00:00<00:00, 313.57it/s]Loading weights:  67%|██████▋   | 268/398 [00:00<00:00, 317.47it/s]Loading weights:  76%|███████▌  | 301/398 [00:01<00:00, 316.98it/s]Loading weights:  84%|████████▍ | 334/398 [00:01<00:00, 319.34it/s]Loading weights:  92%|█████████▏| 367/398 [00:01<00:00, 321.19it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 302.92it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Mini 4 on Qwen3-4B: 64 WikiText prompts, 36 blocks, d=2560, dim batch 128
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  prompt 1/64 T=128  81s
+  prompt 2/64 T=128  161s
+  prompt 3/64 T=128  241s
+  prompt 4/64 T=128  322s
+  prompt 5/64 T=128  402s
+  prompt 6/64 T=128  482s
+  prompt 7/64 T=128  563s
+  prompt 8/64 T=128  643s
+  prompt 9/64 T=128  722s
+  prompt 10/64 T=128  802s
+  prompt 11/64 T=128  875s
+  prompt 12/64 T=128  946s
+  prompt 13/64 T=128  1027s
+  prompt 14/64 T=128  1107s
+  prompt 15/64 T=128  1185s
+  prompt 16/64 T=128  1262s
+  prompt 17/64 T=128  1338s
+  prompt 18/64 T=128  1408s
+  prompt 19/64 T=128  1474s
+  prompt 20/64 T=128  1541s
+  prompt 21/64 T=128  1607s
+  prompt 22/64 T=128  1673s
+  prompt 23/64 T=128  1738s
+  prompt 24/64 T=128  1816s
+  prompt 25/64 T=128  1900s
+  prompt 26/64 T=128  1984s
+  prompt 27/64 T=128  2068s
+  prompt 28/64 T=128  2152s
+  prompt 29/64 T=128  2237s
+  prompt 30/64 T=128  2321s
+  prompt 31/64 T=128  2405s
+  prompt 32/64 T=128  2490s
+  prompt 33/64 T=128  2574s
+  prompt 34/64 T=128  2657s
+  prompt 35/64 T=128  2741s
+  prompt 36/64 T=128  2826s
+  prompt 37/64 T=128  2910s
+  prompt 38/64 T=128  2994s
+  prompt 39/64 T=128  3079s
+  prompt 40/64 T=128  3163s
+  prompt 41/64 T=128  3247s
+  prompt 42/64 T=128  3331s
+  prompt 43/64 T=128  3416s
+  prompt 44/64 T=128  3500s
+  prompt 45/64 T=128  3584s
+  prompt 46/64 T=128  3668s
+  prompt 47/64 T=128  3722s
+  prompt 48/64 T=128  3775s
+  prompt 49/64 T=128  3828s
+  prompt 50/64 T=128  3882s
+  prompt 51/64 T=128  3931s
+  prompt 52/64 T=128  3953s
+  prompt 53/64 T=128  3975s
+  prompt 54/64 T=128  3996s
+  prompt 55/64 T=128  4018s
+  prompt 56/64 T=128  4040s
+  prompt 57/64 T=128  4061s
+  prompt 58/64 T=128  4083s
+  prompt 59/64 T=128  4105s
+  prompt 60/64 T=128  4126s
+  prompt 61/64 T=128  4148s
+  prompt 62/64 T=128  4170s
+  prompt 63/64 T=128  4192s
+  prompt 64/64 T=128  4213s
+compare_fast vs compare, max |diff|: {'raw_frob': 2.980232238769531e-07, 'concept_frob': 9.962885882952577e-07, 'raw_write_overlap': 0.0, 'raw_read_overlap': 0.0}
+raw_frob               early=0.167 early_middle=0.389 middle=0.353 late=0.041 last=0.055 adjacent=0.251 split-half r=1.00
+concept_frob           early=0.106 early_middle=0.244 middle=0.206 late=0.013 last=0.067 adjacent=0.117 split-half r=1.00
+raw_write_overlap      early=0.141 early_middle=0.093 middle=0.123 late=0.074 last=0.110 adjacent=0.141 split-half r=1.00
+raw_read_overlap       early=0.135 early_middle=0.082 middle=0.111 late=0.064 last=0.135 adjacent=0.154 split-half r=1.00
+  diag check prompt done  82s
+  diag check prompt done  164s
+  diag check prompt done  247s
+  diag check prompt done  361s
+  prompt 1/4 T=128  41s
+  prompt 2/4 T=128  70s
+  prompt 3/4 T=128  101s
+  prompt 4/4 T=128  140s
+diag check: {
+ "strict_diagonal": {
+  "raw_frob": {
+   "early": 0.14751401543617249,
+   "early_middle": 0.4409180283546448,
+   "middle": 0.4145517647266388,
+   "late": 0.06548261642456055,
+   "last": 0.05269642174243927,
+   "adjacent": 0.2834905982017517
+  },
+  "concept_frob": {
+   "early": 0.095990027231185,
+   "early_middle": 0.20224730647256203,
+   "middle": 0.19053612322172123,
+   "late": 0.006494570309113349,
+   "last": 0.03314499159563596,
+   "adjacent": 0.12567556804425256
+  }
+ },
+ "estimator": {
+  "raw_frob": {
+   "early": 0.15984417498111725,
+   "early_middle": 0.37193819880485535,
+   "middle": 0.33964598178863525,
+   "late": 0.03872771933674812,
+   "last": 0.04952893778681755,
+   "adjacent": 0.24017344415187836
+  },
+  "concept_frob": {
+   "early": 0.029378946561373694,
+   "early_middle": 0.053236532224691574,
+   "middle": 0.01584989603428914,
+   "late": -0.004260278813543391,
+   "last": 0.05786929159137783,
+   "adjacent": 0.015030183024835412
+  }
+ }
+}
