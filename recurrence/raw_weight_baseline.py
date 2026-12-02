@@ -1,4 +1,4 @@
-"""Raw-weight baseline (Riley's correction, added alongside Mini 1).
+"""Raw-weight baseline (a co-author's correction, added alongside Mini 1).
 
 Raw weight matrices do not line up across layers because each layer's
 internal ordering (heads, neurons) is arbitrary. Products that cancel that

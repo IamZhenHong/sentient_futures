@@ -16,7 +16,7 @@ echo "torch==${TORCH_VER}" > /tmp/constraints.txt
 "$VENV/bin/pip" install -q -c /tmp/constraints.txt \
   transformers==5.22.1 accelerate nnsight transformer_lens datasets \
   einops matplotlib pandas tqdm huggingface_hub \
-  "git+https://github.com/anthropics/jacobian-lens"
+  "git+https://github.com/anthropics/jacobian-lens@581d398613e5602a5af361e1c34d3a92ea82ba8e"
 
 # Persist env for later non-interactive ssh sessions.
 grep -q "$VENV/bin" /etc/rp_environment || echo "export PATH=$VENV/bin:\$PATH" >> /etc/rp_environment

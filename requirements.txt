@@ -1,0 +1,16 @@
+# GPU runs (pinned where the runs recorded a version; the others were the
+# latest releases in Oct-Nov 2026 and were not recorded).
+# Image used: runpod/pytorch:1.4.1-cu1281-torch280-ubuntu2404 (Python 3.12).
+torch==2.8.0
+transformers==5.22.1
+accelerate
+datasets
+huggingface_hub
+numpy
+scipy
+matplotlib
+jlens @ git+https://github.com/anthropics/jacobian-lens@581d398613e5602a5af361e1c34d3a92ea82ba8e
+
+# Huginn-0125 steps only, installed separately on PYTHONPATH (see
+# recurrence/run_round4.sh): transformers==4.56.2 huggingface_hub==0.35.3
+# tokenizers==0.22.1

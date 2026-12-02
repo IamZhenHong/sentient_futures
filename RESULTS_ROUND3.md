@@ -1,6 +1,6 @@
 # Recurrence round 3: the original minis across model size
 
-Run 11 Nov 2026. Riley asked whether the round-1 result (no repeated operation in the middle layers) holds across a range of model sizes, since one explanation is that small models have no room for recurrence. Minis 1, 2 and 4 and the raw-weight baseline were run on 9 new models (the 70B on a later pod the same day) and combined with the 4 models from rounds 1 and 2 (Qwen3-4B/8B/14B, Llama-3.1-8B). Mini 3 is the ALBERT tied-weight reference and is the same for every model, so it was not rerun.
+Run 11 Nov 2026. A co-author asked whether the round-1 result (no repeated operation in the middle layers) holds across a range of model sizes, since one explanation is that small models have no room for recurrence. Minis 1, 2 and 4 and the raw-weight baseline were run on 9 new models (the 70B on a later pod the same day) and combined with the 4 models from rounds 1 and 2 (Qwen3-4B/8B/14B, Llama-3.1-8B). Mini 3 is the ALBERT tied-weight reference and is the same for every model, so it was not rerun.
 
 Numbers are in `results/round3/<model>/`, the table below is from `recurrence/make_report_round3.py` (`results/round3/round3_headline.json`), and `results/round3/scale_round3.png` is the one-page figure.
 
@@ -112,7 +112,7 @@ No consistent difference between pair types; global–global has too few pairs t
 
 ## Cost
 
-$55.32 in total (Runpod balance $189.37 → $134.05):
+$55.32 in total:
 - Pod A (H100, $3.99/h): 01:46–04:32 UTC, 2.8 h. Gemma 270M, 1B, 4B, 12B; Qwen3-1.7B; Llama-3.1-8B-Instruct; raw-weight baselines.
 - q32 and g27 (H200, $5.29/h each): 01:47–03:32 UTC, 1.75 h each.
 - MLP weight follow-up (A100, $1.79/h): 05:22–05:52 UTC, $0.52.

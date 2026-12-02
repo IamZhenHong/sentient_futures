@@ -1,6 +1,6 @@
 # Recurrence round 2: results
 
-Run 4 Nov 2026 on Qwen3-4B (A100 80GB) and Qwen3-8B (H100 80GB) in parallel, with a second model family (Llama-3.1-8B) and Qwen3-14B added on 5 Nov, following `~/Downloads/Next runs design spec for the coding agent (1).md` (Experiments A0, A, B including Step 4, and C). Numbers and figures are in `results/round2/<model>/`; `results/round2/overview_round2.png` is the one-page summary and `results/round2/round2_headline.json` holds every headline number. The 29 Oct files in `results/` are unchanged.
+Run 4 Nov 2026 on Qwen3-4B (A100 80GB) and Qwen3-8B (H100 80GB) in parallel, with a second model family (Llama-3.1-8B) and Qwen3-14B added on 5 Nov, following the round-2 design spec (not in this repository; Experiments A0, A, B including Step 4, and C). Numbers and figures are in `results/round2/<model>/`; `results/round2/overview_round2.png` is the one-page summary and `results/round2/round2_headline.json` holds every headline number. The 29 Oct files in `results/` are unchanged.
 
 ## Headline
 
@@ -459,11 +459,11 @@ Correct prompts:
 
 ## Cost
 
-Follow-ups 3 and 4 (5 Nov): one H100 80GB HBM3 at $3.99/h from 05:25 to 06:45 UTC, about 1.3 GPU-hours (~$5.30). The run itself took 05:40–06:44. Huginn's smoke test first failed under transformers 5 and was fixed with the side install (Changes, item 11) before the run started. Created by Claude through the Runpod API, and stopped automatically after a checksum-verified pull of all 25 files.
+Follow-ups 3 and 4 (5 Nov): one H100 80GB HBM3 at $3.99/h from 05:25 to 06:45 UTC, about 1.3 GPU-hours (~$5.30). The run itself took 05:40–06:44. Huginn's smoke test first failed under transformers 5 and was fixed with the side install (Changes, item 11) before the run started. Created through the Runpod API, and stopped automatically after a checksum-verified pull of all 25 files.
 
-Qwen3-14B (5 Nov): one H200 141GB at $5.29/h from 02:35 to 05:06 UTC, about 2.5 GPU-hours (~$13). The run itself took 03:12–05:05. Before that the pod took about 15 minutes to get an SSH port, then the model download and smoke test, which ran twice because a stale launcher of mine started a second one concurrently (the second was discarded; the run used the clean pass). Created by Claude through the Runpod API and stopped automatically after a checksum-verified pull of all 71 files.
+Qwen3-14B (5 Nov): one H200 141GB at $5.29/h from 02:35 to 05:06 UTC, about 2.5 GPU-hours (~$13). The run itself took 03:12–05:05. Before that the pod took about 15 minutes to get an SSH port, then the model download and smoke test, which ran twice because a stale launcher of mine started a second one concurrently (the second was discarded; the run used the clean pass). Created through the Runpod API and stopped automatically after a checksum-verified pull of all 71 files.
 
-Llama-3.1-8B (5 Nov): one H100 80GB HBM3 from 02:58 to 04:05 UTC, about 1.1 GPU-hours (~$4.50). Created by Claude through the Runpod API; the Hugging Face token reached the pod only as the user's Runpod secret. Stopped automatically after a checksum-verified pull of all 71 files.
+Llama-3.1-8B (5 Nov): one H100 80GB HBM3 from 02:58 to 04:05 UTC, about 1.1 GPU-hours (~$4.50). Created through the Runpod API; the Hugging Face token reached the pod only as a Runpod secret. Stopped automatically after a checksum-verified pull of all 71 files.
 
 Follow-ups (4 Nov evening): one H100 80GB (US-NE-1) from 15:14 to 16:20 UTC, about 1.1 GPU-hours (~$3). It was stopped automatically after a checksum-verified pull of all 35 files.
 

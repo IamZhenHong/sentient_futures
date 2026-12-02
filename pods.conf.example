@@ -1,0 +1,4 @@
+# Copy to pods.conf (gitignored). One machine per line:
+#   <name> <user@host> <ssh-port>
+# Then: ./pod.sh <name> push | run <cmd> | bg <log> <cmd> | pull | ssh
+mypod root@203.0.113.10 22022

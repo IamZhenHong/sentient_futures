@@ -69,7 +69,7 @@ The per-block update Jacobians U_l = ∂(attention + MLP output)/∂(block input
 - **Changed from the plan:** the plan's concept-to-concept matrix P_l U_l P_{l-1}⁺ turned out to be unusable. The J-lens concept maps are badly conditioned (smallest/largest singular value ~1e-7 in early layers), so the pseudo-inverse was dominated by directions the lens barely reads: 0% of its energy fell on the top 256 concept directions, and the similarity swung from 0.00 to 0.22 with the cutoff. It was replaced by Mini 1's shared-readout cosine, which needs no inverse. Details are in `recurrence/mini4_one_step_jacobian.py`.
 - Mini 4 ran on the 4090 in 50 min; no A100 was needed.
 
-## Raw-weight baseline (Riley's point)
+## Raw-weight baseline (a co-author's point)
 
 Layers were compared with products that cancel each layer's arbitrary internal ordering. These are OV, QK and MLP = W_down·W_up; W_down·W_gate isn't invariant to neuron sign flips, so it was dropped.
 
@@ -88,7 +88,7 @@ Similarity decays smoothly with layer separation, the same shape as Mini 4. The 
 - **One model** (Qwen3-4B) and **one task** (factual recall).
   - The prompt set is 1000 items the model answers correctly: 783 from ROME known_1000 and 217 from CounterFact, across 32 relations, each with three same-relation worked examples.
   - Mini 1 and Mini 2 look only at the answer position.
-- **Concept metric:** "concept space" here is the centred change in vocabulary logits, read through the J-lens at the input's depth. That is my operationalisation of "project onto J-lens concept directions"; worth Riley checking it matches what was meant.
+- **Concept metric:** "concept space" here is the centred change in vocabulary logits, read through the J-lens at the block's output depth (J_m for block m; see the lens-depth note in RESULTS_ROUND2.md, which corrects the wording of this report's first version). That is our operationalisation of "project onto J-lens concept directions".
 - **Model choice:** Qwen3-4B, not Qwen3.5-4B. Qwen3.5-4B is a hybrid (24 linear-attention + 8 full-attention layers), which would put an architecture stripe into every layer comparison.
 - **Earlier filter bug:** an early version of the prompt filter read garbled logits (jlens's `forward()` output is already final-normed, so `unembed()` normed it twice). It was caught and fixed before any mini ran; see PROGRESS.md.
 

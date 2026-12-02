@@ -273,15 +273,18 @@ def concept_readout(model) -> tuple[torch.Tensor, torch.Tensor]:
 
 
 def lens_for_state(lens, m: int, n_layers: int, convention: str):
-    """The J-lens matrix that reads ``states[m]`` (the residual entering block m),
-    or None for the identity.
+    """The J-lens matrix used for block m under ``convention``, or None for the
+    identity.
 
     jlens's ``J_l`` maps the *output* of block l (= ``states[l+1]``) to the last
     block's output, so the matching lens for ``states[m]`` is ``J_{m-1}``
     (``"fixed"``; ``states[0]``, the embedding output, gets ``J_0``, the
-    nearest). The 29 Oct runs used ``J_m`` (``"legacy"``, one block too deep,
-    identity for the last block's input); it is kept so the regression check
-    reproduces the old numbers.
+    nearest). ``"legacy"`` is ``J_m``: the lens at block m's *output*, which is the
+    right one for reading block m's update (an update is written at the
+    block's output), so Minis 1 and 4 and Experiment A use it; the name is
+    historical (it was first thought one block too deep, corrected 4 Nov).
+    ``"fixed"`` (``J_{m-1}``) is for directions that perturb the residual
+    entering block m (Experiment B).
     """
     if convention == "legacy":
         j = m

@@ -74,4 +74,4 @@ A rework would need questions that block shortcuts and a validated way to find t
 
 ## Cost
 
-$2.07 (Runpod balance $133.51 → $131.44): one A100 SXM 80 GB (`ujo292erqlmvgh`, $1.79/h) from 13:50 to 15:00 UTC. That covers setup, a first smoke run that caught the Huginn import problem and the probe's failure, the probe diagnostics, and the full main stage (Llama 20 min, Qwen 21 min, Huginn 4 min). The pod is stopped.
+$2.07: one A100 SXM 80 GB ($1.79/h) from 13:50 to 15:00 UTC. That covers setup, a first smoke run that caught the Huginn import problem and the probe's failure, the probe diagnostics, and the full main stage (Llama 20 min, Qwen 21 min, Huginn 4 min). The pod is stopped.
