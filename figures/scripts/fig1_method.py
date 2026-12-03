@@ -53,12 +53,12 @@ def stack(x, w, labels, fills, edges, title, sub):
     ax.text(x + w / 2, top + 4, "next word out", fontsize=6, color=INK2, ha="center", va="center")
 
 
-stack(5, 27, [f"block {k + 1}" for k in range(6)], GREYS, [EDGE] * 6,
+stack(5, 27, [f"block {k}" for k in range(6)], GREYS, [EDGE] * 6,
       "A  Ordinary language model", "every block has its own weights")
 stack(67, 27, ["block A"] * 6, [BLUE_FILL] * 6, [BLUE_EDGE] * 6,
       "B  Looped model", "one block applied again and again")
 
-# Bracket on the ordinary stack's middle blocks (3 and 4 play i and j)
+# Bracket on the ordinary stack's middle blocks (blocks 2 and 3 play i and j)
 yb0, yb1 = stack_y[2] - 0.4, stack_y[3] + BH + 0.4
 ax.plot([33.5, 35, 35, 33.5], [yb0, yb0, yb1, yb1], color=INK, lw=0.7)
 ax.text(37, (yb0 + yb1) / 2, "two middle blocks,\ni and j, compared\nin Experiments 1\u20134\n(below)", fontsize=5.8,
